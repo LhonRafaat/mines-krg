@@ -1,0 +1,40 @@
+{
+ "release_id": "2026-10-04-4e070c961916",
+ "content_hash": "4e070c961916",
+ "built_at": "2026-10-04T10:09:25.366Z",
+ "counts": {
+  "sources": 32,
+  "observations": 112,
+  "discrepancies": 15,
+  "hazards": 31,
+  "events": 24,
+  "map_units": 28
+ },
+ "uncited_sources": [],
+ "inputs": {
+  "data/curated/casualties/ikmaa_victims_by_device.csv": "f1de160eeacf64e3300b54c04de76b73bb9fcce95cd50cf43dbc3cd4b4bd84bd",
+  "data/curated/casualties/ikmaa_victims_by_district.csv": "305ec2b40e6655e4aade8fcce3524f2d4c83261a7fb73f76fc4c27cb7682f51a",
+  "data/curated/clearance/handover_events.csv": "2e3a8ce3bbb0ea32b3e0943f7e2f382e42ecd3993108bdd000c643786c6c799c",
+  "data/curated/clearance/ikmaa_clearance_by_directorate.csv": "d39dad7d1e87b6ebe4ffdc376db9f718e108d69036cff4fc0deadcdf922ae9da",
+  "data/curated/clearance/ikmaa_device_models.csv": "bc6e382b6a57cf95b5d5414c10420c45856a312735c75127f149f4ac6da53176",
+  "data/curated/clearance/ikmaa_devices_by_implementer.csv": "dd1fd5415fb9bf19f6ea0d91f36c5ae495c9e6e3a068158ce65882f5864925bf",
+  "data/curated/contamination/ikmaa_annex_reconciliation.json": "e00b514e8abc9efe600766136dee7f7e2304568095497923584656e1597dcbce",
+  "data/curated/contamination/ikmaa_ap_contamination_by_district.csv": "f3205e33332e4b8d854a01fc6a739d280881250a873ba8b008aaf508069cf163",
+  "data/curated/contamination/ikmaa_hazard_areas.csv": "5cbc08120454c5f15b610e36784b4b8f61318fed918ae5723369ef66385c50fa",
+  "data/curated/contamination/ikmaa_ied_by_district.csv": "26d2a77519c279cce38238cd7dfaf737058e45c6c16d00ea8be5b0302f0fd117",
+  "data/curated/crosswalk/ikmaa_reporting_units.csv": "38a9723587dbc81ecd25722a2bf56360be3a49b41dc71a48dcf18dc28038a699",
+  "data/curated/crosswalk/ikmaa_subdistrict_assignments.csv": "f244669a205aca4e3a1c12375a9b699c7241bd42b955857e0b3a79a587a35af7",
+  "data/curated/crosswalk/map_units.csv": "bda522104b830b5891544f8822e052dc2889a06ac67d00a3c4e119889d39a6ab",
+  "data/curated/crosswalk/subdistrict_overrides.csv": "cdac83f64aa4d5996e7d96708e6829df52da4626c2b2fa2a1f06abd1612a3dfc",
+  "data/curated/discrepancies.json": "18c944f61703d71be201c7062d7e996857bbb004500ac443b13df4a9262b10bf",
+  "data/curated/hazards/hazards.json": "0bd7314f7ba15b651287047a9b3292a6b288cf56cf8e362aedbe1d1525d662ec",
+  "data/curated/hazards/images.json": "22978bfd8efef7f84593307b33d636c16a3b88ecb7ca9737bca5c05e21d80b0b",
+  "data/curated/history/timeline.json": "e7381d0db761f5e0f255ff8614d3e45a960bcc74a5c6f31d01961b373ab4154b",
+  "data/curated/history/zones.json": "26e5f40dfd13b79bbd53ca0a097a43042636f481fa07221d658b6ca30b3dd06a",
+  "data/curated/map-layers.json": "ac69e734e6d431c64e839ca5a9baa39b05b03439fb888fc811bda0722fbcd34c",
+  "data/curated/observations.csv": "21e3ea3db19d0b07ea8b80595ed9250710e45655bcc976a0cf4240e649c6b1d2",
+  "data/curated/safety.json": "6d8f1ca41b9800f307144bfa57a637fbac6471fdfe66bba4e1a642e8a59233ee",
+  "data/sources/sources.json": "7616aeaa6b1893849416c27d2a5d372813bd1eb082797b0f0a3ff1f967f784b1",
+  "data/sources/image-manifest.json": "b334d295638a3f3fc993ed10cb82bcd092137526577059102b148a38be2e8d8a"
+ }
+}

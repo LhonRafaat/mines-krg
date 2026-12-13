@@ -1,0 +1,36 @@
+ikmaa_district,ikmaa_directorate,map_unit_id,relation,note
+Akre,Duhok,aqra,equivalent,
+Amedi,Duhok,amedi,equivalent,
+Duhok,Duhok,duhok,equivalent,
+Semel,Duhok,sumail,equivalent,
+Shekhan,Duhok,shikhan,equivalent,
+Zakho,Duhok,zakho,equivalent,
+Al-Hamdaniya,Duhok,hamdaniya,equivalent,Improvised-mine table only.
+Mosul,Duhok,mosul,part-of,Improvised-mine table only (Bashiqa subdistrict).
+Tilkaif,Duhok,tilkaef,equivalent,Improvised-mine table only.
+Choman,Erbil,rawanduz-zibar,part-of,KRG district; no separate COD-AB polygon.
+Soran,Erbil,rawanduz-zibar,part-of,KRG district; no separate COD-AB polygon.
+Mergasur,Erbil,rawanduz-zibar,part-of,KRG district; no separate COD-AB polygon.
+Koysinjaq,Erbil,koysinjaq,equivalent,
+Shaqlawa,Erbil,shaqlawa,equivalent,
+Makhmur,Erbil,makhmour,equivalent,Improvised-mine table only.
+Slemani,Slemani,sulaymaniyah,part-of,
+Sulaymaniya,Slemani,sulaymaniyah,part-of,Spelling used in casualty tables.
+Qaradagh,Slemani,sulaymaniyah,part-of,COD-AB subdistrict IQG06Q01N02.
+Chamchamal,Slemani,chamchamal,equivalent,
+Darbandihkan,Slemani,derbendikhan,equivalent,
+Dukan,Slemani,dokan,equivalent,
+Halabja,Slemani,halabcha,part-of,
+Sharazur,Slemani,halabcha,part-of,COD-AB subdistrict IQG06Q05N04 (Shahrazur).
+Said Sadiq,Slemani,halabcha,approximate,KRG district not represented in COD-AB; assigned to the Halabcha composite unit.
+Kalar,Slemani,kalar,equivalent,
+Kalar,Garmyan,kalar,equivalent,Directorate label used in some tables.
+Penjwin,Slemani,panjwin,equivalent,
+Pshdar,Slemani,pshdar,equivalent,
+Ranya,Slemani,rania,equivalent,
+Sharbazher,Slemani,sharbazher,equivalent,
+Kfri,Slemani,kifri,equivalent,
+Kfri,Garmyan,kifri,equivalent,Directorate label used in some tables.
+Khanaqin,Slemani,khanaqin,equivalent,
+Dibs,Slemani,dibis,equivalent,
+Kirkuk,Slemani,kirkuk,equivalent,

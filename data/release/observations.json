@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "kri-ap-remaining-2025",
+  "metric": "hazard_area_remaining",
+  "value": 204976834,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha+sha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Excludes improvised-mine (IED) areas and border areas that cannot be surveyed."
+ },
+ {
+  "id": "kri-ap-cha-2025",
+  "metric": "hazard_area_remaining",
+  "value": 194331388,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-sha-2025",
+  "metric": "hazard_area_remaining",
+  "value": 10645446,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-cha-2025",
+  "metric": "hazard_area_count_remaining",
+  "value": 3122,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-sha-2025",
+  "metric": "hazard_area_count_remaining",
+  "value": 75,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ied-remaining-2025",
+  "metric": "hazard_area_remaining",
+  "value": 3130286,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2026",
+  "locator": "Section C2-2-2, Table 6",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "IKMAA states IED contamination fell after a database review; Table 6 lists 43 areas (several with zero recorded size)."
+ },
+ {
+  "id": "kri-remaining-2025-statement",
+  "metric": "hazard_area_remaining",
+  "value": 200,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-remaining-statements",
+  "note": "Rounded figure in a media interview."
+ },
+ {
+  "id": "kri-remaining-2025-06-statement",
+  "metric": "hazard_area_remaining",
+  "value": 217,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-06-28"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "newregion-2025-06-28",
+  "locator": "statement by IKMAA technical director",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-remaining-statements",
+  "note": "776 km² baseline minus 559 km² demined."
+ },
+ {
+  "id": "kri-ap-remaining-2024",
+  "metric": "hazard_area_remaining",
+  "value": 208391051,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha+sha",
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": "kri-area-end-2024",
+  "note": "Legacy AP mines; excludes improvised mines."
+ },
+ {
+  "id": "kri-ap-cha-2024",
+  "metric": "hazard_area_remaining",
+  "value": 191672995,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-sha-2024",
+  "metric": "hazard_area_remaining",
+  "value": 16718056,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-cha-2024",
+  "metric": "hazard_area_count_remaining",
+  "value": 3064,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-sha-2024",
+  "metric": "hazard_area_count_remaining",
+  "value": 92,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 4 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ied-remaining-2024",
+  "metric": "hazard_area_remaining",
+  "value": 5886922,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": "cha+sha",
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 5 (improvised mines subtotal)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Mine Action Review citing Iraq's Article 7 report covering 2024; 24 CHAs and 20 SHAs."
+ },
+ {
+  "id": "kri-ap-plus-ied-2024-mar",
+  "metric": "hazard_area_remaining",
+  "value": 214277973,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine+improvised-mine",
+  "status": "cha+sha",
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 5 (grand total)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-area-end-2024",
+  "note": "Legacy AP mines (208.39 km²) plus improvised mines (5.89 km²)."
+ },
+ {
+  "id": "kri-ap-mar-summary-2024",
+  "metric": "hazard_area_remaining",
+  "value": 215.8,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine+improvised-mine",
+  "status": "cha+sha",
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 1 (AP mined area in Iraq)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-area-end-2024",
+  "note": "184.0 km² CHA + 31.8 km² SHA; does not match the report's own Table 5."
+ },
+ {
+  "id": "kri-ap-remaining-2023",
+  "metric": "hazard_area_remaining",
+  "value": 208499906,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha+sha",
+  "source_id": "iraq-art7-2024",
+  "locator": "Table 4 (grand total)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-cha-2023",
+  "metric": "hazard_area_remaining",
+  "value": 178505140,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2024",
+  "locator": "Table 4 (grand total)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-sha-2023",
+  "metric": "hazard_area_remaining",
+  "value": 29994766,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2024",
+  "locator": "Table 4 (grand total)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-cha-2023",
+  "metric": "hazard_area_count_remaining",
+  "value": 3154,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "cha",
+  "source_id": "iraq-art7-2024",
+  "locator": "Table 4 (grand total)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-count-sha-2023",
+  "metric": "hazard_area_count_remaining",
+  "value": 126,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": "sha",
+  "source_id": "iraq-art7-2024",
+  "locator": "Table 4 (grand total)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-remaining-2017",
+  "metric": "hazard_area_remaining",
+  "value": 320,
+  "value_max": null,
+  "qualifier": "less-than",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2017-01-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "ikmaa-presentation-2017",
+  "locator": "slide 'Historical landmine problem and achievements'",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Rounded figure in a presentation ('less than 320 km²')."
+ },
+ {
+  "id": "kri-released-cumulative-2017",
+  "metric": "area_released_cumulative",
+  "value": 470,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2006-01-01",
+   "end": "2017-01-31",
+   "as_of": "2017-01-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "ikmaa-presentation-2017",
+  "locator": "slide 'Historical landmine problem and achievements'",
+  "confidence": "HIGH",
+  "discrepancy_id": "kri-cleared-cumulative",
+  "note": "'Around 470 km² has been cleared or/and released.'"
+ },
+ {
+  "id": "kri-cleared-cumulative-2025-06",
+  "metric": "area_cleared_cumulative",
+  "value": 559,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-06-28"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "newregion-2025-06-28",
+  "locator": "statement by IKMAA technical director",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-cleared-cumulative",
+  "note": "Against a 776 km² baseline."
+ },
+ {
+  "id": "kri-cleared-cumulative-2025-10",
+  "metric": "area_cleared_cumulative",
+  "value": 576,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-10-28"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "shafaq-2025-10-28",
+  "locator": "article summary of IKMAA statement",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-cleared-cumulative",
+  "note": "'576 of 776 square kilometers … cleared and returned to owners'."
+ },
+ {
+  "id": "kri-baseline-ilis-2006",
+  "metric": "hazard_area_baseline",
+  "value": 776000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2004-01-01",
+   "end": "2006-12-31",
+   "as_of": "2006-12-31"
+  },
+  "hazard": "ap-mine+at-mine+uxo",
+  "status": "sha",
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 4, p. 20",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Landmine Impact Survey (first stage). Same figure in IKMAA's 2017 presentation."
+ },
+ {
+  "id": "kri-ilis-2006-communities",
+  "metric": "communities_affected",
+  "value": 1126,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "communities",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2004-01-01",
+   "end": "2006-12-31",
+   "as_of": "2006-12-31"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 4, p. 20",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ilis-2006-people",
+  "metric": "people_affected",
+  "value": 748651,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2004-01-01",
+   "end": "2006-12-31",
+   "as_of": "2006-12-31"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 4, p. 20",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ilis-2006-hazards",
+  "metric": "hazard_area_count_remaining",
+  "value": 3024,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "areas",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2004-01-01",
+   "end": "2006-12-31",
+   "as_of": "2006-12-31"
+  },
+  "hazard": "all-eo",
+  "status": "sha",
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 4, p. 20",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "general-survey-erbil",
+  "metric": "contaminated_area_estimate",
+  "value": 111000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG11",
+   "label": "Erbil"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2003-12-31",
+   "as_of": "2003-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 3, p. 19",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "1992–2003 general survey; method less precise than later surveys."
+ },
+ {
+  "id": "general-survey-duhok",
+  "metric": "contaminated_area_estimate",
+  "value": 36000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG09",
+   "label": "Duhok"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2003-12-31",
+   "as_of": "2003-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 3, p. 19",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "1992–2003 general survey."
+ },
+ {
+  "id": "general-survey-sulaymaniyah",
+  "metric": "contaminated_area_estimate",
+  "value": 217000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG06",
+   "label": "Al-Sulaymaniyah"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2003-12-31",
+   "as_of": "2003-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 3, p. 19",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "1992–2003 general survey."
+ },
+ {
+  "id": "general-survey-outside",
+  "metric": "contaminated_area_estimate",
+  "value": 78000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri-outside-3-governorates",
+   "label": "Areas outside the three governorates"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2003-12-31",
+   "as_of": "2003-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 3, p. 19",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Not mappable: the source does not say where."
+ },
+ {
+  "id": "general-survey-total",
+  "metric": "contaminated_area_estimate",
+  "value": 442000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2003-12-31",
+   "as_of": "2003-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 3, p. 19",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "unops-minefields-1997-2000",
+  "metric": "minefields_identified",
+  "value": 3444,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "minefields",
+  "scope": {
+   "type": "region",
+   "id": "kri-3-governorates",
+   "label": "Duhok, Erbil and Sulaymaniyah"
+  },
+  "period": {
+   "start": "1997-01-01",
+   "end": "2000-12-31",
+   "as_of": "2000-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "un-oip-landmines",
+  "locator": "Landmines sector page",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "UNOPS landmine mapping."
+ },
+ {
+  "id": "unops-villages-1997-2000",
+  "metric": "villages_affected",
+  "value": 1096,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "villages",
+  "scope": {
+   "type": "region",
+   "id": "kri-3-governorates",
+   "label": "Duhok, Erbil and Sulaymaniyah"
+  },
+  "period": {
+   "start": "1997-01-01",
+   "end": "2000-12-31",
+   "as_of": "2000-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "un-oip-landmines",
+  "locator": "Landmines sector page",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "lis-2002-people",
+  "metric": "people_affected",
+  "value": 740000,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri-3-governorates",
+   "label": "Duhok, Erbil and Sulaymaniyah"
+  },
+  "period": {
+   "start": "2001-02-01",
+   "end": "2002-04-30",
+   "as_of": "2002-04-30"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "un-oip-landmines",
+  "locator": "Landmines sector page",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Landmine Impact Survey Feb 2001–Apr 2002; 24 of 25 districts impacted."
+ },
+ {
+  "id": "unops-mines-cleared-1998-2002",
+  "metric": "devices_destroyed",
+  "value": 76500,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri-3-governorates",
+   "label": "Duhok, Erbil and Sulaymaniyah"
+  },
+  "period": {
+   "start": "1998-01-01",
+   "end": "2002-12-31",
+   "as_of": "2002-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "un-oip-landmines",
+  "locator": "Landmines sector page",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "unops-area-cleared-1998-2002",
+  "metric": "area_cleared",
+  "value": 9100000,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri-3-governorates",
+   "label": "Duhok, Erbil and Sulaymaniyah"
+  },
+  "period": {
+   "start": "1998-01-01",
+   "end": "2002-12-31",
+   "as_of": "2002-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "un-oip-landmines",
+  "locator": "Landmines sector page",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "3.95 million m² of this was returned for productive use."
+ },
+ {
+  "id": "pts-erbil-surveyed",
+  "metric": "contaminated_area_estimate",
+  "value": 354500000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG11",
+   "label": "Erbil"
+  },
+  "period": {
+   "start": "2009-01-01",
+   "end": "2011-12-31",
+   "as_of": "2009-01-01"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 6, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Area entering Preliminary Technical Survey."
+ },
+ {
+  "id": "pts-erbil-remaining",
+  "metric": "contaminated_area_remaining",
+  "value": 71000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG11",
+   "label": "Erbil"
+  },
+  "period": {
+   "start": "2009-01-01",
+   "end": "2011-12-31",
+   "as_of": "2011-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 6, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "5 km² not surveyed."
+ },
+ {
+  "id": "pts-duhok-surveyed",
+  "metric": "contaminated_area_estimate",
+  "value": 124500000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG09",
+   "label": "Duhok"
+  },
+  "period": {
+   "start": "2009-01-01",
+   "end": "2011-12-31",
+   "as_of": "2009-01-01"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 6, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "pts-duhok-remaining",
+  "metric": "contaminated_area_remaining",
+  "value": 26000000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG09",
+   "label": "Duhok"
+  },
+  "period": {
+   "start": "2009-01-01",
+   "end": "2011-12-31",
+   "as_of": "2011-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 6, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "4 km² not surveyed."
+ },
+ {
+  "id": "pts-sulaymaniyah-surveyed",
+  "metric": "contaminated_area_estimate",
+  "value": 146300000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG06",
+   "label": "Al-Sulaymaniyah"
+  },
+  "period": {
+   "start": "2013-01-01",
+   "end": "2016-12-31",
+   "as_of": "2013-01-01"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 7, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Includes Garmian administration."
+ },
+ {
+  "id": "pts-sulaymaniyah-remaining",
+  "metric": "contaminated_area_remaining",
+  "value": 86700000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG06",
+   "label": "Al-Sulaymaniyah"
+  },
+  "period": {
+   "start": "2013-01-01",
+   "end": "2016-12-31",
+   "as_of": "2016-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 7, p. 21",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "2016 figures from field reports rather than the IMSMA database (per source)."
+ },
+ {
+  "id": "pts-iran-border-inaccessible",
+  "metric": "contaminated_area_estimate",
+  "value": 25,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri-iran-border",
+   "label": "Iranian border areas"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2016-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "iraq-ext-request-2017",
+  "locator": "p. 22",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "'Impossible to conduct PTS … due to security and political reasons.'"
+ },
+ {
+  "id": "kri-cleared-2025",
+  "metric": "area_cleared",
+  "value": 2271992,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Clearance progress reports (all implementers)."
+ },
+ {
+  "id": "kri-reduced-2025",
+  "metric": "area_reduced",
+  "value": 454471,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Released through technical survey."
+ },
+ {
+  "id": "kri-prepared-2025",
+  "metric": "area_prepared",
+  "value": 217158,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-destroyed-clearance-2025",
+  "metric": "devices_destroyed",
+  "value": 2640,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Found during clearance tasks."
+ },
+ {
+  "id": "kri-ill-destroyed-clearance-2025",
+  "metric": "devices_destroyed",
+  "value": 16,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "illumination-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-uxo-destroyed-clearance-2025",
+  "metric": "devices_destroyed",
+  "value": 1707,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-da-removed-2025",
+  "metric": "area_cleared",
+  "value": 393494,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 13",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "10 dangerous areas (battle-area/EOD tasks) removed."
+ },
+ {
+  "id": "kri-ap-destroyed-da-2025",
+  "metric": "devices_destroyed",
+  "value": 307,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 14 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "From dangerous-area clearance."
+ },
+ {
+  "id": "kri-at-destroyed-da-2025",
+  "metric": "devices_destroyed",
+  "value": 11,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "at-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 14 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ied-destroyed-da-2025",
+  "metric": "devices_destroyed",
+  "value": 45,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 14 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-uxo-destroyed-da-2025",
+  "metric": "devices_destroyed",
+  "value": 26531,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 14 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ied-cleared-2025-table",
+  "metric": "area_cleared",
+  "value": 950,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 7",
+  "confidence": "HIGH",
+  "discrepancy_id": "ied-cleared-2025",
+  "note": "The accompanying sentence gives 790 m² and refers to 2024."
+ },
+ {
+  "id": "kri-ied-cleared-2025-text",
+  "metric": "area_cleared",
+  "value": 790,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Section C2-2-2, sentence above Table 7",
+  "confidence": "HIGH",
+  "discrepancy_id": "ied-cleared-2025",
+  "note": null
+ },
+ {
+  "id": "kri-cleared-2024",
+  "metric": "area_cleared",
+  "value": 1883170,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": "Same figure in APMBC observations and Mine Action Review Table 14."
+ },
+ {
+  "id": "kri-reduced-2024",
+  "metric": "area_reduced",
+  "value": 763629,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-prepared-2024",
+  "metric": "area_prepared",
+  "value": 105558,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 10 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-destroyed-clearance-2024",
+  "metric": "devices_destroyed",
+  "value": 2411,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-at-destroyed-clearance-2024",
+  "metric": "devices_destroyed",
+  "value": 1,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "at-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ill-destroyed-clearance-2024",
+  "metric": "devices_destroyed",
+  "value": 15,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "illumination-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ied-destroyed-clearance-2024",
+  "metric": "devices_destroyed",
+  "value": 1,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-uxo-destroyed-clearance-2024",
+  "metric": "devices_destroyed",
+  "value": 739,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 11 (total row)",
+  "confidence": "HIGH",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-ap-destroyed-total-2024-mar",
+  "metric": "devices_destroyed",
+  "value": 3444,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 8",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Includes 1"
+ },
+ {
+  "id": "kri-ied-areas-2024-addressed",
+  "metric": "area_cleared",
+  "value": 7520,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "improvised-mine",
+  "status": null,
+  "source_id": "apmbc-im25-observations-iraq",
+  "locator": "para. 3",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "13 IED-contaminated areas addressed; 62 IEDs destroyed."
+ },
+ {
+  "id": "kri-uxo-tasks-2024",
+  "metric": "devices_destroyed",
+  "value": 3167,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "apmbc-im25-observations-iraq",
+  "locator": "para. 4",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "151 tasks."
+ },
+ {
+  "id": "mag-dohuk-cleared-2024",
+  "metric": "area_cleared",
+  "value": 347748,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "operator",
+   "id": "MAG",
+   "label": "MAG in Duhok"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "KRI land release, MAG figures",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "dohuk-clearance-2024",
+  "note": "MAG reported destroying 66 AP mines in Duhok."
+ },
+ {
+  "id": "ikmaa-dohuk-cleared-2024",
+  "metric": "area_cleared",
+  "value": 174497,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Duhok",
+   "label": "IKMAA Duhok (all implementers)"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2025",
+  "locator": "Table 10",
+  "confidence": "HIGH",
+  "discrepancy_id": "dohuk-clearance-2024",
+  "note": "Official total for all implementers in Duhok — less than MAG alone reported."
+ },
+ {
+  "id": "erbil-cleared-2025-statement",
+  "metric": "area_cleared",
+  "value": 800799,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "IKMAA Erbil (incl. Soran)"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "rudaw-2026-01-12",
+  "locator": "statement by IKMAA Erbil director",
+  "confidence": "LOW",
+  "discrepancy_id": "erbil-clearance-2025",
+  "note": null
+ },
+ {
+  "id": "erbil-cleared-2025-art7",
+  "metric": "area_cleared",
+  "value": 756620,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "IKMAA Erbil"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 10",
+  "confidence": "HIGH",
+  "discrepancy_id": "erbil-clearance-2025",
+  "note": null
+ },
+ {
+  "id": "erbil-ap-destroyed-2025-statement",
+  "metric": "devices_destroyed",
+  "value": 1616,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "IKMAA Erbil (incl. Soran)"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "rudaw-2026-01-12",
+  "locator": "statement by IKMAA Erbil director",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Official tables: 1"
+ },
+ {
+  "id": "erbil-uxo-destroyed-2025-statement",
+  "metric": "devices_destroyed",
+  "value": 23163,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "devices",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "IKMAA Erbil (incl. Soran)"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "uxo",
+  "status": null,
+  "source_id": "rudaw-2026-01-12",
+  "locator": "statement by IKMAA Erbil director",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Official tables: 434 (clearance) + 22"
+ },
+ {
+  "id": "erbil-minefields-remaining-2025",
+  "metric": "minefields_remaining",
+  "value": 283,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "minefields",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "Erbil province"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "rudaw-2026-01-12",
+  "locator": "statement by IKMAA Erbil director",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "'Minefields' are not the same unit as Article 7 'hazard areas' (368 in Erbil-directorate districts at end-2025)."
+ },
+ {
+  "id": "erbil-minefields-handed-over-2025",
+  "metric": "minefields_handed_over",
+  "value": 11,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "minefields",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "Erbil province"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "rudaw-2026-01-12",
+  "locator": "statement by IKMAA Erbil director",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-minefields-remaining-2025-10",
+  "metric": "minefields_remaining",
+  "value": 3000,
+  "value_max": null,
+  "qualifier": "more-than",
+  "unit": "minefields",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-10-28"
+  },
+  "hazard": "ap-mine",
+  "status": null,
+  "source_id": "shafaq-2025-10-28",
+  "locator": "article summary of IKMAA statement",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-deminers-killed-cumulative",
+  "metric": "deminer_casualties_cumulative",
+  "value": 35,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-10-28"
+  },
+  "hazard": "all-eo",
+  "status": "killed",
+  "source_id": "shafaq-2025-10-28",
+  "locator": "article summary of IKMAA statement",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Deminers killed on duty (period not stated)."
+ },
+ {
+  "id": "kri-deminers-injured-cumulative",
+  "metric": "deminer_casualties_cumulative",
+  "value": 67,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-10-28"
+  },
+  "hazard": "all-eo",
+  "status": "injured",
+  "source_id": "shafaq-2025-10-28",
+  "locator": "article summary of IKMAA statement",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-victims-2025-statement",
+  "metric": "casualties",
+  "value": 28,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-22",
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-victims-2025",
+  "note": "12 killed and 16 injured at the time of the statement."
+ },
+ {
+  "id": "kri-victims-2025-statement-killed",
+  "metric": "casualties",
+  "value": 12,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-22",
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": "killed",
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-victims-2025",
+  "note": null
+ },
+ {
+  "id": "kri-victims-2025-statement-children",
+  "metric": "casualties",
+  "value": 5,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-22",
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": "children",
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Children under 14; the Article 7 tables do not give age."
+ },
+ {
+  "id": "kri-victims-2025-female-art7",
+  "metric": "casualties",
+  "value": 1,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "as_of": "2025-12-31"
+  },
+  "hazard": "all-eo",
+  "status": "female",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 41",
+  "confidence": "HIGH",
+  "discrepancy_id": "kri-victims-2025-sex",
+  "note": "The narrative above the table states that all 2025 victims were male."
+ },
+ {
+  "id": "kri-victims-2025-female-statement",
+  "metric": "casualties",
+  "value": 2,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "2025-01-01",
+   "end": "2025-12-22",
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": "female",
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-victims-2025-sex",
+  "note": null
+ },
+ {
+  "id": "kri-casualties-cumulative-2017",
+  "metric": "casualties_cumulative",
+  "value": 12841,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2016-12-31"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 11, p. 28",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-casualties-cumulative",
+  "note": "Landmine deaths 7,273, injuries 1,386; UXO deaths 3,263, injuries 919. The report states IKMAA data were still incomplete."
+ },
+ {
+  "id": "kri-casualties-cumulative-lm",
+  "metric": "casualties_cumulative",
+  "value": 13993,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility"
+  },
+  "period": {
+   "start": "1990-01-01",
+   "end": null,
+   "as_of": "2023-06-06"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "landmine-monitor-iraq-impact",
+  "locator": "Impact — casualties, footnote 2",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-casualties-cumulative",
+  "note": "'Including at least 108,35 [sic] killed and 2,758 injured' since 1990 — components sum to 13,593."
+ },
+ {
+  "id": "kri-casualties-cumulative-2025-06",
+  "metric": "casualties_cumulative",
+  "value": 13500,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-06-28"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "newregion-2025-06-28",
+  "locator": "statement by IKMAA technical director",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-casualties-cumulative",
+  "note": "'Over decades'."
+ },
+ {
+  "id": "kri-casualties-cumulative-2025-12",
+  "metric": "casualties_cumulative",
+  "value": 13600,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region"
+  },
+  "period": {
+   "start": "1992-01-01",
+   "end": "2025-12-22",
+   "as_of": "2025-12-22"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "rudaw-2025-12-22",
+  "locator": "statement by IKMAA head",
+  "confidence": "LOW",
+  "discrepancy_id": "kri-casualties-cumulative",
+  "note": "Since 1992."
+ },
+ {
+  "id": "kri-imsma-victims-since-2004",
+  "metric": "casualties_cumulative",
+  "value": 111,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "IKMAA area of responsibility (IMSMA records)"
+  },
+  "period": {
+   "start": "2004-01-01",
+   "end": "2016-12-31",
+   "as_of": "2016-12-31"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "iraq-ext-request-2017",
+  "locator": "Table 12, p. 29",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "Victims registered in the IMSMA database since 2004 — illustrates historical under-recording."
+ },
+ {
+  "id": "hospital-sulaymaniyah-1991",
+  "metric": "casualties",
+  "value": 1652,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG06",
+   "label": "Sulaymaniyah City Hospital"
+  },
+  "period": {
+   "start": "1991-03-01",
+   "end": "1991-09-11",
+   "as_of": "1991-09-11"
+  },
+  "hazard": "ap-mine",
+  "status": "total",
+  "source_id": "hrw-1992-hidden-death",
+  "locator": "Section 7.A",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Landmine patients treated; 397 involved amputation. Hospital records only."
+ },
+ {
+  "id": "hospital-rawanduz-1991",
+  "metric": "casualties",
+  "value": 456,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "people",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG11",
+   "label": "Rawanduz Hospital (Erbil)"
+  },
+  "period": {
+   "start": "1991-03-01",
+   "end": "1991-09-30",
+   "as_of": "1991-09-30"
+  },
+  "hazard": "ap-mine",
+  "status": "total",
+  "source_id": "hrw-1992-hidden-death",
+  "locator": "Section 7.B",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "Estimate by the hospital's senior doctor; 30 children under 15."
+ },
+ {
+  "id": "hi-disabled-sulaymaniyah-1992",
+  "metric": "casualties_cumulative",
+  "value": 658,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "governorate",
+   "id": "IQG06",
+   "label": "Sulaymaniyah governorate"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "1992-06-30"
+  },
+  "hazard": "ap-mine",
+  "status": "injured",
+  "source_id": "hrw-1992-hidden-death",
+  "locator": "Section 1",
+  "confidence": "LOW",
+  "discrepancy_id": null,
+  "note": "People disabled by landmines tabulated by Handicap International."
+ },
+ {
+  "id": "mines-laid-state-dept-1993",
+  "metric": "mines_laid_estimate",
+  "value": 3000000,
+  "value_max": 5000000,
+  "qualifier": "range",
+  "unit": "mines",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdish Iraq"
+  },
+  "period": {
+   "start": "1980-01-01",
+   "end": "1991-01-17",
+   "as_of": "1993-12-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "merip-1995-hidden-death",
+  "locator": "opening paragraph (citing 1993 US State Department report)",
+  "confidence": "LOW",
+  "discrepancy_id": "mines-laid-estimate",
+  "note": "Mines laid by the Iraqi army during the Iran–Iraq War and before the 1991 Gulf War."
+ },
+ {
+  "id": "mines-laid-high-1995",
+  "metric": "mines_laid_estimate",
+  "value": 10000000,
+  "value_max": null,
+  "qualifier": "up-to",
+  "unit": "mines",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdish Iraq"
+  },
+  "period": {
+   "start": "1980-01-01",
+   "end": "1991-01-17",
+   "as_of": "1995-03-11"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "merip-1995-hidden-death",
+  "locator": "opening paragraph",
+  "confidence": "LOW",
+  "discrepancy_id": "mines-laid-estimate",
+  "note": "'Others estimate … as high as 10 million including mines that Iran also laid.'"
+ },
+ {
+  "id": "mines-laid-ikmaa-2017",
+  "metric": "mines_laid_estimate",
+  "value": 7000000,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "mines",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Iraqi Kurdistan"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2017-01-31"
+  },
+  "hazard": "ap-mine+at-mine",
+  "status": null,
+  "source_id": "ikmaa-presentation-2017",
+  "locator": "slide 'Historical landmine problem and achievements'",
+  "confidence": "LOW",
+  "discrepancy_id": "mines-laid-estimate",
+  "note": "'Estimated number of Landmines (AP and AT) are 7 000 000 in Iraqi Kurdistan alone.' Method not stated."
+ },
+ {
+  "id": "kri-cmr-2023",
+  "metric": "hazard_area_remaining",
+  "value": 2914350,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2025-iraq",
+  "locator": "Table 1 (Article 7 data)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-cmr",
+  "note": null
+ },
+ {
+  "id": "kri-cmr-2024-06",
+  "metric": "hazard_area_remaining",
+  "value": 3,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-06-26"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2025-iraq",
+  "locator": "Understanding of CMR contamination (IKMAA email, 26 June 2024)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-cmr",
+  "note": "'Close to 3 km²'; 60% in Erbil; rest split between Duhok and Slemani."
+ },
+ {
+  "id": "kri-cmr-2024",
+  "metric": "hazard_area_remaining",
+  "value": 1305110,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2025-iraq",
+  "locator": "Table 1 (Article 7 data)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-cmr",
+  "note": "Mine Action Review: reduction 'for reasons unknown'."
+ },
+ {
+  "id": "kri-cmr-2025-art7",
+  "metric": "hazard_area_remaining",
+  "value": 1305110,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 1 (Article 7 data)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-cmr",
+  "note": null
+ },
+ {
+  "id": "kri-cmr-2025-ikmaa",
+  "metric": "hazard_area_remaining",
+  "value": 3707719,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 2 (IKMAA email, 5 May 2026)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": "kri-cmr",
+  "note": "Areas near the Türkiye border remain to be surveyed."
+ },
+ {
+  "id": "kri-cmr-2025-duhok",
+  "metric": "hazard_area_remaining",
+  "value": 1074519,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Duhok",
+   "label": "IKMAA Duhok"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 2",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-cmr-2025-erbil",
+  "metric": "hazard_area_remaining",
+  "value": 1753000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Erbil",
+   "label": "IKMAA Erbil"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 2",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-cmr-2025-garmyan",
+  "metric": "hazard_area_remaining",
+  "value": 80200,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Garmyan",
+   "label": "IKMAA Garmian"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 2",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-cmr-2025-slemani",
+  "metric": "hazard_area_remaining",
+  "value": 800000,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "m2",
+  "scope": {
+   "type": "directorate",
+   "id": "Slemani",
+   "label": "IKMAA Slemani"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "cmr",
+  "status": null,
+  "source_id": "mar-cmr-2026-iraq",
+  "locator": "Table 2",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": null
+ },
+ {
+  "id": "kri-erw-2023",
+  "metric": "hazard_area_remaining",
+  "value": 42,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "kri",
+   "label": "Kurdistan Region of Iraq"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2023-12-31"
+  },
+  "hazard": "erw",
+  "status": null,
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Other explosive ordnance contamination (IKMAA email, 13 May 2024)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "'Nearly 42 km²' of ERW-contaminated area — heavily concentrated in Garmyan."
+ },
+ {
+  "id": "ikmaa-manual-teams-2024",
+  "metric": "capacity_manual_teams",
+  "value": 35,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "teams",
+  "scope": {
+   "type": "operator",
+   "id": "IKMAA",
+   "label": "IKMAA"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": null,
+  "status": null,
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 7",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "350 deminers; also 4 EOD teams (16 technicians) and 5 NTS teams (13 staff)."
+ },
+ {
+  "id": "mag-kri-manual-teams-2024",
+  "metric": "capacity_manual_teams",
+  "value": 6,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "teams",
+  "scope": {
+   "type": "operator",
+   "id": "MAG",
+   "label": "MAG (KRI)"
+  },
+  "period": {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "as_of": "2024-12-31"
+  },
+  "hazard": null,
+  "status": null,
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Table 7",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "55 deminers; 4 dogs and handlers."
+ },
+ {
+  "id": "iraq-ap-remaining-2024",
+  "metric": "hazard_area_remaining",
+  "value": 1632,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "iraq",
+   "label": "Iraq (national)"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2024-12-31"
+  },
+  "hazard": "ap-mine+improvised-mine",
+  "status": "cha+sha",
+  "source_id": "mar-ctm-2025-iraq",
+  "locator": "Key data; Table 1",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "National context: Federal Iraq 1"
+ },
+ {
+  "id": "iraq-eo-recorded-2025",
+  "metric": "hazard_area_remaining",
+  "value": 2583,
+  "value_max": null,
+  "qualifier": "approx",
+  "unit": "km2",
+  "scope": {
+   "type": "region",
+   "id": "iraq",
+   "label": "Iraq (national)"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2025-12-31"
+  },
+  "hazard": "all-eo",
+  "status": null,
+  "source_id": "unmas-iraq-factsheet-2026q1",
+  "locator": "page 1 (national database, 2025)",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "All recorded explosive-ordnance contamination nationally."
+ },
+ {
+  "id": "iraq-casualties-cumulative-2022",
+  "metric": "casualties_cumulative",
+  "value": 34870,
+  "value_max": null,
+  "qualifier": null,
+  "unit": "people",
+  "scope": {
+   "type": "region",
+   "id": "iraq",
+   "label": "Iraq (DMA records)"
+  },
+  "period": {
+   "start": null,
+   "end": null,
+   "as_of": "2022-12-31"
+  },
+  "hazard": "all-eo",
+  "status": "total",
+  "source_id": "landmine-monitor-iraq-impact",
+  "locator": "Impact — casualties, footnote 1",
+  "confidence": "MEDIUM",
+  "discrepancy_id": null,
+  "note": "10,476 killed and 24,394 injured. Not clear whether this overlaps IKMAA data (per source)."
+ }
+]

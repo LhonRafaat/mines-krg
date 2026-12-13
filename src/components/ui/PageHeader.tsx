@@ -1,0 +1,24 @@
+import type { ReactNode } from "react";
+
+export function PageHeader({ eyebrow, title, children }: { eyebrow: string; title: string; children?: ReactNode }) {
+  return (
+    <header className="mx-auto max-w-7xl px-4 pb-8 pt-12 sm:px-6 sm:pt-16">
+      <p className="eyebrow">{eyebrow}</p>
+      <h1 className="mt-3 max-w-4xl font-serif text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl">{title}</h1>
+      {children ? <div className="prose-atlas mt-5 max-w-3xl text-ink-2">{children}</div> : null}
+    </header>
+  );
+}
+
+export function Section({ id, eyebrow, title, intro, children, className = "" }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; className?: string }) {
+  return (
+    <section id={id} className={`mx-auto max-w-7xl scroll-mt-20 px-4 py-12 sm:px-6 ${className}`}>
+      <div className="mb-8 max-w-3xl">
+        {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
+        <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink">{title}</h2>
+        {intro ? <div className="prose-atlas mt-3 text-ink-2">{intro}</div> : null}
+      </div>
+      {children}
+    </section>
+  );
+}

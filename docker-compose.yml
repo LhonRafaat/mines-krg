@@ -1,0 +1,38 @@
+# Local GIS stack. The website runs without it (it reads the published data release in
+# data/release/); this stack is the working database for imports, spatial validation and,
+# once large polygon datasets arrive, vector tiles.
+#
+#   docker compose up -d db          # PostGIS on localhost:54329
+#   pnpm db:load                     # schema + data release → PostGIS
+#   docker compose up -d tiles       # Martin vector tiles on localhost:3001 (optional)
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: mines_krg
+      POSTGRES_USER: mines_krg
+      POSTGRES_PASSWORD: mines_krg_local_only
+    ports:
+      - "54329:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mines_krg -d mines_krg"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  tiles:
+    image: ghcr.io/maplibre/martin:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://mines_krg:mines_krg_local_only@db:5432/mines_krg
+    ports:
+      - "3001:3000"
+    profiles: ["tiles"]
+
+volumes:
+  pgdata:

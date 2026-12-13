@@ -1,0 +1,247 @@
+[
+ {
+  "ikmaa_district": "Akre",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "aqra",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Amedi",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "amedi",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Duhok",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "duhok",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Semel",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "sumail",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Shekhan",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "shikhan",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Zakho",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "zakho",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Al-Hamdaniya",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "hamdaniya",
+  "relation": "equivalent",
+  "note": "Improvised-mine table only."
+ },
+ {
+  "ikmaa_district": "Mosul",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "mosul",
+  "relation": "part-of",
+  "note": "Improvised-mine table only (Bashiqa subdistrict)."
+ },
+ {
+  "ikmaa_district": "Tilkaif",
+  "ikmaa_directorate": "Duhok",
+  "map_unit_id": "tilkaef",
+  "relation": "equivalent",
+  "note": "Improvised-mine table only."
+ },
+ {
+  "ikmaa_district": "Choman",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "rawanduz-zibar",
+  "relation": "part-of",
+  "note": "KRG district; no separate COD-AB polygon."
+ },
+ {
+  "ikmaa_district": "Soran",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "rawanduz-zibar",
+  "relation": "part-of",
+  "note": "KRG district; no separate COD-AB polygon."
+ },
+ {
+  "ikmaa_district": "Mergasur",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "rawanduz-zibar",
+  "relation": "part-of",
+  "note": "KRG district; no separate COD-AB polygon."
+ },
+ {
+  "ikmaa_district": "Koysinjaq",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "koysinjaq",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Shaqlawa",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "shaqlawa",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Makhmur",
+  "ikmaa_directorate": "Erbil",
+  "map_unit_id": "makhmour",
+  "relation": "equivalent",
+  "note": "Improvised-mine table only."
+ },
+ {
+  "ikmaa_district": "Slemani",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "sulaymaniyah",
+  "relation": "part-of",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Sulaymaniya",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "sulaymaniyah",
+  "relation": "part-of",
+  "note": "Spelling used in casualty tables."
+ },
+ {
+  "ikmaa_district": "Qaradagh",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "sulaymaniyah",
+  "relation": "part-of",
+  "note": "COD-AB subdistrict IQG06Q01N02."
+ },
+ {
+  "ikmaa_district": "Chamchamal",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "chamchamal",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Darbandihkan",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "derbendikhan",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Dukan",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "dokan",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Halabja",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "halabcha",
+  "relation": "part-of",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Sharazur",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "halabcha",
+  "relation": "part-of",
+  "note": "COD-AB subdistrict IQG06Q05N04 (Shahrazur)."
+ },
+ {
+  "ikmaa_district": "Said Sadiq",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "halabcha",
+  "relation": "approximate",
+  "note": "KRG district not represented in COD-AB; assigned to the Halabcha composite unit."
+ },
+ {
+  "ikmaa_district": "Kalar",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "kalar",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Kalar",
+  "ikmaa_directorate": "Garmyan",
+  "map_unit_id": "kalar",
+  "relation": "equivalent",
+  "note": "Directorate label used in some tables."
+ },
+ {
+  "ikmaa_district": "Penjwin",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "panjwin",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Pshdar",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "pshdar",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Ranya",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "rania",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Sharbazher",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "sharbazher",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Kfri",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "kifri",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Kfri",
+  "ikmaa_directorate": "Garmyan",
+  "map_unit_id": "kifri",
+  "relation": "equivalent",
+  "note": "Directorate label used in some tables."
+ },
+ {
+  "ikmaa_district": "Khanaqin",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "khanaqin",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Dibs",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "dibis",
+  "relation": "equivalent",
+  "note": ""
+ },
+ {
+  "ikmaa_district": "Kirkuk",
+  "ikmaa_directorate": "Slemani",
+  "map_unit_id": "kirkuk",
+  "relation": "equivalent",
+  "note": ""
+ }
+]

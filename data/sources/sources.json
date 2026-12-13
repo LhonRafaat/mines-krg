@@ -1,0 +1,873 @@
+{
+  "$comment": "Source registry. Every curated record must reference one of these ids. Tiers and default confidence are defined in docs/research/05-confidence-and-provenance.md. 'retrieve' entries are downloaded by scripts/fetch-sources.mjs into data/raw/ (gitignored) and hashed into data/sources/manifest.json.",
+  "sources": [
+    {
+      "id": "iraq-art7-2026",
+      "short": "Iraq Art. 7 report (2025 data)",
+      "title": "The 18th Complementary Report provided in accordance with Article 7, Paragraph 2 of the Anti-Personnel Mine Ban Convention — Reporting period 1 January 2025 – 31 December 2025",
+      "publisher": "Republic of Iraq, Ministry of Environment, Directorate for Mine Action (DMA), with data from the Iraqi Kurdistan Mine Action Agency (IKMAA)",
+      "published": "2026-04-20",
+      "accessed": "2026-10-04",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Iraq-Art7Report-for2025.pdf",
+      "type": "official-treaty-report",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "as_of": "2025-12-31"
+      },
+      "geographic_precision": "District tables (Table 4, Table 40); locality/subdistrict-level hazard lists without coordinates (Annexes 4–5); a raster overview map (Map 3). No GIS files.",
+      "provides": [
+        "AP-mined area (CHA/SHA) by IKMAA district at 31 Dec 2025",
+        "Improvised-mine (IED) hazard areas recorded by IKMAA",
+        "IKMAA land release and devices destroyed in 2025, by directorate/implementer and device model",
+        "IKMAA casualties in 2025 by district, outcome, sex and device",
+        "Risk education and capacity-building activity"
+      ],
+      "public_display": "Yes — published by the Government of Iraq in a public treaty report. Locality-level annex lists are aggregated to district before display (see safety policy).",
+      "limitations": "Province column reflects IKMAA directorate areas of responsibility, not legal governorate boundaries (e.g. Khanaqin, Kifri, Kirkuk, Dibis listed under 'Slemani'; Akre, Shekhan under 'Duhok'). Some internal inconsistencies (e.g. narrative states all 2025 victims were male while Table 41 lists one female victim).",
+      "citation": "Republic of Iraq, Directorate for Mine Action. Article 7 Report (covering 2025), submitted 20 April 2026. Anti-Personnel Mine Ban Convention Implementation Support Unit.",
+      "retrieve": {
+        "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Iraq-Art7Report-for2025.pdf",
+        "file": "iraq-art7-2026.pdf"
+      }
+    },
+    {
+      "id": "iraq-art7-2025",
+      "short": "Iraq Art. 7 report (2024 data)",
+      "title": "The 17th Complementary Report provided in accordance with Article 7, Paragraph 2 of the Anti-Personnel Mine Ban Convention — Reporting period 1 January 2024 – 31 December 2024",
+      "publisher": "Republic of Iraq, Ministry of Environment, Directorate for Mine Action (DMA), with data from IKMAA",
+      "published": "2025-04-20",
+      "accessed": "2026-10-04",
+      "url": "https://geneva-s3.unoda.org/artvii-database-dump/Iraq/Iraq%202024.pdf",
+      "type": "official-treaty-report",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2024-01-01",
+        "to": "2024-12-31",
+        "as_of": "2024-12-31"
+      },
+      "geographic_precision": "District tables; locality-level annex lists without coordinates.",
+      "provides": [
+        "AP-mined area (CHA/SHA) by IKMAA district at 31 Dec 2024",
+        "IKMAA casualties in 2024 by district and device",
+        "IKMAA land release and devices destroyed in 2024"
+      ],
+      "public_display": "Yes — public treaty report.",
+      "limitations": "Same directorate/governorate caveat as the 2026 report.",
+      "citation": "Republic of Iraq, Directorate for Mine Action. Article 7 Report (covering 2024), submitted 20 April 2025.",
+      "retrieve": {
+        "url": "https://geneva-s3.unoda.org/artvii-database-dump/Iraq/Iraq%202024.pdf",
+        "file": "iraq-art7-2025.pdf"
+      }
+    },
+    {
+      "id": "iraq-art7-2024",
+      "short": "Iraq Art. 7 report (2023 data)",
+      "title": "The 16th Complementary Report provided in accordance with Article 7, Paragraph 2 of the Anti-Personnel Mine Ban Convention — Reporting period 1 January 2023 – 31 December 2023",
+      "publisher": "Republic of Iraq, Ministry of Environment, Directorate for Mine Action (DMA), with data from IKMAA",
+      "published": "2024-04-17",
+      "accessed": "2026-10-04",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2024-Iraq-Art7Report-for2023.pdf",
+      "type": "official-treaty-report",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2023-01-01",
+        "to": "2023-12-31",
+        "as_of": "2023-12-31"
+      },
+      "geographic_precision": "District tables; locality-level annex lists without coordinates.",
+      "provides": [
+        "AP-mined area (CHA/SHA) by IKMAA district at 31 Dec 2023",
+        "IKMAA casualties in 2023 by district and device"
+      ],
+      "public_display": "Yes — public treaty report.",
+      "limitations": "Same directorate/governorate caveat. Row 17 (Halabja) is unnumbered in the source table.",
+      "citation": "Republic of Iraq, Directorate for Mine Action. Article 7 Report (covering 2023), submitted 17 April 2024.",
+      "retrieve": {
+        "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2024-Iraq-Art7Report-for2023.pdf",
+        "file": "iraq-art7-2024.pdf"
+      }
+    },
+    {
+      "id": "iraq-ext-request-2017",
+      "short": "Iraq Art. 5 extension request (2017)",
+      "title": "Request for an extension of the deadline for completing the destruction of anti-personnel mines in accordance with Article 5 of the Convention — Iraq",
+      "publisher": "Republic of Iraq (DMA and IKMAA)",
+      "published": "2017-06-06",
+      "accessed": "2026-10-04",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2017/16MSP-Iraq-Extension-Request-en.pdf",
+      "type": "official-treaty-report",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "1961-01-01",
+        "to": "2016-12-31",
+        "as_of": "2016-12-31"
+      },
+      "geographic_precision": "Governorate-level historical survey results; narrative description of contamination zones (Iran border, 'Green Line').",
+      "provides": [
+        "Official history of contamination (1961 onwards, Iran–Iraq War, 1991 'Green Line', 2003, 2014–2017)",
+        "1992–2003 general survey results by governorate",
+        "Landmine Impact Survey 2004–2006 results for the Kurdistan Region (776 km²)",
+        "Preliminary Technical Survey results 2009–2016",
+        "Institutional history of IKMAA (2005 agency; KRG Law No. 10 of 2007)",
+        "Historical victim totals by region"
+      ],
+      "public_display": "Yes — public treaty document.",
+      "limitations": "Historical; figures reflect survey methods of their time and are superseded by later reporting. Victim figures flagged by the report itself as incomplete.",
+      "citation": "Republic of Iraq. Article 5 Extension Request, submitted to the 16th Meeting of States Parties, 2017.",
+      "retrieve": {
+        "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2017/16MSP-Iraq-Extension-Request-en.pdf",
+        "file": "iraq-ext-request-2017.pdf"
+      }
+    },
+    {
+      "id": "apmbc-im25-observations-iraq",
+      "short": "APMBC Committee observations (2025)",
+      "title": "Observations on Article 5 implementation: Iraq — Intersessional Meetings 2025",
+      "publisher": "Committee on Article 5 Implementation, Anti-Personnel Mine Ban Convention",
+      "published": "2025",
+      "published_precision": "year",
+      "accessed": "2026-10-04",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2025/IM25-Observations-Art5-Iraq.pdf",
+      "type": "treaty-body-analysis",
+      "tier": "un-treaty",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "2024-01-01",
+        "to": "2024-12-31",
+        "as_of": "2024-12-31"
+      },
+      "geographic_precision": "Totals by authority (DMA / IKMAA).",
+      "provides": [
+        "Summary of Iraq's 2024 reporting incl. IKMAA land release and remaining challenge",
+        "IKMAA area of responsibility: Erbil, Duhok, Slemani and Halabja"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Restates Iraq's Article 7 data; contains at least one apparent transcription difference (IKMAA IED SHA area).",
+      "citation": "APMBC Committee on Article 5 Implementation. Observations — Iraq. Intersessional Meetings, Geneva, 2025.",
+      "retrieve": {
+        "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2025/IM25-Observations-Art5-Iraq.pdf",
+        "file": "apmbc-im25-observations-iraq.pdf"
+      },
+      "published_note": "Prepared for the 2025 Intersessional Meetings; exact date not stated on the document."
+    },
+    {
+      "id": "mar-ctm-2025-iraq",
+      "short": "Mine Action Review 2025 (mines)",
+      "title": "Clearing the Mines 2025 — Iraq",
+      "publisher": "Mine Action Review (Norwegian People's Aid)",
+      "published": "2025",
+      "published_precision": "year",
+      "accessed": "2026-10-04",
+      "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Mines_2025.pdf",
+      "type": "independent-research",
+      "tier": "mine-action-research",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "2024-01-01",
+        "to": "2024-12-31",
+        "as_of": "2024-12-31"
+      },
+      "geographic_precision": "Governorate/directorate tables for the KRI.",
+      "provides": [
+        "KRI AP-mined area by governorate at end-2024 (legacy vs improvised mines)",
+        "KRI land release and mines destroyed in 2024",
+        "Programme assessment, operators, funding, information management (IKMAA's OSMA database launched June 2024)",
+        "Note that the KRI estimate excludes insecure border areas",
+        "KRI ERW-contaminated area (~42 km² at end-2023, concentrated in Garmyan)"
+      ],
+      "public_display": "Yes — cite Mine Action Review.",
+      "limitations": "Relies on Article 7 reports and operator emails; its summary table (215.8 km²) differs from its own governorate table (214.3 km²).",
+      "citation": "Mine Action Review. Clearing the Mines 2025: Iraq. Norwegian People's Aid, 2025.",
+      "retrieve": {
+        "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Mines_2025.pdf",
+        "file": "mar-ctm-2025-iraq.pdf"
+      },
+      "published_note": "Exact publication date not stated; cites correspondence up to 30 September 2025."
+    },
+    {
+      "id": "mar-cmr-2025-iraq",
+      "short": "Mine Action Review 2025 (cluster munitions)",
+      "title": "Clearing Cluster Munition Remnants 2025 — Iraq",
+      "publisher": "Mine Action Review (Norwegian People's Aid)",
+      "published": "2025",
+      "published_precision": "year",
+      "accessed": "2026-10-04",
+      "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Clearing_CMR_2025_report.pdf",
+      "type": "independent-research",
+      "tier": "mine-action-research",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "2024-01-01",
+        "to": "2024-12-31",
+        "as_of": "2024-12-31"
+      },
+      "geographic_precision": "Region totals; partial governorate detail for the KRI.",
+      "provides": [
+        "KRI CMR contamination at end-2023 (2.91 km²) and end-2024 (1.31 km²)"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Notes the unexplained drop in KRI CMR estimate in the second half of 2024.",
+      "citation": "Mine Action Review. Clearing Cluster Munition Remnants 2025: Iraq. Norwegian People's Aid, 2025.",
+      "retrieve": {
+        "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Clearing_CMR_2025_report.pdf",
+        "file": "mar-cmr-2025-iraq.pdf"
+      },
+      "published_note": "Exact publication date not stated; cites correspondence up to April 2025."
+    },
+    {
+      "id": "mar-cmr-2026-iraq",
+      "short": "Mine Action Review 2026 (cluster munitions)",
+      "title": "Clearing Cluster Munition Remnants 2026 — Iraq",
+      "publisher": "Mine Action Review (Norwegian People's Aid)",
+      "published": "2026",
+      "published_precision": "year",
+      "accessed": "2026-10-04",
+      "url": "https://www.mineactionreview.org/assets/downloads/Clearing_CMR_2026_Iraq.pdf",
+      "type": "independent-research",
+      "tier": "mine-action-research",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "as_of": "2025-12-31"
+      },
+      "geographic_precision": "KRI CMR by governorate/directorate (Duhok, Erbil, Garmyan, Slemani).",
+      "provides": [
+        "KRI CMR contamination at end-2025 by directorate (3.71 km², IKMAA email) vs Article 7 figure (1.31 km²)",
+        "CCM Article 4 deadline for Iraq: 1 November 2028",
+        "Note that areas near the Türkiye border remain unsurveyed due to insecurity"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Two conflicting KRI CMR figures in the same report (Article 7 vs IKMAA email).",
+      "citation": "Mine Action Review. Clearing Cluster Munition Remnants 2026: Iraq. Norwegian People's Aid, 2026.",
+      "retrieve": {
+        "url": "https://www.mineactionreview.org/assets/downloads/Clearing_CMR_2026_Iraq.pdf",
+        "file": "mar-cmr-2026-iraq.pdf"
+      },
+      "published_note": "Exact publication date not stated; cites correspondence up to May 2026."
+    },
+    {
+      "id": "landmine-monitor-iraq-impact",
+      "short": "Landmine Monitor — Iraq: Impact",
+      "title": "Iraq — Impact (country profile)",
+      "publisher": "Landmine and Cluster Munition Monitor (ICBL-CMC)",
+      "published": null,
+      "accessed": "2026-10-04",
+      "url": "https://the-monitor.org/country-profile/iraq/impact",
+      "type": "independent-research",
+      "tier": "mine-action-research",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "1990-01-01",
+        "to": "2023-12-31",
+        "as_of": "2023-12-31"
+      },
+      "geographic_precision": "National / authority level.",
+      "provides": [
+        "Cumulative casualty totals reported by DMA and IKMAA",
+        "Data-quality caveats on casualty reporting in Iraq"
+      ],
+      "public_display": "Yes.",
+      "limitations": "IKMAA cumulative total (13,993) does not equal its stated killed + injured components (10,835 + 2,758 = 13,593); 'killed' is printed as '108,35' in the source. Profile date not stated on page.",
+      "citation": "Landmine and Cluster Munition Monitor. Iraq: Impact. Accessed 4 October 2026.",
+      "retrieve": null
+    },
+    {
+      "id": "unmas-iraq-factsheet-2026q1",
+      "short": "UNMAS Iraq factsheet (Q1 2026)",
+      "title": "UNMAS Iraq Factsheet, 1 January – 31 March 2026",
+      "publisher": "United Nations Mine Action Service (UNMAS) Iraq",
+      "published": "2026",
+      "published_precision": "year",
+      "accessed": "2026-10-04",
+      "url": "https://unsco.unmissions.org/sites/default/files/2026-04/UNMAS%20Iraq%20Factsheet%201%20Jan-%2031%20March%202026_Final.pdf",
+      "type": "un-factsheet",
+      "tier": "un",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "2026-01-01",
+        "to": "2026-03-31",
+        "as_of": "2025-12-31"
+      },
+      "geographic_precision": "National.",
+      "provides": [
+        "National recorded contaminated area (~2,583 km², national database 2025)",
+        "UNMAS technical support to IKMAA (information management training)"
+      ],
+      "public_display": "Yes.",
+      "limitations": "National figure; no KRI breakdown.",
+      "citation": "UNMAS Iraq. Factsheet, 1 January – 31 March 2026.",
+      "retrieve": {
+        "url": "https://unsco.unmissions.org/sites/default/files/2026-04/UNMAS%20Iraq%20Factsheet%201%20Jan-%2031%20March%202026_Final.pdf",
+        "file": "unmas-iraq-factsheet-2026q1.pdf"
+      },
+      "published_note": "Covers Q1 2026; hosted under a 2026-04 path."
+    },
+    {
+      "id": "ikmaa-website",
+      "short": "IKMAA — official website (gov.krd/maa-en)",
+      "title": "Kurdistan Regional Government — Mine Action Agency (website, Services page)",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": null,
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/services/",
+      "type": "official-website",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": null,
+      "geographic_precision": "n/a",
+      "provides": [
+        "IKMAA mandate and services, including 'Providing maps and information on dangerous areas to regional institutions, the private sector, and NGOs'"
+      ],
+      "public_display": "Yes.",
+      "limitations": "No statistics or downloadable data published on the site at time of access; Publications page empty.",
+      "citation": "Kurdistan Regional Government. Mine Action Agency — Services. gov.krd, accessed 4 October 2026.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-09-26",
+      "short": "IKMAA press release, 26 Sep 2025 (hotline 182)",
+      "title": "Kurdistan Mine Action Agency Steps Up Efforts to Eliminate Explosive Threats",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-09-26",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/september/kurdistan-mine-action-agency-steps-up-efforts-to-eliminate-explosive-threats/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-09-12",
+        "to": "2025-09-26",
+        "as_of": "2025-09-26"
+      },
+      "geographic_precision": "District / named site.",
+      "provides": [
+        "Official public instruction: do not touch; report to IKMAA's toll-free hotline 182",
+        "Operations by Erbil, Slemani, Duhok and Garmian offices (incl. cluster munitions destroyed in Rawanduz District)"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Two-week campaign summary; counts are approximate ('hundreds').",
+      "citation": "IKMAA. 'Kurdistan Mine Action Agency Steps Up Efforts to Eliminate Explosive Threats', gov.krd, 26 September 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-10-27",
+      "short": "IKMAA press release, 27 Oct 2025 (Tanjaro handover)",
+      "title": "KRG's Mine Action Completes Major Mine Clearance in Tanjaro, Slemani",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-10-27",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/october/krg-s-mine-action-completes-major-mine-clearance-in-tanjaro-slemani/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-10-27",
+        "to": "2025-10-27",
+        "as_of": "2025-10-27"
+      },
+      "geographic_precision": "Village / subdistrict (no coordinates).",
+      "provides": [
+        "Handover of a 132,464 m² cleared minefield in Qrga village, Tanjaro subdistrict"
+      ],
+      "public_display": "Yes — cleared land, publicly announced.",
+      "limitations": "Device counts given only as 'dozens'.",
+      "citation": "IKMAA. 'KRG's Mine Action Completes Major Mine Clearance in Tanjaro, Slemani', gov.krd, 27 October 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-10-20",
+      "short": "IKMAA press release, 20 Oct 2025 (Gre Mire handover)",
+      "title": "KRG's Mine Action Efforts Continue with Clearance of Gre Mire Minefield",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-10-20",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/october/krg-s-mine-action-efforts-continue-with-clearance-of-gre-mire-minefield/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-10-20",
+        "to": "2025-10-20",
+        "as_of": "2025-10-20"
+      },
+      "geographic_precision": "Named minefield / district (no coordinates).",
+      "provides": [
+        "Handover of the Gre Mire minefield (27,000 m²), Darkar, Zakho district"
+      ],
+      "public_display": "Yes — cleared land, publicly announced.",
+      "limitations": "The release gives '27,000 square metres (approximately 11 acres)'; 27,000 m² is about 6.7 acres. We display the m² figure and flag the conversion.",
+      "citation": "IKMAA. 'KRG's Mine Action Efforts Continue with Clearance of Gre Mire Minefield', gov.krd, 20 October 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-03-27",
+      "short": "IKMAA press release, 27 Mar 2025 (Mawat handover)",
+      "title": "IKMAA Continues Efforts to Clear Minefields in the Kurdistan Region",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-03-27",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/march/ikmaa-continues-efforts-to-clear-minefields-in-the-kurdistan-region/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-03-27",
+        "to": "2025-03-27",
+        "as_of": "2025-03-27"
+      },
+      "geographic_precision": "District (no coordinates).",
+      "provides": [
+        "Handover of 17,500 m² of cleared land in Mawat District, cleared by MAG"
+      ],
+      "public_display": "Yes — cleared land, publicly announced.",
+      "limitations": null,
+      "citation": "IKMAA. 'IKMAA Continues Efforts to Clear Minefields in the Kurdistan Region', gov.krd, 27 March 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-06-22",
+      "short": "IKMAA press release, 22 Jun 2025 (Tanjaro handover)",
+      "title": "IKMAA Hands Over Cleared Minefield to Owner in Slemani",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-06-22",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/june/ikmaa-hands-over-cleared-minefield-to-owner-in-slemani/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-06-22",
+        "to": "2025-06-22",
+        "as_of": "2025-06-22"
+      },
+      "geographic_precision": "Subdistrict (no coordinates).",
+      "provides": [
+        "Handover of a 13,335 m² cleared minefield in Tanjaro subdistrict, Slemani"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Device counts given only as 'dozens'.",
+      "citation": "IKMAA. 'IKMAA Hands Over Cleared Minefield to Owner in Slemani', gov.krd, 22 June 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-07-08",
+      "short": "IKMAA press release, 8 Jul 2025 (operations update)",
+      "title": "KMAA Advances Mine Clearance Efforts Across Kurdistan Region",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-07-08",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/july/kmaa-advances-mine-clearance-efforts-across-kurdistan-region/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-07-01",
+        "to": "2025-07-08",
+        "as_of": "2025-07-08"
+      },
+      "geographic_precision": "Named sites and districts (no coordinates).",
+      "provides": [
+        "Progress on a minefield in Smilan (Choman district): 91,700 of 95,200 m² cleared; 2,922 mines and 140 UXO removed to date",
+        "V69 mines destroyed in Penjwin, Said Sadiq and Duhok (Zawita) operations"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Operational summary; the Choman-district minefield was still partly uncleared at the time — shown here at district level only.",
+      "citation": "IKMAA. 'KMAA Advances Mine Clearance Efforts Across Kurdistan Region', gov.krd, 8 July 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-pr-2025-08-25",
+      "short": "IKMAA press release, 25 Aug 2025 (awareness campaign, hotline 182)",
+      "title": "IKMAA Expands Awareness Campaign on Mine and Explosive Hazards Across Kurdistan",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2025-08-25",
+      "accessed": "2026-10-04",
+      "url": "https://gov.krd/maa-en/activities/news-and-press-releases/2025/august/ikmaa-expands-awareness-campaign-on-mine-and-explosive-hazards-across-kurdistan/",
+      "type": "official-press-release",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "2025-08-24",
+        "to": "2025-08-25",
+        "as_of": "2025-08-25"
+      },
+      "geographic_precision": "Village / subdistrict (no coordinates).",
+      "provides": [
+        "Public safety notice: report landmines, UXO or other explosive devices to IKMAA's free emergency hotline 182",
+        "Risk-education activity by Erbil, Slemani, Duhok and Garmian offices",
+        "Public warning to residents of Pebaz subdistrict (Garmian) to avoid a named minefield until cleared"
+      ],
+      "public_display": "Yes.",
+      "limitations": null,
+      "citation": "IKMAA. 'IKMAA Expands Awareness Campaign on Mine and Explosive Hazards Across Kurdistan', gov.krd, 25 August 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "ikmaa-presentation-2017",
+      "short": "IKMAA presentation (Feb 2017)",
+      "title": "IKMAA response for displacements and returnees (side-event presentation)",
+      "publisher": "Kurdistan Regional Government, Iraqi Kurdistan Mine Action Agency",
+      "published": "2017-02-23",
+      "accessed": "2026-10-04",
+      "url": "https://menub.unmissions.org/sites/default/files/documents/ikmaa_side_event_presentation.pdf",
+      "type": "official-presentation",
+      "tier": "official-kri",
+      "confidence": "HIGH",
+      "coverage": {
+        "from": "1980-01-01",
+        "to": "2017-01-31",
+        "as_of": "2017-01-31"
+      },
+      "geographic_precision": "Region totals; district tables for the 'Gray Area' retaken from ISIL.",
+      "provides": [
+        "IKMAA structure (HQ + DMAC, EMAC, SMAC, GMAC) and legal basis (KRG Law No. 10 of 2007)",
+        "Origin of contamination (mostly Iran–Iraq War; some 1991 and 2003; new ISIL contamination)",
+        "Estimate of 7,000,000 landmines (AP and AT) in Iraqi Kurdistan",
+        "776 km² (ILIS 2006) reduced to <320 km²; ~470 km² cleared/released",
+        "Gray Area MoU of 14 Sep 2015 (IKMAA, DMA, iMMAP)"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Presentation slides; the 7 million estimate is not sourced within the document.",
+      "citation": "IKMAA. 'IKMAA response for displacements and returnees', side-event presentation, February 2017.",
+      "retrieve": {
+        "url": "https://menub.unmissions.org/sites/default/files/documents/ikmaa_side_event_presentation.pdf",
+        "file": "ikmaa-presentation-2017.pdf"
+      }
+    },
+    {
+      "id": "hrw-1992-hidden-death",
+      "short": "Middle East Watch / HRW — Hidden Death (1992)",
+      "title": "Hidden Death: Land Mines and Civilian Casualties in Iraqi Kurdistan",
+      "publisher": "Middle East Watch (Human Rights Watch); written by Rae McGrath (Mines Advisory Group)",
+      "published": "1992-10-01",
+      "published_precision": "month",
+      "accessed": "2026-10-04",
+      "url": "https://www.hrw.org/reports/1992/IRAQ92.htm",
+      "type": "historical-field-report",
+      "tier": "historical",
+      "confidence": "LOW",
+      "coverage": {
+        "from": "1980-01-01",
+        "to": "1992-09-30",
+        "as_of": "1992-09-30"
+      },
+      "geographic_precision": "Named minefields, some with 1992 GPS coordinates.",
+      "provides": [
+        "Mine types documented in Iraqi Kurdistan in 1991–92 and their origins",
+        "Descriptions of border and frontline minefields",
+        "Hospital casualty records for 1991"
+      ],
+      "public_display": "Narrative and mine types: yes. The report's 1992 minefield coordinates are NOT plotted — current status is unknown and the sites may still be hazardous.",
+      "limitations": "Historical snapshot (1991–92); current status of the described minefields cannot be confirmed from this source.",
+      "citation": "Middle East Watch. Hidden Death: Land Mines and Civilian Casualties in Iraqi Kurdistan. Human Rights Watch, October 1992.",
+      "retrieve": {
+        "url": "https://www.hrw.org/reports/1992/IRAQ92.htm",
+        "file": "hrw-1992-hidden-death.html"
+      }
+    },
+    {
+      "id": "merip-1995-hidden-death",
+      "short": "MERIP — Hidden Death (1995)",
+      "title": "Hidden Death",
+      "publisher": "Middle East Research and Information Project (MERIP), Middle East Report 193; author Joe Stork",
+      "published": "1995-03-11",
+      "accessed": "2026-10-04",
+      "url": "https://merip.org/1995/03/hidden-death/",
+      "type": "secondary-article",
+      "tier": "historical",
+      "confidence": "LOW",
+      "coverage": {
+        "from": "1980-01-01",
+        "to": "1995-03-11",
+        "as_of": "1995-03-11"
+      },
+      "geographic_precision": "Region.",
+      "provides": [
+        "Cites a 1993 US State Department estimate of 3–5 million mines laid by the Iraqi army in Kurdish Iraq; notes other estimates up to 10 million"
+      ],
+      "public_display": "Yes, as a historical estimate.",
+      "limitations": "Secondary citation of the State Department report; underlying methodology unknown.",
+      "citation": "J. Stork. 'Hidden Death'. Middle East Report 193, MERIP, March 1995.",
+      "retrieve": null
+    },
+    {
+      "id": "un-oip-landmines",
+      "short": "UN Office of the Iraq Programme — Mine action (Oil-for-Food)",
+      "title": "Oil-for-Food: Mine action in the three northern governorates",
+      "publisher": "United Nations Office of the Iraq Programme",
+      "published": null,
+      "accessed": "2026-10-04",
+      "url": "https://www.un.org/depts/oip/sector-landmines2.html",
+      "type": "un-archive",
+      "tier": "un",
+      "confidence": "MEDIUM",
+      "coverage": {
+        "from": "1997-01-01",
+        "to": "2003-03-31",
+        "as_of": "2003-03-31"
+      },
+      "geographic_precision": "Three northern governorates.",
+      "provides": [
+        "UNOPS mapping 1997–2000: 3,444 minefields and 1,096 mine-affected villages",
+        "Landmine Impact Survey Feb 2001–Apr 2002: 24 of 25 districts, ~740,000 people impacted",
+        "UNOPS clearance 1998–2002: ~76,500 mines from 9.1 million m²"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Archived page, undated; historical programme figures.",
+      "citation": "United Nations Office of the Iraq Programme. Oil-for-Food — Landmines. un.org, archived page, accessed 4 October 2026.",
+      "retrieve": null
+    },
+    {
+      "id": "mag-history",
+      "short": "MAG — Iraq programme history",
+      "title": "MAG in Iraq",
+      "publisher": "Mines Advisory Group (MAG)",
+      "published": null,
+      "accessed": "2026-10-04",
+      "url": "https://maginternational.org/what-we-do/where-we-work/iraq/",
+      "type": "operator-website",
+      "tier": "mine-action-ngo",
+      "confidence": "MEDIUM",
+      "coverage": null,
+      "geographic_precision": "n/a",
+      "provides": [
+        "MAG has worked in Iraqi Kurdistan since 1992"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Organisational web page.",
+      "citation": "Mines Advisory Group. Iraq. maginternational.org, accessed 4 October 2026.",
+      "retrieve": null
+    },
+    {
+      "id": "iraq-oig-2004",
+      "short": "Iraq Ordnance Identification Guide (2004)",
+      "title": "Iraq Ordnance Identification Guide, Volume 1 of 2 (and Volume 2 sections), 1 January 2004",
+      "publisher": "Naval Explosive Ordnance Disposal Technology Division (NAVEODTECHDIV), sponsored by OSD (SO/LIC); distributed by the Center for International Stabilization and Recovery (CISR), James Madison University",
+      "published": "2004-01-01",
+      "accessed": "2026-10-04",
+      "url": "https://www.jmu.edu/cisr/research/iraq-oig/",
+      "type": "reference-guide",
+      "tier": "reference",
+      "confidence": "MEDIUM",
+      "coverage": null,
+      "geographic_precision": "n/a",
+      "provides": [
+        "Country-of-origin designations for mine and ordnance models found in Iraq (e.g. 'Italian landmine, APERS, Valmara 69'; 'Iranian landmine, APERS, No. 4')"
+      ],
+      "public_display": "Designations only. The guide's images are not reproduced pending a rights review.",
+      "limitations": "Technical reference for trained personnel; we use only country/category designations, never procedures.",
+      "citation": "NAVEODTECHDIV. Iraq Ordnance Identification Guide. 1 January 2004. Via CISR, James Madison University.",
+      "retrieve": {
+        "url": "https://www.jmu.edu/cisr/research/iraq-oig/08-landmine.pdf",
+        "file": "iraq-oig-2004-landmine.pdf"
+      }
+    },
+    {
+      "id": "ocha-cod-ab-irq",
+      "short": "OCHA COD-AB — Iraq administrative boundaries",
+      "title": "Iraq — Subnational Administrative Boundaries (COD-AB), levels 0–3",
+      "publisher": "OCHA Field Information Services Section; source: Iraq Central Statistics Office; vetted by ITOS",
+      "published": "2019-06-03",
+      "accessed": "2026-10-04",
+      "url": "https://data.humdata.org/dataset/cod-ab-irq",
+      "type": "boundary-dataset",
+      "tier": "reference",
+      "confidence": "HIGH",
+      "license": "CC BY-IGO",
+      "coverage": {
+        "from": "2019-06-03",
+        "to": "2024-12-19",
+        "as_of": "2024-12-19"
+      },
+      "geographic_precision": "Admin 1 (18 governorates), Admin 2 (101 districts), Admin 3 (294 subdistricts); EPSG:4326.",
+      "provides": [
+        "Governorate, district and subdistrict polygons used as the geographic frame for all aggregated layers"
+      ],
+      "public_display": "Yes, with attribution (CC BY-IGO).",
+      "limitations": "Federal administrative frame: shows 18 governorates (Halabja, recognised as Iraq's 19th governorate in 2025, appears as Halabcha district of Al-Sulaymaniyah). KRG administrative units (e.g. Soran, Choman, Garmiyan) are not represented. Boundaries do not imply endorsement of any position on disputed territories.",
+      "citation": "OCHA / Iraq Central Statistics Office. Iraq — Subnational Administrative Boundaries (COD-AB). Humanitarian Data Exchange, CC BY-IGO.",
+      "retrieve": {
+        "url": "https://data.humdata.org/dataset/488bb3cd-3ce9-49d3-862a-3ce7975c63e1/resource/a9ed4d00-1182-4fdc-a0e4-82bbd20786db/download/irq_admin_boundaries.geojson.zip",
+        "file": "irq_admin_boundaries.geojson.zip"
+      }
+    },
+    {
+      "id": "ocha-populated-places",
+      "short": "OCHA Iraq populated places (2021)",
+      "title": "Iraq - Populated Places (Cities, Villages, Towns), P-coded",
+      "publisher": "OCHA Iraq (sources: OSM, IOM-DTM, DIVA)",
+      "published": "2021-11-28",
+      "accessed": "2026-10-04",
+      "url": "https://data.humdata.org/dataset/iraq-populated-places-2021",
+      "type": "gazetteer",
+      "tier": "reference",
+      "confidence": "MEDIUM",
+      "license": "CC BY-IGO",
+      "coverage": {
+        "from": "2021-11-28",
+        "to": "2021-11-28",
+        "as_of": "2021-11-28"
+      },
+      "geographic_precision": "Point per settlement (12,494 records), each coded to its COD-AB subdistrict.",
+      "provides": [
+        "Used only to place IKMAA's village names into official COD-AB subdistricts; village points are never published"
+      ],
+      "public_display": "Not displayed; used for aggregation only.",
+      "limitations": "The publisher describes it as a gazetteer, not an authoritative list. Kurdish village names are transliterated inconsistently, so matching is fuzzy and restricted to the record's district; the method used for each assignment is recorded.",
+      "citation": "OCHA Iraq. Iraq – Populated Places (Cities, Villages, Towns), 2021. Humanitarian Data Exchange, CC BY-IGO.",
+      "retrieve": {
+        "url": "https://data.humdata.org/dataset/93170987-276d-4526-9e3d-c982759d8eba/resource/cf461e2e-4ae2-439d-a6c6-ec0c5e2f5bad/download/iraq-populated-places-2021-p-coded.xlsx",
+        "file": "iraq-populated-places-2021.xlsx"
+      }
+    },
+    {
+      "id": "aws-terrain-tiles",
+      "short": "Terrain Tiles (AWS / Mapzen)",
+      "title": "Terrain Tiles — global elevation tiles (terrarium encoding)",
+      "publisher": "Mapzen / Amazon Web Services Open Data (sources include SRTM, GMTED2010, ETOPO1)",
+      "published": null,
+      "accessed": "2026-10-04",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "type": "elevation-dataset",
+      "tier": "reference",
+      "confidence": "HIGH",
+      "coverage": null,
+      "geographic_precision": "~30–90 m elevation grid",
+      "provides": [
+        "Shaded relief on the map (context only)"
+      ],
+      "public_display": "Yes, with attribution.",
+      "limitations": "Context only; not used in any statistic.",
+      "citation": "Mapzen / AWS Terrain Tiles. https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "retrieve": null
+    },
+    {
+      "id": "pukmedia-halabja-2025",
+      "short": "PUKmedia — Halabja becomes Iraq's 19th governorate (2025)",
+      "title": "Halabja Officially Becomes Iraq's 19th Governorate Following Publication of Law",
+      "publisher": "PUKmedia",
+      "published": "2025-05-05",
+      "accessed": "2026-10-04",
+      "url": "https://www.pukmedia.com/EN/Details/78072",
+      "type": "media",
+      "tier": "media",
+      "confidence": "LOW",
+      "coverage": null,
+      "geographic_precision": "n/a",
+      "provides": [
+        "Halabja governorate law approved by Iraq's parliament (14 Apr 2025) and published in the Official Gazette (5 May 2025)"
+      ],
+      "public_display": "Yes.",
+      "limitations": "Media report; the Official Gazette text has not been reviewed.",
+      "citation": "PUKmedia. 'Halabja Officially Becomes Iraq's 19th Governorate Following Publication of Law', May 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "rudaw-2025-12-22",
+      "short": "Rudaw, 22 Dec 2025 (2025 casualties, IKMAA head)",
+      "title": "Landmine explosions killed dozen people in Kurdistan Region this year: Official",
+      "publisher": "Rudaw",
+      "published": "2025-12-22",
+      "accessed": "2026-10-04",
+      "url": "https://www.rudaw.net/english/kurdistan/221220252",
+      "type": "media",
+      "tier": "media",
+      "confidence": "LOW",
+      "coverage": {
+        "from": "2025-01-01",
+        "to": "2025-12-22",
+        "as_of": "2025-12-22"
+      },
+      "geographic_precision": "Governorate.",
+      "provides": [
+        "Statement by IKMAA head Jabar Mustafa: 28 victims in 2025 (12 killed, 16 injured); 13,600 victims since 1992; ~200 km² contaminated in the KRI"
+      ],
+      "public_display": "Yes, labelled as a media report of an official statement.",
+      "limitations": "Year not complete at time of statement; superseded by Article 7 (29 victims).",
+      "citation": "Rudaw. 'Landmine explosions killed dozen people in Kurdistan Region this year: Official', 22 December 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "rudaw-2026-01-12",
+      "short": "Rudaw, 12 Jan 2026 (Erbil 2025 statistics)",
+      "title": "Rudaw report on IKMAA Erbil directorate results for 2025",
+      "publisher": "Rudaw",
+      "published": "2026-01-12",
+      "accessed": "2026-10-04",
+      "url": "https://rudaw.net/english/kurdistan/120120261",
+      "type": "media",
+      "tier": "media",
+      "confidence": "LOW",
+      "coverage": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "as_of": "2025-12-31"
+      },
+      "geographic_precision": "Directorate (Erbil and Soran).",
+      "provides": [
+        "IKMAA Erbil director: 800,799 m² cleared in Erbil province and Soran in 2025; 1,616 AP mines, 2 AT mines, 23,163 UXO destroyed; 11 minefields handed over; 283 minefields remain in Erbil province; 10 civilian victims (6 killed)"
+      ],
+      "public_display": "Yes, labelled as a media report of an official statement.",
+      "limitations": "Units ('minefields') differ from Article 7 'hazard areas'.",
+      "citation": "Rudaw. Report on IKMAA Erbil results for 2025, 12 January 2026.",
+      "retrieve": null
+    },
+    {
+      "id": "shafaq-2025-10-28",
+      "short": "Shafaq News, 28 Oct 2025 (3,000+ minefields)",
+      "title": "Demining agency: +3k minefields still threaten Kurdistan Region",
+      "publisher": "Shafaq News",
+      "published": "2025-10-28",
+      "accessed": "2026-10-04",
+      "url": "https://shafaq.com/en/Kurdistan/Demining-agency-3k-minefields-still-threaten-Kurdistan-Region",
+      "type": "media",
+      "tier": "media",
+      "confidence": "LOW",
+      "coverage": {
+        "from": null,
+        "to": "2025-10-28",
+        "as_of": "2025-10-28"
+      },
+      "geographic_precision": "Region.",
+      "provides": [
+        "IKMAA: over 3,000 minefields remain; 576 of 776 km² cleared and returned; 35 deminers killed and 67 injured on duty"
+      ],
+      "public_display": "Yes, labelled as a media report of an official statement.",
+      "limitations": "Media summary; cumulative cleared figure conflicts with the 559 km² reported four months earlier.",
+      "citation": "Shafaq News. 'Demining agency: +3k minefields still threaten Kurdistan Region', 28 October 2025.",
+      "retrieve": null
+    },
+    {
+      "id": "newregion-2025-06-28",
+      "short": "The New Region, 28 Jun 2025 (776 / 559 / 217 km²)",
+      "title": "The New Region report quoting IKMAA technical director",
+      "publisher": "The New Region",
+      "published": "2025-06-28",
+      "accessed": "2026-10-04",
+      "url": "https://thenewregion.com/posts/2588",
+      "type": "media",
+      "tier": "media",
+      "confidence": "LOW",
+      "coverage": {
+        "from": null,
+        "to": "2025-06-28",
+        "as_of": "2025-06-28"
+      },
+      "geographic_precision": "Region.",
+      "provides": [
+        "IKMAA technical director: 776 km² contaminated in total, 559 km² demined, 217 km² remaining; ~13,500 victims over decades"
+      ],
+      "public_display": "Yes, labelled as a media report of an official statement.",
+      "limitations": "Media summary; '217 km² remaining' is larger than the official end-2024 AP figure (208.4 km²), possibly because it includes other explosive hazards.",
+      "citation": "The New Region. Report quoting IKMAA technical director Ali Miran, 28 June 2025.",
+      "retrieve": null
+    }
+  ]
+}

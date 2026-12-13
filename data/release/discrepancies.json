@@ -1,0 +1,219 @@
+[
+ {
+  "id": "kri-area-end-2024",
+  "title": "Remaining mined area in the KRI at the end of 2024",
+  "status": "partly-explained",
+  "summary": "Three different end-2024 totals: 208.39 km² (Article 7, Table 4), 214.28 km² (Mine Action Review, Table 5) and 215.8 km² (Mine Action Review, Table 1).",
+  "explanation": "The Article 7 district table covers legacy anti-personnel mines only; Mine Action Review's Table 5 adds 5.89 km² of improvised-mine areas, which accounts for the difference (208.39 + 5.89 = 214.28). The 215.8 km² in Mine Action Review's Table 1 (184.0 km² CHA + 31.8 km² SHA) does not match its own Table 5 (196.8 km² CHA + 17.4 km² SHA) and is unexplained.",
+  "display_rule": "Show the Article 7 figure for 'AP mines' and the Mine Action Review Table 5 figure for 'AP + improvised mines', each labelled; list the Table 1 figure here only.",
+  "observation_ids": [
+   "kri-ap-remaining-2024",
+   "kri-ap-plus-ied-2024-mar",
+   "kri-ap-mar-summary-2024"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-remaining-statements",
+  "title": "Remaining contamination quoted in media interviews (2025)",
+  "status": "partly-explained",
+  "summary": "IKMAA officials were quoted giving 217 km² remaining (June 2025) and about 200 km² (December 2025), against an official end-2025 Article 7 figure of 204.98 km² for AP mines plus 3.13 km² of improvised mines.",
+  "explanation": "The June figure is the 776 km² survey baseline minus a 559 km² cumulative clearance figure, and may include hazard types other than AP mines; the December figure is rounded. Official tables take precedence for the map.",
+  "display_rule": "Map and headline statistics use Article 7 figures; media statements are listed with their dates.",
+  "observation_ids": [
+   "kri-remaining-2025-statement",
+   "kri-remaining-2025-06-statement"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-cleared-cumulative",
+  "title": "Cumulative land cleared since the 2006 baseline",
+  "status": "unresolved",
+  "summary": "About 470 km² 'cleared or released' (IKMAA, Feb 2017); 559 km² demined (June 2025, media); 576 km² cleared and returned (October 2025, media).",
+  "explanation": "A 17 km² increase in four months is far above IKMAA's reported annual clearance (~2–3 km²), so the 2025 figures probably measure different things (e.g. released through survey vs cleared) or come from different baselines. No official breakdown has been published.",
+  "display_rule": "Show all three with dates; do not compute a single cumulative figure.",
+  "observation_ids": [
+   "kri-released-cumulative-2017",
+   "kri-cleared-cumulative-2025-06",
+   "kri-cleared-cumulative-2025-10"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-cmr",
+  "title": "Cluster munition remnant contamination in the KRI",
+  "status": "unresolved",
+  "summary": "End-2023: 2.91 km²; June 2024: close to 3 km²; end-2024: 1.31 km²; end-2025: 1.31 km² (Article 7) but 3.71 km² (IKMAA email to Mine Action Review).",
+  "explanation": "Mine Action Review notes the second-half-2024 drop occurred 'for reasons unknown' and that the KRI estimate 'has fluctuated from year to year'. Areas near the Türkiye border have not been surveyed for security reasons.",
+  "display_rule": "Show both end-2025 values side by side.",
+  "observation_ids": [
+   "kri-cmr-2023",
+   "kri-cmr-2024-06",
+   "kri-cmr-2024",
+   "kri-cmr-2025-art7",
+   "kri-cmr-2025-ikmaa"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-victims-2025",
+  "title": "Number of mine/ERW victims in 2025",
+  "status": "explained",
+  "summary": "28 victims (12 killed, 16 injured) quoted on 22 December 2025; 29 victims (12 killed, 17 injured) in the Article 7 report covering the full year.",
+  "explanation": "The media statement was made before the end of the year. The Article 7 figure covers 1 January–31 December 2025.",
+  "display_rule": "Use the Article 7 figure for 2025; list the earlier statement.",
+  "observation_ids": [
+   "kri-victims-2025-statement",
+   "kri-victims-2025-statement-killed"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-victims-2025-sex",
+  "title": "Sex of 2025 victims",
+  "status": "unresolved",
+  "summary": "The Article 7 narrative says all 2025 victims were male; its Table 41 lists one female victim (Dukan); IKMAA's head was quoted saying two were female.",
+  "explanation": "Internal inconsistency in the official report plus a differing media statement.",
+  "display_rule": "Show the table value and flag the inconsistency.",
+  "observation_ids": [
+   "kri-victims-2025-female-art7",
+   "kri-victims-2025-female-statement"
+  ],
+  "references": []
+ },
+ {
+  "id": "kri-victims-2025-device-table",
+  "title": "2025 victims by device vs by district",
+  "status": "unresolved",
+  "summary": "Article 7 Table 42 (victims by device) attributes 14 victims to Duhok and Erbil, while Table 40 (victims by district) gives 11. Accident reference MX-100018 appears twice with 2 victims each.",
+  "explanation": "Probable duplicated row in Table 42; both tables total 29.",
+  "display_rule": "Use Table 40 for geography and Table 42 only for device-type shares, with this note.",
+  "observation_ids": [],
+  "references": [
+   {
+    "file": "casualties/ikmaa_victims_by_device.csv",
+    "note": "2025 rows"
+   }
+  ]
+ },
+ {
+  "id": "kri-casualties-cumulative",
+  "title": "Cumulative casualties since the early 1990s",
+  "status": "unresolved",
+  "summary": "12,841 (official, to 2016, 'incomplete'); 13,993 (Landmine Monitor, since 1990, whose stated components add to 13,593); about 13,500 (June 2025, media); 13,600 since 1992 (December 2025, media).",
+  "explanation": "Different start years (1990/1991/1992), reporting dates and definitions; one source's components do not sum to its total. Historical casualty recording in Iraq is acknowledged to be incomplete.",
+  "display_rule": "Show as a range with every value and source; never as a single total.",
+  "observation_ids": [
+   "kri-casualties-cumulative-2017",
+   "kri-casualties-cumulative-lm",
+   "kri-casualties-cumulative-2025-06",
+   "kri-casualties-cumulative-2025-12"
+  ],
+  "references": []
+ },
+ {
+  "id": "mines-laid-estimate",
+  "title": "How many mines were laid?",
+  "status": "unresolved",
+  "summary": "3–5 million (1993 US State Department estimate, via MERIP); up to 10 million including Iranian mines (others, via MERIP); 7 million AP and AT mines (IKMAA, 2017).",
+  "explanation": "Undocumented estimates. Mine counts cannot be derived from area figures.",
+  "display_rule": "Show the range with sources; never present a single number.",
+  "observation_ids": [
+   "mines-laid-state-dept-1993",
+   "mines-laid-high-1995",
+   "mines-laid-ikmaa-2017"
+  ],
+  "references": [
+   {
+    "event_id": "estimate-mines-laid"
+   }
+  ]
+ },
+ {
+  "id": "dohuk-clearance-2024",
+  "title": "Clearance in Duhok in 2024: operator vs official totals",
+  "status": "unresolved",
+  "summary": "MAG reported clearing 347,748 m² in Duhok in 2024 — about twice the official total of 174,497 m² for all implementers in Duhok.",
+  "explanation": "Mine Action Review highlights the discrepancy between official and NGO results; possible causes include reporting periods or tasks not yet recorded in the IKMAA database.",
+  "display_rule": "Show both values on the clearance page.",
+  "observation_ids": [
+   "mag-dohuk-cleared-2024",
+   "ikmaa-dohuk-cleared-2024"
+  ],
+  "references": []
+ },
+ {
+  "id": "erbil-clearance-2025",
+  "title": "Clearance in Erbil in 2025",
+  "status": "partly-explained",
+  "summary": "800,799 m² (IKMAA Erbil director, January 2026, 'Erbil province and Soran') vs 756,620 m² (Article 7, Erbil directorate).",
+  "explanation": "The statement may include dangerous-area (battle-area) clearance or a different geographic scope.",
+  "display_rule": "Use Article 7 for charts; list the statement.",
+  "observation_ids": [
+   "erbil-cleared-2025-statement",
+   "erbil-cleared-2025-art7"
+  ],
+  "references": []
+ },
+ {
+  "id": "ied-cleared-2025",
+  "title": "Improvised-mine area cleared by IKMAA in 2025",
+  "status": "unresolved",
+  "summary": "Article 7 (covering 2025) Table 7 lists 950 m² cleared; the sentence introducing it says 790 m² and refers to 2024.",
+  "explanation": "Internal inconsistency, probably carried over from the previous year's report text.",
+  "display_rule": "Show the table value with this note.",
+  "observation_ids": [
+   "kri-ied-cleared-2025-table",
+   "kri-ied-cleared-2025-text"
+  ],
+  "references": []
+ },
+ {
+  "id": "apmbc-obs-ied-sha-2024",
+  "title": "IKMAA improvised-mine SHA area at end-2024",
+  "status": "partly-explained",
+  "summary": "APMBC Committee observations give 20 SHAs measuring 1,756,747 m²; Mine Action Review (citing the same Article 7 report) gives 20 SHAs measuring 725,144 m² (Duhok).",
+  "explanation": "1,756,747 m² is the Erbil CHA value in Mine Action Review's table, suggesting a transcription slip in the observations. Totals (5,886,922 m²) agree.",
+  "display_rule": "Use the Article 7 / Mine Action Review breakdown.",
+  "observation_ids": [],
+  "references": []
+ },
+ {
+  "id": "gre-mire-acres",
+  "title": "Gre Mire minefield size",
+  "status": "explained",
+  "summary": "IKMAA's release gives '27,000 square metres (approximately 11 acres)'.",
+  "explanation": "27,000 m² is about 6.7 acres (2.7 ha); the acre conversion in the release is wrong. The m² figure is used.",
+  "display_rule": "Show m² only.",
+  "observation_ids": [],
+  "references": [
+   {
+    "handover_id": "gre-mire-2025-10-20"
+   }
+  ]
+ },
+ {
+  "id": "ikmaa-annex-vs-table4",
+  "title": "Hazardous-area lists vs district tables in the 2023 and 2024 Article 7 reports",
+  "status": "unresolved",
+  "summary": "In the report covering 2023, the lists of individual hazardous areas (Annexes 4 and 5) add up to 3,175 areas and 206.00 km², while the district table (Table 4) gives 3,280 areas and 208.50 km²; 15 districts differ. In the report covering 2024 the lists add up to 3,256 areas and 210.63 km² against 3,156 areas and 208.39 km² in Table 4; 13 districts differ. In the report covering 2025 the lists and the table match in every district.",
+  "explanation": "The reports do not explain the difference. The lists and the table may have been produced from the database on different dates. Every row of the lists was extracted and its row numbers checked for gaps, so the difference is in the published reports themselves, not in the extraction. The per-district comparison is published with the data release (ikmaa_annex_reconciliation.json).",
+  "display_rule": "District totals (map district view, statistics) use Table 4. Subdistrict and village figures use the lists. For 2023 and 2024 these are marked with an asterisk and are not added up against Table 4. 2025 figures are consistent at every level.",
+  "observation_ids": [],
+  "references": [
+   {
+    "dataset": "subdistricts",
+    "year": "2023",
+    "annex_area_m2": "205996324",
+    "table4_area_m2": "208499906"
+   },
+   {
+    "dataset": "subdistricts",
+    "year": "2024",
+    "annex_area_m2": "210633633",
+    "table4_area_m2": "208391051"
+   }
+  ]
+ }
+]

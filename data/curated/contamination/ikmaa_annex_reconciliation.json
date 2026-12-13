@@ -1,0 +1,445 @@
+{
+ "iraq-art7-2024": {
+  "year": 2023,
+  "cha_rows": 3053,
+  "sha_rows": 122,
+  "reconciles_with_table4": false,
+  "mismatched_districts": [
+   {
+    "district": "Amedi",
+    "annex": {
+     "cha_count": 208,
+     "sha_count": 0,
+     "cha_area_m2": 9648743,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 225,
+     "sha_count": 0,
+     "cha_area_m2": 9726084,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Choman",
+    "annex": {
+     "cha_count": 165,
+     "sha_count": 0,
+     "cha_area_m2": 20959265,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 192,
+     "sha_count": 0,
+     "cha_area_m2": 21249265,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Dibs",
+    "annex": {
+     "cha_count": 1,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514
+    },
+    "table4": {
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514
+    }
+   },
+   {
+    "district": "Halabja",
+    "annex": {
+     "cha_count": 252,
+     "sha_count": 5,
+     "cha_area_m2": 12228699,
+     "sha_area_m2": 1265000
+    },
+    "table4": {
+     "cha_count": 256,
+     "sha_count": 5,
+     "cha_area_m2": 12308199,
+     "sha_area_m2": 1265000
+    }
+   },
+   {
+    "district": "Khanaqin",
+    "annex": {
+     "cha_count": 143,
+     "sha_count": 18,
+     "cha_area_m2": 9274319,
+     "sha_area_m2": 7949613
+    },
+    "table4": {
+     "cha_count": 148,
+     "sha_count": 19,
+     "cha_area_m2": 9734414,
+     "sha_area_m2": 7949613
+    }
+   },
+   {
+    "district": "Mergasur",
+    "annex": {
+     "cha_count": 21,
+     "sha_count": 0,
+     "cha_area_m2": 2055812,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 23,
+     "sha_count": 0,
+     "cha_area_m2": 2078812,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Penjwin",
+    "annex": {
+     "cha_count": 532,
+     "sha_count": 30,
+     "cha_area_m2": 25314143,
+     "sha_area_m2": 14726710
+    },
+    "table4": {
+     "cha_count": 542,
+     "sha_count": 31,
+     "cha_area_m2": 25594943,
+     "sha_area_m2": 14816710
+    }
+   },
+   {
+    "district": "Pshdar",
+    "annex": {
+     "cha_count": 293,
+     "sha_count": 40,
+     "cha_area_m2": 11404905,
+     "sha_area_m2": 1862000
+    },
+    "table4": {
+     "cha_count": 294,
+     "sha_count": 40,
+     "cha_area_m2": 11471405,
+     "sha_area_m2": 1862000
+    }
+   },
+   {
+    "district": "Said Sadiq",
+    "annex": {
+     "cha_count": 39,
+     "sha_count": 0,
+     "cha_area_m2": 1268110,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 40,
+     "sha_count": 0,
+     "cha_area_m2": 1268735,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Semel",
+    "annex": {
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 280260,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 365087,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Shaqlawa",
+    "annex": {
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Sharazur",
+    "annex": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 28500,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 2,
+     "sha_count": 8,
+     "cha_area_m2": 28500,
+     "sha_area_m2": 1728000
+    }
+   },
+   {
+    "district": "Sharbazher",
+    "annex": {
+     "cha_count": 740,
+     "sha_count": 6,
+     "cha_area_m2": 35884259,
+     "sha_area_m2": 1608000
+    },
+    "table4": {
+     "cha_count": 740,
+     "sha_count": 0,
+     "cha_area_m2": 35884259,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Soran",
+    "annex": {
+     "cha_count": 102,
+     "sha_count": 0,
+     "cha_area_m2": 21323168,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 116,
+     "sha_count": 0,
+     "cha_area_m2": 22095313,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Zakho",
+    "annex": {
+     "cha_count": 92,
+     "sha_count": 0,
+     "cha_area_m2": 5386411,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 109,
+     "sha_count": 0,
+     "cha_area_m2": 5545160,
+     "sha_area_m2": 0
+    }
+   }
+  ]
+ },
+ "iraq-art7-2025": {
+  "year": 2024,
+  "cha_rows": 3164,
+  "sha_rows": 92,
+  "reconciles_with_table4": false,
+  "mismatched_districts": [
+   {
+    "district": "Amedi",
+    "annex": {
+     "cha_count": 223,
+     "sha_count": 0,
+     "cha_area_m2": 9672330,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 206,
+     "sha_count": 0,
+     "cha_area_m2": 9594989,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Choman",
+    "annex": {
+     "cha_count": 188,
+     "sha_count": 0,
+     "cha_area_m2": 21128369,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 161,
+     "sha_count": 0,
+     "cha_area_m2": 20838369,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Dibs",
+    "annex": {
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514
+    },
+    "table4": {
+     "cha_count": 1,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514
+    }
+   },
+   {
+    "district": "Halabja",
+    "annex": {
+     "cha_count": 256,
+     "sha_count": 5,
+     "cha_area_m2": 12711041,
+     "sha_area_m2": 1265000
+    },
+    "table4": {
+     "cha_count": 252,
+     "sha_count": 5,
+     "cha_area_m2": 12631541,
+     "sha_area_m2": 1265000
+    }
+   },
+   {
+    "district": "Khanaqin",
+    "annex": {
+     "cha_count": 152,
+     "sha_count": 18,
+     "cha_area_m2": 9890639,
+     "sha_area_m2": 7949613
+    },
+    "table4": {
+     "cha_count": 147,
+     "sha_count": 18,
+     "cha_area_m2": 9430544,
+     "sha_area_m2": 7949613
+    }
+   },
+   {
+    "district": "Mergasur",
+    "annex": {
+     "cha_count": 23,
+     "sha_count": 0,
+     "cha_area_m2": 4376644,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 21,
+     "sha_count": 0,
+     "cha_area_m2": 4353644,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Penjwin",
+    "annex": {
+     "cha_count": 564,
+     "sha_count": 4,
+     "cha_area_m2": 38751543,
+     "sha_area_m2": 2685000
+    },
+    "table4": {
+     "cha_count": 555,
+     "sha_count": 4,
+     "cha_area_m2": 38521743,
+     "sha_area_m2": 2685000
+    }
+   },
+   {
+    "district": "Pshdar",
+    "annex": {
+     "cha_count": 295,
+     "sha_count": 39,
+     "cha_area_m2": 11771405,
+     "sha_area_m2": 1462000
+    },
+    "table4": {
+     "cha_count": 294,
+     "sha_count": 39,
+     "cha_area_m2": 11704905,
+     "sha_area_m2": 1462000
+    }
+   },
+   {
+    "district": "Said Sadiq",
+    "annex": {
+     "cha_count": 39,
+     "sha_count": 0,
+     "cha_area_m2": 1167735,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 38,
+     "sha_count": 0,
+     "cha_area_m2": 1167110,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Semel",
+    "annex": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 365087,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 280260,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Shaqlawa",
+    "annex": {
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Soran",
+    "annex": {
+     "cha_count": 115,
+     "sha_count": 0,
+     "cha_area_m2": 22227486,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 101,
+     "sha_count": 0,
+     "cha_area_m2": 21455341,
+     "sha_area_m2": 0
+    }
+   },
+   {
+    "district": "Zakho",
+    "annex": {
+     "cha_count": 109,
+     "sha_count": 0,
+     "cha_area_m2": 5545160,
+     "sha_area_m2": 0
+    },
+    "table4": {
+     "cha_count": 92,
+     "sha_count": 0,
+     "cha_area_m2": 5386411,
+     "sha_area_m2": 0
+    }
+   }
+  ]
+ },
+ "iraq-art7-2026": {
+  "year": 2025,
+  "cha_rows": 3122,
+  "sha_rows": 75,
+  "reconciles_with_table4": true,
+  "mismatched_districts": []
+ }
+}

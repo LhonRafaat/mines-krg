@@ -1,0 +1,164 @@
+{
+  "$comment": "Identification images for the hazard catalogue. Licence, author and source are NOT typed by hand: scripts/fetch-images.mjs reads them from the Wikimedia Commons API, rejects anything outside the licence allow-list or without a stated author/source, downloads a resized copy into public/images/hazards/ and records it in data/sources/image-manifest.json. Selection rules (docs/research/06-safety-and-privacy.md): every image checked visually against its label; no images of people handling, disarming or holding devices; no cutaway diagrams; prefer devices photographed as found (in the ground, weathered) because that is what people will actually encounter.",
+  "images": [
+    {
+      "id": "valmara-69-in-ground",
+      "hazard_id": "valmara-69",
+      "commons_title": "File:مین والمرا.JPG",
+      "context": "in-ground",
+      "caption": "A Valmara bounding mine partly exposed among dry grass, marked with a red flag. Note the thin prongs on top — touching them or a tripwire can set it off.",
+      "alt": "A metal cylindrical mine with several thin prongs on top, half hidden in dry grass and cracked earth, next to a red marker flag.",
+      "location_note": "Photographed in 2010; location not stated (uploader based in Iran)."
+    },
+    {
+      "id": "valmara-69-display",
+      "hazard_id": "valmara-69",
+      "commons_title": "File:Mines 501556 fh000026.jpg",
+      "context": "display",
+      "caption": "Inert Valmara 69 (centre, tan cylinder with prongs) at a public defence exhibition in Paris, 2005. A VS-50-type mine is at bottom right.",
+      "alt": "A tan plastic cylinder with a cluster of thin prongs on top, displayed on a table next to a smaller round tan mine.",
+      "location_note": "Exhibition display, Paris, 2005."
+    },
+    {
+      "id": "vs-50-weathered",
+      "hazard_id": "vs-50",
+      "commons_title": "File:VS 50 mines.JPG",
+      "context": "recovered",
+      "caption": "Weathered VS-50 anti-personnel mines after recovery. Years in the ground leave them dusty and discoloured — easy to mistake for a stone or a lid.",
+      "alt": "Four small round grey-brown mines, dirty and worn, in a wire tray on cracked dry ground.",
+      "location_note": "Photographed in 2010; location not stated."
+    },
+    {
+      "id": "ts-50-in-ground",
+      "hazard_id": "ts-50",
+      "commons_title": "File:مین ضد نفر TS 50.JPG",
+      "context": "in-ground",
+      "caption": "A TS-50 anti-personnel mine partly buried in dry soil, next to a red marker. Only the top is visible.",
+      "alt": "A small round pale mine almost covered by dry clods of earth, with a small red marker beside it.",
+      "location_note": "Photographed in 2012; location not stated."
+    },
+    {
+      "id": "pmn-reference",
+      "hazard_id": "pmn",
+      "commons_title": "File:PMN-1.jpg",
+      "context": "display",
+      "caption": "A Soviet-design PMN anti-personnel blast mine (inert example). HRW found an Iraqi-made derivative, the PMN-HGE, widely in Kurdistan in 1991–92.",
+      "alt": "A round, dark green mine with a rubber-covered top, lying on a wooden surface.",
+      "location_note": "Inert example, photographed 2007."
+    },
+    {
+      "id": "pomz-2-reference",
+      "hazard_id": "pomz",
+      "commons_title": "File:POMZ-2 1 (ORDATA).jpg",
+      "context": "reference",
+      "caption": "POMZ-2 stake mine: a ridged fragmentation body on a wooden or metal stake, normally set upright and fired by a tripwire.",
+      "alt": "A dark cylindrical body with grid-like ridges mounted on a pointed stake, with a small fuze and ring at one end.",
+      "location_note": "US Department of Defense ORDATA reference photograph.",
+      "credit_display": "US Department of Defense — ORDATA ordnance database"
+    },
+    {
+      "id": "pmd-6-reference",
+      "hazard_id": "pmd-6",
+      "commons_title": "File:PMD-6 1 (ORDATA).jpg",
+      "context": "reference",
+      "caption": "PMD-6 wooden box mine. Decayed wood makes these mines unpredictable — and they contain almost no metal.",
+      "alt": "A small, weathered rectangular wooden box with a hinged lid.",
+      "location_note": "US Department of Defense ORDATA reference photograph.",
+      "credit_display": "US Department of Defense — ORDATA ordnance database"
+    },
+    {
+      "id": "m14-reference",
+      "hazard_id": "m14",
+      "commons_title": "File:M14 (Mine).jpg",
+      "context": "display",
+      "caption": "An M14 anti-personnel mine (museum example) — smaller than a hand, mostly plastic, and very hard to see in soil.",
+      "alt": "A small dark cylindrical mine with a pressure plate on top, on a grey cloth.",
+      "location_note": "Museum example, photographed 2010.",
+      "credit_display": "MoserB (German Wikipedia)"
+    },
+    {
+      "id": "tm-46-in-ground",
+      "hazard_id": "tm-46",
+      "commons_title": "File:TM-46 AP-mine.JPEG",
+      "context": "in-ground",
+      "caption": "A TM-46 anti-tank mine set in a shallow hole (training area). Anti-tank mines are large, but once covered with soil or vegetation they disappear.",
+      "alt": "A large round olive-green metal mine with a central fuze, sitting in a shallow hole in reddish soil.",
+      "location_note": "Training photograph, Camp Lejeune, USA, 1986.",
+      "credit_display": "US Department of Defense (DoD Media, 1986)"
+    },
+    {
+      "id": "tm-46-display",
+      "hazard_id": "tm-46",
+      "commons_title": "File:TM-46.jpg",
+      "context": "display",
+      "caption": "TM-46 anti-tank mine (inert example), showing the carrying handle and the central fuze.",
+      "alt": "A large round olive-green metal mine with a fuze in the centre and a folding wire handle.",
+      "location_note": "Inert example, photographed 2007."
+    },
+    {
+      "id": "vs-2-2-iraq",
+      "hazard_id": "vs-2-2",
+      "commons_title": "File:VS-2.2 mine - DM-SD-07-17327.jpg",
+      "context": "found-in-iraq",
+      "caption": "An Italian VS-2.2 anti-tank mine seized in Iraq in September 2004 — the same model HRW documented in Kurdish minefields in 1991–92.",
+      "alt": "A large round tan plastic mine with a ribbed rim, lying on reddish ground.",
+      "location_note": "Iraq, 2004 (US Marine Corps photograph)."
+    },
+    {
+      "id": "rockeye-kuwait-1991",
+      "hazard_id": "mk-118",
+      "commons_title": "File:Rockeye bomblets.jpg",
+      "context": "as-found",
+      "caption": "Unexploded Rockeye bomblets stuck point-down in a road in north-eastern Kuwait, March 1991. Submunitions often look like small finned tubes or cans — never pick them up.",
+      "alt": "Two small finned metal bomblets sticking upright out of a gravel road surface in the desert.",
+      "location_note": "Kuwait, March 1991."
+    },
+    {
+      "id": "uxo-baghdad-2009",
+      "hazard_id": "artillery-projectiles",
+      "commons_title": "File:U.S., Iraqi Troops Find Unexploded Ordnance Outside Baghdad DVIDS202488.jpg",
+      "context": "found-in-iraq",
+      "caption": "A cache of rusted artillery shells and mortar bombs found outside Baghdad, 2009. Old munitions stay dangerous for decades; corrosion can make them more unstable, not less.",
+      "alt": "A heap of rusty, dust-covered artillery shells and finned mortar bombs lying on the ground.",
+      "location_note": "Near Baghdad, Iraq, 2009 (US Army photograph)."
+    },
+    {
+      "id": "uxo-scattered-iraq-2005",
+      "hazard_id": "unknown-uxo",
+      "commons_title": "File:USMC-050526-M-1758Y-009.jpg",
+      "context": "found-in-iraq",
+      "caption": "Mixed unexploded items scattered on the ground in Iraq: fuzes, mortar bombs, cartridges and fragments. In real life UXO often looks like scrap metal.",
+      "alt": "Scattered blackened metal objects on dusty ground: finned mortar bombs, small cylindrical fuzes, a ring-shaped part and debris.",
+      "location_note": "Al Anbar, Iraq, 2005 (US Marine Corps photograph)."
+    },
+    {
+      "id": "wp-mortars-iraq-2004",
+      "hazard_id": "white-phosphorus",
+      "commons_title": "File:USMC-041229-M-0095Z-117.jpg",
+      "context": "found-in-iraq",
+      "caption": "More than 500 white phosphorus mortar rounds recovered from a cache in Iraq, 2004, before destruction.",
+      "alt": "Long rows of brown mortar rounds laid out on sandy ground, with soldiers and a building in the background.",
+      "location_note": "Iraq, December 2004 (US Marine Corps photograph).",
+      "credit_display": "US Marine Corps (photo 041229-M-0095Z-117)"
+    },
+    {
+      "id": "rpg-unexploded",
+      "hazard_id": "rockets",
+      "commons_title": "File:USMC-0802-M-9719V-120.jpg",
+      "context": "as-found",
+      "caption": "An unexploded rocket-propelled grenade lying on the ground where it landed. A fired round that did not explode can go off if moved.",
+      "alt": "A tapered metal rocket-propelled grenade warhead lying on bare sandy ground.",
+      "location_note": "Afghanistan, 2008 (US Marine Corps photograph) — shown because the RPG-7 is among the rockets most often found in the Kurdistan Region."
+    },
+    {
+      "id": "iraqi-bomb-tehran-1980",
+      "hazard_id": "aircraft-bombs",
+      "commons_title": "File:Iraqi unexploded bomb fallen on Ekbatan.jpg",
+      "context": "historical",
+      "caption": "An unexploded Iraqi aircraft bomb near Tehran's Mehrabad airport in the first days of the Iran–Iraq War (published in Jomhouri Eslami newspaper, 1982).",
+      "alt": "Black-and-white photograph of a large bomb lying on the ground beside a truck, with apartment blocks behind.",
+      "location_note": "Tehran, Iran, 1980.",
+      "credit_display": "Jomhouri Eslami newspaper (1982)"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+[
+ {
+  "map_unit_id": "amedi",
+  "names": [
+   "Al-Amadiya",
+   "العمادية"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG09Q01N01",
+    "name": "Barwari Bala",
+    "name_ar": "برواري بالا"
+   },
+   {
+    "pcode": "IQG09Q01N02",
+    "name": "Markaz Al-Amadiya",
+    "name_ar": "مركز العمادية"
+   },
+   {
+    "pcode": "IQG09Q01N03",
+    "name": "Nerwa Rekan",
+    "name_ar": "نروة ريكان"
+   },
+   {
+    "pcode": "IQG09Q01N04",
+    "name": "Sarsank",
+    "name_ar": "سرسنك"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "duhok",
+  "names": [
+   "Duhok",
+   "دهوك"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG09Q02N01",
+    "name": "Al-Duski",
+    "name_ar": "الدوسكي"
+   },
+   {
+    "pcode": "IQG09Q02N02",
+    "name": "Markaz Duhok",
+    "name_ar": "مركز دهوك"
+   },
+   {
+    "pcode": "IQG09Q02N03",
+    "name": "Zawita",
+    "name_ar": "زاويتة"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "sumail",
+  "names": [
+   "Sumail",
+   "سميل"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG09Q03N01",
+    "name": "Bateel",
+    "name_ar": "باتيل"
+   },
+   {
+    "pcode": "IQG09Q03N02",
+    "name": "Fayde",
+    "name_ar": "فايدة"
+   },
+   {
+    "pcode": "IQG09Q03N03",
+    "name": "Markaz Sumail",
+    "name_ar": "مركز سميل"
+   },
+   {
+    "pcode": "IQG09Q03N04",
+    "name": "Sindi",
+    "name_ar": "سندي"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "zakho",
+  "names": [
+   "Zakho",
+   "زاخو"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG09Q04N02",
+    "name": "Batifa",
+    "name_ar": "باتيفا"
+   },
+   {
+    "pcode": "IQG09Q04N03",
+    "name": "Dercar",
+    "name_ar": "دركار"
+   },
+   {
+    "pcode": "IQG09Q04N01",
+    "name": "Markaz Zakho",
+    "name_ar": "مركز زاخو"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "aqra",
+  "names": [
+   "Aqra",
+   "عقرة"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG15Q01N01",
+    "name": "Bardarash",
+    "name_ar": "بردرش"
+   },
+   {
+    "pcode": "IQG15Q01N02",
+    "name": "Begeel",
+    "name_ar": "بجيل"
+   },
+   {
+    "pcode": "IQG15Q01N04",
+    "name": "Dinarta",
+    "name_ar": "دينارتة"
+   },
+   {
+    "pcode": "IQG15Q01N03",
+    "name": "Kurdsein",
+    "name_ar": "كردسين"
+   },
+   {
+    "pcode": "IQG15Q01N05",
+    "name": "Markaz Aqra",
+    "name_ar": "مركز عقرة"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "shikhan",
+  "names": [
+   "Al-Shikhan",
+   "الشيخان"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG15Q06N03",
+    "name": "Atreesh",
+    "name_ar": "ئةتريش"
+   },
+   {
+    "pcode": "IQG15Q06N01",
+    "name": "Markaz Al-Shikhan",
+    "name_ar": "مركز الشيخان"
+   },
+   {
+    "pcode": "IQG15Q06N02",
+    "name": "Qasruk",
+    "name_ar": "قسروك"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "rawanduz-zibar",
+  "names": [
+   "Al-Zibar",
+   "Rawanduz",
+   "الزيبار",
+   "راوندوز"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG11Q05N03",
+    "name": "Balak",
+    "name_ar": "بالك"
+   },
+   {
+    "pcode": "IQG11Q01N01",
+    "name": "Barzan",
+    "name_ar": "بارزان"
+   },
+   {
+    "pcode": "IQG11Q05N06",
+    "name": "Bradost",
+    "name_ar": "برادوست"
+   },
+   {
+    "pcode": "IQG11Q05N02",
+    "name": "Diana",
+    "name_ar": "ديانا"
+   },
+   {
+    "pcode": "IQG11Q05N07",
+    "name": "Haji Omaran",
+    "name_ar": "الحج عمران"
+   },
+   {
+    "pcode": "IQG11Q05N04",
+    "name": "Khailfan",
+    "name_ar": "خليفان"
+   },
+   {
+    "pcode": "IQG11Q05N01",
+    "name": "Markaz Rawanduz",
+    "name_ar": "مركز راوندوز"
+   },
+   {
+    "pcode": "IQG11Q01N02",
+    "name": "Mazouri Bala",
+    "name_ar": "مزوري بالا"
+   },
+   {
+    "pcode": "IQG11Q05N05",
+    "name": "Mergasur",
+    "name_ar": "ميركة سور"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "erbil",
+  "names": [
+   "Erbil",
+   "اربيل"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG11Q02N02",
+    "name": "Markaz Erbil",
+    "name_ar": "مركز اربيل"
+   },
+   {
+    "pcode": "IQG11Q02N01",
+    "name": "Qushtappa",
+    "name_ar": "قوش تبه"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "koysinjaq",
+  "names": [
+   "Koysinjaq",
+   "كويسنجق"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG11Q03N03",
+    "name": "Markaz Koysinjaq",
+    "name_ar": "مركز كويسنجق"
+   },
+   {
+    "pcode": "IQG11Q03N02",
+    "name": "Shorsh",
+    "name_ar": "سورش"
+   },
+   {
+    "pcode": "IQG11Q03N01",
+    "name": "Taq Taq",
+    "name_ar": "طق طق"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "makhmour",
+  "names": [
+   "Makhmour",
+   "مخمور"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG11Q04N03",
+    "name": "Dibaga",
+    "name_ar": "ديبكة"
+   },
+   {
+    "pcode": "IQG11Q04N04",
+    "name": "Gwyer",
+    "name_ar": "الكوير"
+   },
+   {
+    "pcode": "IQG11Q04N02",
+    "name": "Markaz Makhmour",
+    "name_ar": "مركز مخمور"
+   },
+   {
+    "pcode": "IQG11Q04N01",
+    "name": "Qaraj",
+    "name_ar": "القرج"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "shaqlawa",
+  "names": [
+   "Shaqlawa",
+   "شقلاوة"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG11Q06N03",
+    "name": "Harir",
+    "name_ar": "ديرة حرير"
+   },
+   {
+    "pcode": "IQG11Q06N01",
+    "name": "Khoshnaw",
+    "name_ar": "خوشناو"
+   },
+   {
+    "pcode": "IQG11Q06N02",
+    "name": "Salah Al-Din",
+    "name_ar": "صلاح الدين"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "sulaymaniyah",
+  "names": [
+   "Al-Sulaymaniyah",
+   "السليمانية"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q01N01",
+    "name": "Bazian",
+    "name_ar": "بازيان"
+   },
+   {
+    "pcode": "IQG06Q01N02",
+    "name": "Qaradagh",
+    "name_ar": "قره داغ"
+   },
+   {
+    "pcode": "IQG06Q01N03",
+    "name": "Sarchnar",
+    "name_ar": "سرجنار"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "chamchamal",
+  "names": [
+   "Chamchamal",
+   "جمجمال"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q02N01",
+    "name": "Agjalare",
+    "name_ar": "ئاغجة لةر"
+   },
+   {
+    "pcode": "IQG06Q02N04",
+    "name": "Cenkaw",
+    "name_ar": "سنكاو"
+   },
+   {
+    "pcode": "IQG06Q02N03",
+    "name": "Kadr Karam",
+    "name_ar": "قادر كرم"
+   },
+   {
+    "pcode": "IQG06Q02N02",
+    "name": "Markaz Chamchamal",
+    "name_ar": "مركز جمجمال"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "derbendikhan",
+  "names": [
+   "Derbendikhan",
+   "دربندخان"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q03N01",
+    "name": "Markaz Derbendikhan",
+    "name_ar": "مركز دربندخان"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "dokan",
+  "names": [
+   "Dokan",
+   "دوكان"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q04N01",
+    "name": "Gnareen",
+    "name_ar": "جنارين"
+   },
+   {
+    "pcode": "IQG06Q04N02",
+    "name": "Sourdash",
+    "name_ar": "سورداش"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "halabcha",
+  "names": [
+   "Halabcha",
+   "حلبجة"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q05N01",
+    "name": "Beyara",
+    "name_ar": "بيارة"
+   },
+   {
+    "pcode": "IQG06Q05N02",
+    "name": "Khourmal",
+    "name_ar": "خورمال"
+   },
+   {
+    "pcode": "IQG06Q05N03",
+    "name": "Markaz Halabja",
+    "name_ar": "مركز حلبجة"
+   },
+   {
+    "pcode": "IQG06Q05N04",
+    "name": "Shahrazur",
+    "name_ar": "شهرزور"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "kalar",
+  "names": [
+   "Kalar",
+   "كلار"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q06N02",
+    "name": "Bebaz",
+    "name_ar": "بيباز"
+   },
+   {
+    "pcode": "IQG06Q06N01",
+    "name": "Markaz Kalar",
+    "name_ar": "مركز كلار"
+   },
+   {
+    "pcode": "IQG06Q06N03",
+    "name": "Tilako",
+    "name_ar": "تيلاكو"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "panjwin",
+  "names": [
+   "Panjwin",
+   "بنجوين"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q07N01",
+    "name": "Karmak",
+    "name_ar": "كرمك"
+   },
+   {
+    "pcode": "IQG06Q07N02",
+    "name": "Markaz Panjwin",
+    "name_ar": "مركز بنجوين"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "pshdar",
+  "names": [
+   "Pshdar",
+   "بشدر"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q08N01",
+    "name": "Hero",
+    "name_ar": "هيرو"
+   },
+   {
+    "pcode": "IQG06Q08N03",
+    "name": "Markaz Pshdar",
+    "name_ar": "مركز بشدر"
+   },
+   {
+    "pcode": "IQG06Q08N02",
+    "name": "Nawdasht",
+    "name_ar": "ناودشت"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "rania",
+  "names": [
+   "Rania",
+   "رانية"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q09N03",
+    "name": "Bitwana",
+    "name_ar": "بتوانه"
+   },
+   {
+    "pcode": "IQG06Q09N02",
+    "name": "Markaz Rania",
+    "name_ar": "مركز رانية"
+   },
+   {
+    "pcode": "IQG06Q09N01",
+    "name": "Mirka",
+    "name_ar": "ميركه"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "sharbazher",
+  "names": [
+   "Sharbazher",
+   "شهربازار"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG06Q10N02",
+    "name": "Markaz Sharbazher",
+    "name_ar": "مركز شهربازار"
+   },
+   {
+    "pcode": "IQG06Q10N04",
+    "name": "Mawat",
+    "name_ar": "ماوت"
+   },
+   {
+    "pcode": "IQG06Q10N01",
+    "name": "Saruchik",
+    "name_ar": "سروجك"
+   },
+   {
+    "pcode": "IQG06Q10N03",
+    "name": "Siwail",
+    "name_ar": "سويل"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "kifri",
+  "names": [
+   "Kifri",
+   "كفري"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG10Q06N01",
+    "name": "Jabarra",
+    "name_ar": "جبارة"
+   },
+   {
+    "pcode": "IQG10Q06N02",
+    "name": "Markaz Kifri",
+    "name_ar": "مركز كفري"
+   },
+   {
+    "pcode": "IQG10Q06N03",
+    "name": "Qara Tabe",
+    "name_ar": "قرة تبة"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "khanaqin",
+  "names": [
+   "Khanaqin",
+   "خانقين"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG10Q05N01",
+    "name": "Al-Saadiya",
+    "name_ar": "السعدية"
+   },
+   {
+    "pcode": "IQG10Q05N04",
+    "name": "Jalawla",
+    "name_ar": "جلولاء"
+   },
+   {
+    "pcode": "IQG10Q05N02",
+    "name": "Markaz Khanaqin",
+    "name_ar": "مركز خانقين"
+   },
+   {
+    "pcode": "IQG10Q05N03",
+    "name": "Midan",
+    "name_ar": "ميدان"
+   },
+   {
+    "pcode": "IQG10Q05N05",
+    "name": "Qaratu",
+    "name_ar": "قرة تو"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "dibis",
+  "names": [
+   "Dibis",
+   "دبس"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG13Q03N03",
+    "name": "Altun Qupri",
+    "name_ar": "التون كوبري"
+   },
+   {
+    "pcode": "IQG13Q03N02",
+    "name": "Markaz Dibis",
+    "name_ar": "مركز الدبس"
+   },
+   {
+    "pcode": "IQG13Q03N01",
+    "name": "Sarkran",
+    "name_ar": "سركران"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "kirkuk",
+  "names": [
+   "Kirkuk",
+   "كركوك"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG13Q04N03",
+    "name": "Al-Multaka",
+    "name_ar": "الملتقى"
+   },
+   {
+    "pcode": "IQG13Q04N02",
+    "name": "Lilan",
+    "name_ar": "ليلان"
+   },
+   {
+    "pcode": "IQG13Q04N06",
+    "name": "Markaz Kirkuk",
+    "name_ar": "مركز كركوك"
+   },
+   {
+    "pcode": "IQG13Q04N07",
+    "name": "Qura Hanjeer",
+    "name_ar": "قرة هنجير"
+   },
+   {
+    "pcode": "IQG13Q04N05",
+    "name": "Shwan",
+    "name_ar": "شوان"
+   },
+   {
+    "pcode": "IQG13Q04N01",
+    "name": "Taza Khormato",
+    "name_ar": "تازة خورماتو"
+   },
+   {
+    "pcode": "IQG13Q04N04",
+    "name": "Yaijy",
+    "name_ar": "يايجي"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "hamdaniya",
+  "names": [
+   "Al-Hamdaniya",
+   "الحمدانية"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG15Q03N02",
+    "name": "Bartilla",
+    "name_ar": "برطلة"
+   },
+   {
+    "pcode": "IQG15Q03N03",
+    "name": "Markaz Al-Hamdaniya",
+    "name_ar": "مركز الحمدانية"
+   },
+   {
+    "pcode": "IQG15Q03N01",
+    "name": "Namroud",
+    "name_ar": "نمرود"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "mosul",
+  "names": [
+   "Al-Mosul",
+   "الموصل"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG15Q05N04",
+    "name": "Al-Muhamadath",
+    "name_ar": "المحمداث"
+   },
+   {
+    "pcode": "IQG15Q05N01",
+    "name": "Al-Qayarra",
+    "name_ar": "القيارة"
+   },
+   {
+    "pcode": "IQG15Q05N03",
+    "name": "Bashiqa",
+    "name_ar": "بعشيقة"
+   },
+   {
+    "pcode": "IQG15Q05N02",
+    "name": "Hammam Al-Alil",
+    "name_ar": "حمام العليل"
+   }
+  ]
+ },
+ {
+  "map_unit_id": "tilkaef",
+  "names": [
+   "Tilkaef",
+   "تلكيف"
+  ],
+  "subdistricts": [
+   {
+    "pcode": "IQG15Q09N02",
+    "name": "Al-Qosh",
+    "name_ar": "القوش"
+   },
+   {
+    "pcode": "IQG15Q09N01",
+    "name": "Markaz Tilkaef",
+    "name_ar": "مركز تلكيف"
+   },
+   {
+    "pcode": "IQG15Q09N03",
+    "name": "Wana",
+    "name_ar": "وانة"
+   }
+  ]
+ }
+]

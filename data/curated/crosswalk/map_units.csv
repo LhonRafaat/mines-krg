@@ -1,0 +1,29 @@
+map_unit_id,name,cod_ab_admin2_pcodes,cod_ab_governorate,role,note
+amedi,Al-Amadiya (Amedi),IQG09Q01,Duhok,kri,
+duhok,Duhok,IQG09Q02,Duhok,kri,
+sumail,Sumail (Semel),IQG09Q03,Duhok,kri,
+zakho,Zakho,IQG09Q04,Duhok,kri,
+aqra,Aqra (Akre),IQG15Q01,Ninewa,ikmaa-outside-kri-governorates,COD-AB places Aqra in Ninewa governorate; IKMAA reports it under its Duhok directorate.
+shikhan,Al-Shikhan (Shekhan),IQG15Q06,Ninewa,ikmaa-outside-kri-governorates,COD-AB places Al-Shikhan in Ninewa governorate; IKMAA reports it under its Duhok directorate.
+rawanduz-zibar,Rawanduz and Al-Zibar (Soran / Choman / Mergasur),IQG11Q05|IQG11Q01,Erbil,kri,"Composite unit. The KRG districts Soran, Choman and Mergasur used by IKMAA are carved from the COD-AB districts Rawanduz and Al-Zibar and cannot be separated without official KRG boundaries, so their figures are mapped together and itemised in the panel."
+erbil,Erbil,IQG11Q02,Erbil,kri,
+koysinjaq,Koysinjaq,IQG11Q03,Erbil,kri,
+makhmour,Makhmour,IQG11Q04,Erbil,kri,Administration has changed since 2017; IKMAA lists improvised-mine areas here (Table 6).
+shaqlawa,Shaqlawa,IQG11Q06,Erbil,kri,
+sulaymaniyah,Al-Sulaymaniyah (Slemani / Qaradagh),IQG06Q01,Al-Sulaymaniyah,kri,IKMAA reports Slemani and Qaradagh separately; both lie within this COD-AB district.
+chamchamal,Chamchamal,IQG06Q02,Al-Sulaymaniyah,kri,
+derbendikhan,Derbendikhan (Darbandikhan),IQG06Q03,Al-Sulaymaniyah,kri,
+dokan,Dokan (Dukan),IQG06Q04,Al-Sulaymaniyah,kri,
+halabcha,Halabja (incl. Sharazur and Said Sadiq),IQG06Q05,Al-Sulaymaniyah,kri,"Composite unit. Halabja became Iraq's 19th governorate in 2025; COD-AB (last reviewed Dec 2024) still shows it as Halabcha district of Al-Sulaymaniyah. IKMAA reports Halabja, Sharazur and Said Sadiq separately; Said Sadiq is assigned here because COD-AB's Shahrazur subdistrict covers the Sharazur plain — this assignment is approximate."
+kalar,Kalar,IQG06Q06,Al-Sulaymaniyah,kri,Part of the KRG Garmiyan administration (IKMAA Garmian directorate).
+panjwin,Panjwin (Penjwin),IQG06Q07,Al-Sulaymaniyah,kri,
+pshdar,Pshdar,IQG06Q08,Al-Sulaymaniyah,kri,
+rania,Rania (Ranya),IQG06Q09,Al-Sulaymaniyah,kri,
+sharbazher,Sharbazher (incl. Mawat),IQG06Q10,Al-Sulaymaniyah,kri,
+kifri,Kifri,IQG10Q06,Diyala,ikmaa-outside-kri-governorates,COD-AB places Kifri in Diyala governorate; IKMAA reports it under 'Slemani' (Garmian directorate).
+khanaqin,Khanaqin,IQG10Q05,Diyala,ikmaa-outside-kri-governorates,"COD-AB places Khanaqin in Diyala governorate; IKMAA reports it under 'Slemani'. The DMA also records improvised-mine areas in Khanaqin, and IKMAA notes that some boundary-area records are to be transferred to the DMA — overlap between the two databases is possible."
+dibis,Dibis (Dibs),IQG13Q03,Kirkuk,ikmaa-outside-kri-governorates,COD-AB places Dibis in Kirkuk governorate; IKMAA reports it under 'Slemani' (hazards in Prde / Altun Kupri subdistrict).
+kirkuk,Kirkuk,IQG13Q04,Kirkuk,ikmaa-outside-kri-governorates,COD-AB places Kirkuk district in Kirkuk governorate; IKMAA reports it under 'Slemani'.
+hamdaniya,Al-Hamdaniya,IQG15Q03,Ninewa,ikmaa-outside-kri-governorates,IKMAA lists improvised-mine areas here (Table 6) under its Duhok directorate.
+mosul,Al-Mosul (Bashiqa),IQG15Q05,Ninewa,ikmaa-outside-kri-governorates,IKMAA lists one improvised-mine area in Bashiqa subdistrict (Table 6).
+tilkaef,Tilkaef,IQG15Q09,Ninewa,ikmaa-outside-kri-governorates,IKMAA lists improvised-mine areas here (Table 6).

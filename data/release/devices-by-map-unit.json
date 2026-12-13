@@ -1,0 +1,141 @@
+{
+ "amedi": {
+  "2024": {
+   "ts-50": 5,
+   "valmara-69": 2,
+   "fuzes-detonators": 4,
+   "unknown-uxo": 3,
+   "mortar-bombs": 2,
+   "small-arms-ammunition": 14,
+   "var-40": 2,
+   "vs-50": 2
+  }
+ },
+ "duhok": {
+  "2024": {
+   "grenades": 1,
+   "valmara-69": 76,
+   "fuzes-detonators": 1,
+   "vs-50": 8,
+   "mortar-bombs": 1
+  }
+ },
+ "rawanduz-zibar": {
+  "2024": {
+   "grenades": 10,
+   "m14": 113,
+   "sb-33": 14,
+   "ts-50": 20,
+   "type-72": 7,
+   "valmara-69": 390,
+   "vs-50": 30,
+   "vst-illumination": 1,
+   "fuzes-detonators": 10,
+   "mortar-bombs": 43,
+   "artillery-projectiles": 13,
+   "rockets": 22,
+   "pomz": 6,
+   "var-40": 44
+  }
+ },
+ "koysinjaq": {
+  "2024": {
+   "mk2-recorded": 21,
+   "valmara-69": 33,
+   "fuzes-detonators": 4,
+   "mortar-bombs": 27,
+   "rockets": 1,
+   "grenades": 1,
+   "pomz": 1,
+   "unknown-uxo": 81,
+   "artillery-projectiles": 5
+  }
+ },
+ "shaqlawa": {
+  "2024": {
+   "vs-50": 2
+  }
+ },
+ "chamchamal": {
+  "2024": {
+   "aircraft-bombs": 1,
+   "mortar-bombs": 4
+  }
+ },
+ "halabcha": {
+  "2024": {
+   "type-72": 159,
+   "vs-50": 150,
+   "rockets": 1,
+   "mortar-bombs": 1
+  }
+ },
+ "kalar": {
+  "2024": {
+   "valmara-69": 2,
+   "vs-50": 59,
+   "fuzes-detonators": 28
+  }
+ },
+ "khanaqin": {
+  "2024": {
+   "fuzes-detonators": 2,
+   "artillery-projectiles": 1
+  }
+ },
+ "kirkuk": {
+  "2024": {
+   "valmara-69": 10,
+   "fuzes-detonators": 14,
+   "mortar-bombs": 14
+  }
+ },
+ "panjwin": {
+  "2024": {
+   "valmara-69": 236,
+   "vs-50": 16,
+   "Misc Explosive Devices: Unknown": 30,
+   "blu-63": 5,
+   "grenades": 3,
+   "improvised-mines": 1,
+   "tm-46": 1,
+   "type-63": 12,
+   "fuzes-detonators": 8,
+   "Misc Explosive Devices: Illumination": 1,
+   "rockets": 7,
+   "artillery-projectiles": 14,
+   "mortar-bombs": 95
+  }
+ },
+ "sharbazher": {
+  "2024": {
+   "m14": 13,
+   "pmn": 19,
+   "valmara-69": 82,
+   "vs-50": 114,
+   "artillery-projectiles": 3,
+   "mortar-bombs": 18,
+   "aircraft-bombs": 1,
+   "grenades": 4,
+   "ts-50": 237,
+   "type-72": 70,
+   "vst-illumination": 14,
+   "fuzes-detonators": 4,
+   "rockets": 6,
+   "unknown-uxo": 3
+  }
+ },
+ "sulaymaniyah": {
+  "2024": {
+   "valmara-69": 18,
+   "fuzes-detonators": 1,
+   "mortar-bombs": 217,
+   "rockets": 1,
+   "no-4": 11,
+   "pomz": 2,
+   "type-72": 14,
+   "vs-50": 411,
+   "artillery-projectiles": 9
+  }
+ }
+}

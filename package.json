@@ -3,25 +3,42 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/copy-maplibre.mjs && next dev",
+    "build": "node scripts/copy-maplibre.mjs && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "data:fetch": "node scripts/fetch-sources.mjs",
+    "data:extract": "python3 scripts/extract/art7_ikmaa_tables.py && python3 scripts/extract/art7_ikmaa_annexes.py && python3 scripts/extract/match_subdistricts.py",
+    "data:curate": "python3 scripts/extract/curate_hazard_areas.py",
+    "data:geo": "node scripts/build-geo.mjs",
+    "data:release": "node scripts/build-release.mjs",
+    "data:all": "pnpm data:fetch && pnpm data:extract && pnpm data:geo && pnpm data:images && pnpm data:release",
+    "db:up": "docker compose up -d db",
+    "db:load": "node scripts/load-postgis.mjs --reset",
+    "data:images": "node scripts/fetch-images.mjs"
   },
   "dependencies": {
+    "maplibre-gl": "^6.12.0",
     "next": "16.3.8",
+    "pg": "^8.23.1",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@turf/turf": "^7.4.0",
+    "@types/geojson": "^7946.0.16",
     "@types/node": "^20",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.8",
+    "mapshaper": "^0.7.72",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "zod": "^4.6.5"
   },
   "packageManager": "pnpm@10.33.0"
 }

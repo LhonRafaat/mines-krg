@@ -1,0 +1,55 @@
+{
+  "$comment": "Generalised context zones for historical periods where no GIS data exists. Each zone is a dissolve of COD-AB polygons selected by a rule a reviewer can check against the cited sources. None of these zones is a minefield or contamination boundary.",
+  "zones": [
+    {
+      "id": "iran-border-districts",
+      "period_id": "iran-iraq-war",
+      "method": "border-districts",
+      "neighbour": "iran",
+      "label": "Districts on the Iran border (generalised)",
+      "confidence": "LOW",
+      "source_ids": ["iraq-ext-request-2017", "ikmaa-presentation-2017", "hrw-1992-hidden-death"],
+      "rationale": "The 2017 extension request states that during the Iran–Iraq War minefields were laid along the Iraq–Iran border; IKMAA (2017) states most minefields in the region are along the borders with Iran and Türkiye; HRW (1992) documents border minefields near Penjwin, Haji Omaran, Halabja and Mawat. Shown as whole districts because no historical minefield boundaries are available."
+    },
+    {
+      "id": "turkiye-border-districts",
+      "period_id": "pre-1980",
+      "method": "border-districts",
+      "neighbour": "turkiye",
+      "label": "Districts on the Türkiye border (generalised)",
+      "confidence": "LOW",
+      "source_ids": ["iraq-ext-request-2017", "ikmaa-presentation-2017"],
+      "rationale": "The 2017 extension request describes widespread use of landmines along border areas of the northern governorates from 1961 and in 1972; IKMAA (2017) states most minefields are along the borders with Türkiye and Iran."
+    },
+    {
+      "id": "zakho-1990",
+      "period_id": "1988-1991",
+      "method": "admin2-districts",
+      "admin2_pcodes": ["IQG09Q04"],
+      "label": "Zakho district — 1990 mine-laying documented by HRW (generalised)",
+      "confidence": "LOW",
+      "source_ids": ["hrw-1992-hidden-death"],
+      "rationale": "HRW (1992) records interviews describing Iraqi army mine-laying in the Zakho area in late 1990 and a minefield following the Tigris for 32 km from Zakho. The district is shown, not the minefield."
+    },
+    {
+      "id": "green-line-localities",
+      "period_id": "1991-uprising",
+      "method": "admin3-localities",
+      "admin3_pcodes": ["IQG10Q05N02", "IQG10Q06N03", "IQG10Q06N02", "IQG16Q07N02", "IQG06Q02N02", "IQG13Q03N03", "IQG11Q04N02", "IQG11Q04N04", "IQG10Q03N01"],
+      "label": "Subdistricts containing localities named on the 1991–2003 'Green Line' (generalised)",
+      "confidence": "LOW",
+      "source_ids": ["iraq-ext-request-2017"],
+      "rationale": "The 2017 extension request states the demarcation line known as the Green Line ran from east of Mosul to Mandali through Khanaqin, Qara Tapa, Kifri, Tuz Khurmatu, Chamchamal, Altun Kupri, Makhmur and Gwer, and was 'mined extensively'. Only the COD-AB subdistricts containing those named localities are shown; the line itself is not drawn."
+    },
+    {
+      "id": "gray-area-2017",
+      "period_id": "isis-conflict",
+      "method": "admin2-districts",
+      "admin2_pcodes": ["IQG13Q02", "IQG13Q04", "IQG13Q01", "IQG10Q05", "IQG15Q07", "IQG15Q08", "IQG15Q03", "IQG15Q05", "IQG15Q09", "IQG11Q04"],
+      "label": "Districts in the 'Gray Area' retaken from ISIL with recorded hazards or clearance (Jan 2017, generalised)",
+      "confidence": "MEDIUM",
+      "source_ids": ["ikmaa-presentation-2017"],
+      "rationale": "IKMAA's February 2017 presentation tabulates recorded hazards, surveys and clearance in these districts of the shared 'Gray Area' under the 14 September 2015 IKMAA–DMA–iMMAP MoU."
+    }
+  ]
+}

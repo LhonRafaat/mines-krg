@@ -1,0 +1,89 @@
+{
+  "$comment": "Public safety content. Contact details are published only when an official source confirms them. Do not add instructions that encourage anyone to approach, inspect, move or identify an object.",
+  "key_messages": [
+    {
+      "id": "stop",
+      "title": "Do not touch it",
+      "text": "Never touch, move, pick up, kick or throw anything you think could be a mine or explosive item — even if it looks old, rusty, broken or harmless."
+    },
+    {
+      "id": "distance",
+      "title": "Do not go closer",
+      "text": "Do not approach it to look more closely or to take a photo. Where there is one mine there are usually more."
+    },
+    {
+      "id": "back",
+      "title": "Move away safely",
+      "text": "Stay calm. If you can, go back exactly the way you came, stepping only where you have already stepped. If you think you are inside a minefield and are not sure of your steps, stop, stay still and call for help."
+    },
+    {
+      "id": "warn",
+      "title": "Warn others",
+      "text": "If it is safe to do so, warn people nearby and keep children and animals away. Remember the place by nearby landmarks — do not mark it by going back."
+    },
+    {
+      "id": "report",
+      "title": "Report it",
+      "text": "Call IKMAA's free hotline 182 and describe where it is. In a medical emergency, get help immediately."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ikmaa-hotline",
+      "label": "IKMAA free emergency hotline",
+      "value": "182",
+      "href": "tel:182",
+      "description": "Report landmines, unexploded ordnance or any suspicious object to the Iraqi Kurdistan Mine Action Agency.",
+      "sources": [
+        {
+          "id": "ikmaa-pr-2025-08-25",
+          "quote": "please call IKMAA's free emergency hotline: 182 to report the danger immediately."
+        },
+        {
+          "id": "ikmaa-pr-2025-09-26",
+          "quote": "if you encounter a mine or any suspicious object, do not touch it. Please report it immediately by calling IKMAA's toll-free hotline: 182"
+        }
+      ],
+      "last_verified": "2026-10-04"
+    },
+    {
+      "id": "ikmaa-website",
+      "label": "IKMAA website",
+      "value": "gov.krd/maa-en",
+      "href": "https://gov.krd/maa-en/",
+      "description": "Official site of the Iraqi Kurdistan Mine Action Agency (English, Kurdish, Arabic).",
+      "sources": [
+        {
+          "id": "ikmaa-website",
+          "quote": null
+        }
+      ],
+      "last_verified": "2026-10-04"
+    }
+  ],
+  "pending_verification": [
+    "Wording of the key safety messages — to be reviewed by IKMAA's Directorate of Explosive Ordnance Risk Education before public launch.",
+    "General emergency numbers (police, ambulance, civil defence) for the Kurdistan Region — no official source confirmed at the time of writing; to be confirmed with IKMAA/KRG before publication.",
+    "Federal Iraq (DMA) reporting channel for areas outside IKMAA's responsibility."
+  ],
+  "signs": {
+    "title": "Places that may be dangerous",
+    "items": [
+      "Areas marked with warning signs, painted rocks, red markers or fences — never cross them or remove them.",
+      "Former military positions, trenches, bunkers and front lines, including along the borders with Iran and Türkiye and along the former 'Green Line'.",
+      "Abandoned or damaged buildings in areas affected by the 2014–2017 conflict.",
+      "Unused land near villages, overgrown paths and pastures that local people avoid."
+    ],
+    "context": "Most victims recorded by IKMAA are men working outdoors — shepherds and people collecting wild herbs — in contaminated mountain areas.",
+    "context_source": {
+      "id": "iraq-art7-2026",
+      "locator": "Section J-1-2"
+    }
+  },
+  "never": [
+    "Do not go closer to identify an object. Photographs on this site help you recognise danger from a distance — they can never tell you an object is safe.",
+    "Do not burn vegetation or light fires to clear suspicious land.",
+    "Do not collect scrap metal from former battle areas.",
+    "Do not rely on a map to decide that land is safe. An area shown without recorded hazards may still be contaminated."
+  ]
+}

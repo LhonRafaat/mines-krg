@@ -1,0 +1,3453 @@
+{
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "reconciliation": {
+  "iraq-art7-2024": {
+   "year": 2023,
+   "cha_rows": 3053,
+   "sha_rows": 122,
+   "reconciles_with_table4": false,
+   "mismatched_districts": [
+    {
+     "district": "Amedi",
+     "annex": {
+      "cha_count": 208,
+      "sha_count": 0,
+      "cha_area_m2": 9648743,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 225,
+      "sha_count": 0,
+      "cha_area_m2": 9726084,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Choman",
+     "annex": {
+      "cha_count": 165,
+      "sha_count": 0,
+      "cha_area_m2": 20959265,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 192,
+      "sha_count": 0,
+      "cha_area_m2": 21249265,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Dibs",
+     "annex": {
+      "cha_count": 1,
+      "sha_count": 4,
+      "cha_area_m2": 6100,
+      "sha_area_m2": 439514
+     },
+     "table4": {
+      "cha_count": 2,
+      "sha_count": 4,
+      "cha_area_m2": 6100,
+      "sha_area_m2": 439514
+     }
+    },
+    {
+     "district": "Halabja",
+     "annex": {
+      "cha_count": 252,
+      "sha_count": 5,
+      "cha_area_m2": 12228699,
+      "sha_area_m2": 1265000
+     },
+     "table4": {
+      "cha_count": 256,
+      "sha_count": 5,
+      "cha_area_m2": 12308199,
+      "sha_area_m2": 1265000
+     }
+    },
+    {
+     "district": "Khanaqin",
+     "annex": {
+      "cha_count": 143,
+      "sha_count": 18,
+      "cha_area_m2": 9274319,
+      "sha_area_m2": 7949613
+     },
+     "table4": {
+      "cha_count": 148,
+      "sha_count": 19,
+      "cha_area_m2": 9734414,
+      "sha_area_m2": 7949613
+     }
+    },
+    {
+     "district": "Mergasur",
+     "annex": {
+      "cha_count": 21,
+      "sha_count": 0,
+      "cha_area_m2": 2055812,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 23,
+      "sha_count": 0,
+      "cha_area_m2": 2078812,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Penjwin",
+     "annex": {
+      "cha_count": 532,
+      "sha_count": 30,
+      "cha_area_m2": 25314143,
+      "sha_area_m2": 14726710
+     },
+     "table4": {
+      "cha_count": 542,
+      "sha_count": 31,
+      "cha_area_m2": 25594943,
+      "sha_area_m2": 14816710
+     }
+    },
+    {
+     "district": "Pshdar",
+     "annex": {
+      "cha_count": 293,
+      "sha_count": 40,
+      "cha_area_m2": 11404905,
+      "sha_area_m2": 1862000
+     },
+     "table4": {
+      "cha_count": 294,
+      "sha_count": 40,
+      "cha_area_m2": 11471405,
+      "sha_area_m2": 1862000
+     }
+    },
+    {
+     "district": "Said Sadiq",
+     "annex": {
+      "cha_count": 39,
+      "sha_count": 0,
+      "cha_area_m2": 1268110,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 40,
+      "sha_count": 0,
+      "cha_area_m2": 1268735,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Semel",
+     "annex": {
+      "cha_count": 10,
+      "sha_count": 0,
+      "cha_area_m2": 280260,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 11,
+      "sha_count": 0,
+      "cha_area_m2": 365087,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Shaqlawa",
+     "annex": {
+      "cha_count": 19,
+      "sha_count": 0,
+      "cha_area_m2": 936259,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 20,
+      "sha_count": 0,
+      "cha_area_m2": 936259,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Sharazur",
+     "annex": {
+      "cha_count": 2,
+      "sha_count": 0,
+      "cha_area_m2": 28500,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 2,
+      "sha_count": 8,
+      "cha_area_m2": 28500,
+      "sha_area_m2": 1728000
+     }
+    },
+    {
+     "district": "Sharbazher",
+     "annex": {
+      "cha_count": 740,
+      "sha_count": 6,
+      "cha_area_m2": 35884259,
+      "sha_area_m2": 1608000
+     },
+     "table4": {
+      "cha_count": 740,
+      "sha_count": 0,
+      "cha_area_m2": 35884259,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Soran",
+     "annex": {
+      "cha_count": 102,
+      "sha_count": 0,
+      "cha_area_m2": 21323168,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 116,
+      "sha_count": 0,
+      "cha_area_m2": 22095313,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Zakho",
+     "annex": {
+      "cha_count": 92,
+      "sha_count": 0,
+      "cha_area_m2": 5386411,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 109,
+      "sha_count": 0,
+      "cha_area_m2": 5545160,
+      "sha_area_m2": 0
+     }
+    }
+   ]
+  },
+  "iraq-art7-2025": {
+   "year": 2024,
+   "cha_rows": 3164,
+   "sha_rows": 92,
+   "reconciles_with_table4": false,
+   "mismatched_districts": [
+    {
+     "district": "Amedi",
+     "annex": {
+      "cha_count": 223,
+      "sha_count": 0,
+      "cha_area_m2": 9672330,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 206,
+      "sha_count": 0,
+      "cha_area_m2": 9594989,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Choman",
+     "annex": {
+      "cha_count": 188,
+      "sha_count": 0,
+      "cha_area_m2": 21128369,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 161,
+      "sha_count": 0,
+      "cha_area_m2": 20838369,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Dibs",
+     "annex": {
+      "cha_count": 2,
+      "sha_count": 4,
+      "cha_area_m2": 6100,
+      "sha_area_m2": 439514
+     },
+     "table4": {
+      "cha_count": 1,
+      "sha_count": 4,
+      "cha_area_m2": 6100,
+      "sha_area_m2": 439514
+     }
+    },
+    {
+     "district": "Halabja",
+     "annex": {
+      "cha_count": 256,
+      "sha_count": 5,
+      "cha_area_m2": 12711041,
+      "sha_area_m2": 1265000
+     },
+     "table4": {
+      "cha_count": 252,
+      "sha_count": 5,
+      "cha_area_m2": 12631541,
+      "sha_area_m2": 1265000
+     }
+    },
+    {
+     "district": "Khanaqin",
+     "annex": {
+      "cha_count": 152,
+      "sha_count": 18,
+      "cha_area_m2": 9890639,
+      "sha_area_m2": 7949613
+     },
+     "table4": {
+      "cha_count": 147,
+      "sha_count": 18,
+      "cha_area_m2": 9430544,
+      "sha_area_m2": 7949613
+     }
+    },
+    {
+     "district": "Mergasur",
+     "annex": {
+      "cha_count": 23,
+      "sha_count": 0,
+      "cha_area_m2": 4376644,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 21,
+      "sha_count": 0,
+      "cha_area_m2": 4353644,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Penjwin",
+     "annex": {
+      "cha_count": 564,
+      "sha_count": 4,
+      "cha_area_m2": 38751543,
+      "sha_area_m2": 2685000
+     },
+     "table4": {
+      "cha_count": 555,
+      "sha_count": 4,
+      "cha_area_m2": 38521743,
+      "sha_area_m2": 2685000
+     }
+    },
+    {
+     "district": "Pshdar",
+     "annex": {
+      "cha_count": 295,
+      "sha_count": 39,
+      "cha_area_m2": 11771405,
+      "sha_area_m2": 1462000
+     },
+     "table4": {
+      "cha_count": 294,
+      "sha_count": 39,
+      "cha_area_m2": 11704905,
+      "sha_area_m2": 1462000
+     }
+    },
+    {
+     "district": "Said Sadiq",
+     "annex": {
+      "cha_count": 39,
+      "sha_count": 0,
+      "cha_area_m2": 1167735,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 38,
+      "sha_count": 0,
+      "cha_area_m2": 1167110,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Semel",
+     "annex": {
+      "cha_count": 11,
+      "sha_count": 0,
+      "cha_area_m2": 365087,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 10,
+      "sha_count": 0,
+      "cha_area_m2": 280260,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Shaqlawa",
+     "annex": {
+      "cha_count": 20,
+      "sha_count": 0,
+      "cha_area_m2": 936259,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 19,
+      "sha_count": 0,
+      "cha_area_m2": 936259,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Soran",
+     "annex": {
+      "cha_count": 115,
+      "sha_count": 0,
+      "cha_area_m2": 22227486,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 101,
+      "sha_count": 0,
+      "cha_area_m2": 21455341,
+      "sha_area_m2": 0
+     }
+    },
+    {
+     "district": "Zakho",
+     "annex": {
+      "cha_count": 109,
+      "sha_count": 0,
+      "cha_area_m2": 5545160,
+      "sha_area_m2": 0
+     },
+     "table4": {
+      "cha_count": 92,
+      "sha_count": 0,
+      "cha_area_m2": 5386411,
+      "sha_area_m2": 0
+     }
+    }
+   ]
+  },
+  "iraq-art7-2026": {
+   "year": 2025,
+   "cha_rows": 3122,
+   "sha_rows": 75,
+   "reconciles_with_table4": true,
+   "mismatched_districts": []
+  }
+ },
+ "by_pcode": {
+  "IQG06Q02N01": {
+   "pcode": "IQG06Q02N01",
+   "name": "Agjalare",
+   "cod_ab_name": "Agjalare",
+   "name_ar": "ئاغجة لةر",
+   "map_unit_id": "chamchamal",
+   "area_km2": 682.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q02N01": {
+   "pcode": "IQG09Q02N01",
+   "name": "Al-Duski",
+   "cod_ab_name": "Al-Duski",
+   "name_ar": "الدوسكي",
+   "map_unit_id": "duhok",
+   "area_km2": 458.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 16,
+     "sha_count": 0,
+     "cha_area_m2": 557110,
+     "sha_area_m2": 0,
+     "total_area_m2": 557110,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 16,
+     "sha_count": 0,
+     "cha_area_m2": 522102,
+     "sha_area_m2": 0,
+     "total_area_m2": 522102,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 14,
+     "sha_count": 0,
+     "cha_area_m2": 476495,
+     "sha_area_m2": 0,
+     "total_area_m2": 476495,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Mangesh (Duhok)",
+    "Zawita (Duhok)"
+   ]
+  },
+  "IQG15Q05N04": {
+   "pcode": "IQG15Q05N04",
+   "name": "Al-Muhamadath",
+   "cod_ab_name": "Al-Muhamadath",
+   "name_ar": "المحمداث",
+   "map_unit_id": "mosul",
+   "area_km2": 1857.9,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG13Q04N03": {
+   "pcode": "IQG13Q04N03",
+   "name": "Al-Multaka",
+   "cod_ab_name": "Al-Multaka",
+   "name_ar": "الملتقى",
+   "map_unit_id": "kirkuk",
+   "area_km2": 143.2,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG15Q05N01": {
+   "pcode": "IQG15Q05N01",
+   "name": "Al-Qayarra",
+   "cod_ab_name": "Al-Qayarra",
+   "name_ar": "القيارة",
+   "map_unit_id": "mosul",
+   "area_km2": 1624.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG15Q09N02": {
+   "pcode": "IQG15Q09N02",
+   "name": "Al-Qosh",
+   "cod_ab_name": "Al-Qosh",
+   "name_ar": "القوش",
+   "map_unit_id": "tilkaef",
+   "area_km2": 461.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG10Q05N01": {
+   "pcode": "IQG10Q05N01",
+   "name": "Al-Saadiya",
+   "cod_ab_name": "Al-Saadiya",
+   "name_ar": "السعدية",
+   "map_unit_id": "khanaqin",
+   "area_km2": 604,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG13Q03N03": {
+   "pcode": "IQG13Q03N03",
+   "name": "Altun Qupri",
+   "cod_ab_name": "Altun Qupri",
+   "name_ar": "التون كوبري",
+   "map_unit_id": "dibis",
+   "area_km2": 625.6,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "unmeasured": 1
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Prde (Dibs)"
+   ]
+  },
+  "IQG15Q06N03": {
+   "pcode": "IQG15Q06N03",
+   "name": "Atreesh",
+   "cod_ab_name": "Atreesh",
+   "name_ar": "ئةتريش",
+   "map_unit_id": "shikhan",
+   "area_km2": 299.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 425861,
+     "sha_area_m2": 0,
+     "total_area_m2": 425861,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 425861,
+     "sha_area_m2": 0,
+     "total_area_m2": 425861,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 8,
+     "sha_count": 0,
+     "cha_area_m2": 381146,
+     "sha_area_m2": 0,
+     "total_area_m2": 381146,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Atrush (Shekhan)"
+   ]
+  },
+  "IQG11Q05N03": {
+   "pcode": "IQG11Q05N03",
+   "name": "Balak",
+   "cod_ab_name": "Balak",
+   "name_ar": "بالك",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 576.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 91,
+     "sha_count": 0,
+     "cha_area_m2": 15661125,
+     "sha_area_m2": 0,
+     "total_area_m2": 15661125,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 97,
+     "sha_count": 0,
+     "cha_area_m2": 15516152,
+     "sha_area_m2": 0,
+     "total_area_m2": 15516152,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 96,
+     "sha_count": 0,
+     "cha_area_m2": 15504851,
+     "sha_area_m2": 0,
+     "total_area_m2": 15504851,
+     "unmeasured": 6
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Choman (Choman)",
+    "Galala (Balak) (Choman)",
+    "Sidakan (Soran)",
+    "Smilan (Choman)"
+   ]
+  },
+  "IQG15Q01N01": {
+   "pcode": "IQG15Q01N01",
+   "name": "Bardarash",
+   "cod_ab_name": "Bardarash",
+   "name_ar": "بردرش",
+   "map_unit_id": "aqra",
+   "area_km2": 864.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 35351,
+     "sha_area_m2": 0,
+     "total_area_m2": 35351,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 35351,
+     "sha_area_m2": 0,
+     "total_area_m2": 35351,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 35351,
+     "sha_area_m2": 0,
+     "total_area_m2": 35351,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Bardarash (Akre)"
+   ]
+  },
+  "IQG15Q03N02": {
+   "pcode": "IQG15Q03N02",
+   "name": "Bartilla",
+   "cod_ab_name": "Bartilla",
+   "name_ar": "برطلة",
+   "map_unit_id": "hamdaniya",
+   "area_km2": 203.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q01N01": {
+   "pcode": "IQG09Q01N01",
+   "name": "Barwari Bala",
+   "cod_ab_name": "Barwari Bala",
+   "name_ar": "برواري بالا",
+   "map_unit_id": "amedi",
+   "area_km2": 720.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 104,
+     "sha_count": 0,
+     "cha_area_m2": 6304268,
+     "sha_area_m2": 0,
+     "total_area_m2": 6304268,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 121,
+     "sha_count": 0,
+     "cha_area_m2": 6381609,
+     "sha_area_m2": 0,
+     "total_area_m2": 6381609,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 121,
+     "sha_count": 0,
+     "cha_area_m2": 6381609,
+     "sha_area_m2": 0,
+     "total_area_m2": 6381609,
+     "unmeasured": 12
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Bamarne (Amedi)",
+    "Kani Mase (Amedi)"
+   ]
+  },
+  "IQG11Q01N01": {
+   "pcode": "IQG11Q01N01",
+   "name": "Barzan",
+   "cod_ab_name": "Barzan",
+   "name_ar": "بارزان",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 451.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 906132,
+     "sha_area_m2": 0,
+     "total_area_m2": 906132,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 12,
+     "sha_count": 0,
+     "cha_area_m2": 906132,
+     "sha_area_m2": 0,
+     "total_area_m2": 906132,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 12,
+     "sha_count": 0,
+     "cha_area_m2": 906132,
+     "sha_area_m2": 0,
+     "total_area_m2": 906132,
+     "unmeasured": 1
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Mergasur center (Mergasur)",
+    "Sherwan Mazn (Mergasur)"
+   ]
+  },
+  "IQG15Q05N03": {
+   "pcode": "IQG15Q05N03",
+   "name": "Bashiqa",
+   "cod_ab_name": "Bashiqa",
+   "name_ar": "بعشيقة",
+   "map_unit_id": "mosul",
+   "area_km2": 515.4,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q03N01": {
+   "pcode": "IQG09Q03N01",
+   "name": "Bateel",
+   "cod_ab_name": "Bateel",
+   "name_ar": "باتيل",
+   "map_unit_id": "sumail",
+   "area_km2": 641.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 8,
+     "sha_count": 0,
+     "cha_area_m2": 237822,
+     "sha_area_m2": 0,
+     "total_area_m2": 237822,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 9,
+     "sha_count": 0,
+     "cha_area_m2": 322649,
+     "sha_area_m2": 0,
+     "total_area_m2": 322649,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 271768,
+     "sha_area_m2": 0,
+     "total_area_m2": 271768,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Batel (Semel)"
+   ]
+  },
+  "IQG09Q04N02": {
+   "pcode": "IQG09Q04N02",
+   "name": "Batifa",
+   "cod_ab_name": "Batifa",
+   "name_ar": "باتيفا",
+   "map_unit_id": "zakho",
+   "area_km2": 527.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 45,
+     "sha_count": 0,
+     "cha_area_m2": 3068529,
+     "sha_area_m2": 0,
+     "total_area_m2": 3068529,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 3208529,
+     "sha_area_m2": 0,
+     "total_area_m2": 3208529,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 58,
+     "sha_count": 0,
+     "cha_area_m2": 3196675,
+     "sha_area_m2": 0,
+     "total_area_m2": 3196675,
+     "unmeasured": 11
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Batifa (Zakho)"
+   ]
+  },
+  "IQG06Q01N01": {
+   "pcode": "IQG06Q01N01",
+   "name": "Bazian",
+   "cod_ab_name": "Bazian",
+   "name_ar": "بازيان",
+   "map_unit_id": "sulaymaniyah",
+   "area_km2": 367.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 3,
+     "sha_count": 0,
+     "cha_area_m2": 99731,
+     "sha_area_m2": 0,
+     "total_area_m2": 99731,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 3,
+     "sha_count": 0,
+     "cha_area_m2": 99731,
+     "sha_area_m2": 0,
+     "total_area_m2": 99731,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 85938,
+     "sha_area_m2": 0,
+     "total_area_m2": 85938,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Bazyan (Slemani)"
+   ]
+  },
+  "IQG06Q06N02": {
+   "pcode": "IQG06Q06N02",
+   "name": "Bebaz",
+   "cod_ab_name": "Bebaz",
+   "name_ar": "بيباز",
+   "map_unit_id": "kalar",
+   "area_km2": 952.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 6,
+     "sha_count": 0,
+     "cha_area_m2": 151500,
+     "sha_area_m2": 0,
+     "total_area_m2": 151500,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 110000,
+     "sha_area_m2": 0,
+     "total_area_m2": 110000,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 64000,
+     "sha_area_m2": 0,
+     "total_area_m2": 64000,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Pebaz (Bawa Nur) (Kalar)",
+    "Shekh Tawil (Kalar)"
+   ]
+  },
+  "IQG15Q01N02": {
+   "pcode": "IQG15Q01N02",
+   "name": "Begeel",
+   "cod_ab_name": "Begeel",
+   "name_ar": "بجيل",
+   "map_unit_id": "aqra",
+   "area_km2": 337.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q05N01": {
+   "pcode": "IQG06Q05N01",
+   "name": "Beyara",
+   "cod_ab_name": "Beyara",
+   "name_ar": "بيارة",
+   "map_unit_id": "halabcha",
+   "area_km2": 176.5,
+   "by_year": {
+    "2023": {
+     "cha_count": 74,
+     "sha_count": 1,
+     "cha_area_m2": 3442094,
+     "sha_area_m2": 720000,
+     "total_area_m2": 4162094,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 79,
+     "sha_count": 1,
+     "cha_area_m2": 4065244,
+     "sha_area_m2": 720000,
+     "total_area_m2": 4785244,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 79,
+     "sha_count": 1,
+     "cha_area_m2": 4067744,
+     "sha_area_m2": 720000,
+     "total_area_m2": 4787744,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Byara (Halabja)",
+    "Khurmal (Halabja)",
+    "Sirwan (Halabja)"
+   ]
+  },
+  "IQG06Q09N03": {
+   "pcode": "IQG06Q09N03",
+   "name": "Bitwana",
+   "cod_ab_name": "Bitwana",
+   "name_ar": "بتوانه",
+   "map_unit_id": "rania",
+   "area_km2": 272.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 348672,
+     "sha_area_m2": 0,
+     "total_area_m2": 348672,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 348672,
+     "sha_area_m2": 0,
+     "total_area_m2": 348672,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 348672,
+     "sha_area_m2": 0,
+     "total_area_m2": 348672,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Betwata (Ranya)"
+   ]
+  },
+  "IQG11Q05N06": {
+   "pcode": "IQG11Q05N06",
+   "name": "Bradost",
+   "cod_ab_name": "Bradost",
+   "name_ar": "برادوست",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 1761,
+   "by_year": {
+    "2023": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 16855496,
+     "sha_area_m2": 0,
+     "total_area_m2": 16855496,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 70,
+     "sha_count": 0,
+     "cha_area_m2": 17369071,
+     "sha_area_m2": 0,
+     "total_area_m2": 17369071,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 70,
+     "sha_count": 0,
+     "cha_area_m2": 17369071,
+     "sha_area_m2": 0,
+     "total_area_m2": 17369071,
+     "unmeasured": 11
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Haji Omaran (Choman)",
+    "Piran (Mergasur)",
+    "Sidakan (Soran)"
+   ]
+  },
+  "IQG06Q02N04": {
+   "pcode": "IQG06Q02N04",
+   "name": "Cenkaw",
+   "cod_ab_name": "Cenkaw",
+   "name_ar": "سنكاو",
+   "map_unit_id": "chamchamal",
+   "area_km2": 1129.2,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q04N03": {
+   "pcode": "IQG09Q04N03",
+   "name": "Dercar",
+   "cod_ab_name": "Dercar",
+   "name_ar": "دركار",
+   "map_unit_id": "zakho",
+   "area_km2": 566.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 32,
+     "sha_count": 0,
+     "cha_area_m2": 1872847,
+     "sha_area_m2": 0,
+     "total_area_m2": 1872847,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 34,
+     "sha_count": 0,
+     "cha_area_m2": 1872847,
+     "sha_area_m2": 0,
+     "total_area_m2": 1872847,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 33,
+     "sha_count": 0,
+     "cha_area_m2": 1846402,
+     "sha_area_m2": 0,
+     "total_area_m2": 1846402,
+     "unmeasured": 2
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Darkar (Zakho)"
+   ]
+  },
+  "IQG11Q05N02": {
+   "pcode": "IQG11Q05N02",
+   "name": "Diana",
+   "cod_ab_name": "Diana",
+   "name_ar": "ديانا",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 258.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 12,
+     "sha_count": 0,
+     "cha_area_m2": 810323,
+     "sha_area_m2": 0,
+     "total_area_m2": 810323,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 1159288,
+     "sha_area_m2": 0,
+     "total_area_m2": 1159288,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 14,
+     "sha_count": 0,
+     "cha_area_m2": 1070310,
+     "sha_area_m2": 0,
+     "total_area_m2": 1070310,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Choman (Choman)",
+    "Diyana (Soran)"
+   ]
+  },
+  "IQG11Q04N03": {
+   "pcode": "IQG11Q04N03",
+   "name": "Dibaga",
+   "cod_ab_name": "Dibaga",
+   "name_ar": "ديبكة",
+   "map_unit_id": "makhmour",
+   "area_km2": 636.9,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG15Q01N04": {
+   "pcode": "IQG15Q01N04",
+   "name": "Dinarta",
+   "cod_ab_name": "Dinarta",
+   "name_ar": "دينارتة",
+   "map_unit_id": "aqra",
+   "area_km2": 938.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 1352007,
+     "sha_area_m2": 0,
+     "total_area_m2": 1352007,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 1352007,
+     "sha_area_m2": 0,
+     "total_area_m2": 1352007,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 1352007,
+     "sha_area_m2": 0,
+     "total_area_m2": 1352007,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Dinarta (Akre)"
+   ]
+  },
+  "IQG09Q03N02": {
+   "pcode": "IQG09Q03N02",
+   "name": "Fayde",
+   "cod_ab_name": "Fayde",
+   "name_ar": "فايدة",
+   "map_unit_id": "sumail",
+   "area_km2": 34.3,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q04N01": {
+   "pcode": "IQG06Q04N01",
+   "name": "Gnareen",
+   "cod_ab_name": "Gnareen",
+   "name_ar": "جنارين",
+   "map_unit_id": "dokan",
+   "area_km2": 481.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 56,
+     "sha_count": 0,
+     "cha_area_m2": 2319731,
+     "sha_area_m2": 0,
+     "total_area_m2": 2319731,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 55,
+     "sha_count": 0,
+     "cha_area_m2": 2287231,
+     "sha_area_m2": 0,
+     "total_area_m2": 2287231,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 55,
+     "sha_count": 0,
+     "cha_area_m2": 2287231,
+     "sha_area_m2": 0,
+     "total_area_m2": 2287231,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Bingird (Dukan)",
+    "Dukan (Dukan)",
+    "Khalakan (Dukan)",
+    "Khidran (Dukan)",
+    "Surdash (Dukan)"
+   ]
+  },
+  "IQG11Q04N04": {
+   "pcode": "IQG11Q04N04",
+   "name": "Gwyer",
+   "cod_ab_name": "Gwyer",
+   "name_ar": "الكوير",
+   "map_unit_id": "makhmour",
+   "area_km2": 592,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG11Q05N07": {
+   "pcode": "IQG11Q05N07",
+   "name": "Haji Omaran",
+   "cod_ab_name": "Haji Omaran",
+   "name_ar": "الحج عمران",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 286,
+   "by_year": {
+    "2023": {
+     "cha_count": 72,
+     "sha_count": 0,
+     "cha_area_m2": 5293540,
+     "sha_area_m2": 0,
+     "total_area_m2": 5293540,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 86,
+     "sha_count": 0,
+     "cha_area_m2": 5638933,
+     "sha_area_m2": 0,
+     "total_area_m2": 5638933,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 86,
+     "sha_count": 0,
+     "cha_area_m2": 5647499,
+     "sha_area_m2": 0,
+     "total_area_m2": 5647499,
+     "unmeasured": 12
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Haji Omaran (Choman)"
+   ]
+  },
+  "IQG15Q05N02": {
+   "pcode": "IQG15Q05N02",
+   "name": "Hammam Al-Alil",
+   "cod_ab_name": "Hammam Al-Alil",
+   "name_ar": "حمام العليل",
+   "map_unit_id": "mosul",
+   "area_km2": 716.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG11Q06N03": {
+   "pcode": "IQG11Q06N03",
+   "name": "Harir",
+   "cod_ab_name": "Harir",
+   "name_ar": "ديرة حرير",
+   "map_unit_id": "shaqlawa",
+   "area_km2": 443.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q08N01": {
+   "pcode": "IQG06Q08N01",
+   "name": "Hero",
+   "cod_ab_name": "Hero",
+   "name_ar": "هيرو",
+   "map_unit_id": "pshdar",
+   "area_km2": 205,
+   "by_year": {
+    "2023": {
+     "cha_count": 172,
+     "sha_count": 2,
+     "cha_area_m2": 6395516,
+     "sha_area_m2": 800000,
+     "total_area_m2": 7195516,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 173,
+     "sha_count": 1,
+     "cha_area_m2": 6695516,
+     "sha_area_m2": 400000,
+     "total_area_m2": 7095516,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 172,
+     "sha_count": 1,
+     "cha_area_m2": 6641516,
+     "sha_area_m2": 400000,
+     "total_area_m2": 7041516,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Esewa (Pshdar)",
+    "Hero (Pshdar)"
+   ]
+  },
+  "IQG10Q06N01": {
+   "pcode": "IQG10Q06N01",
+   "name": "Jabarra",
+   "cod_ab_name": "Jabarra",
+   "name_ar": "جبارة",
+   "map_unit_id": "kifri",
+   "area_km2": 817.8,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 6,
+     "cha_area_m2": 118478,
+     "sha_area_m2": 887616,
+     "total_area_m2": 1006094,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 6,
+     "cha_area_m2": 118478,
+     "sha_area_m2": 887616,
+     "total_area_m2": 1006094,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 4,
+     "cha_area_m2": 118478,
+     "sha_area_m2": 806806,
+     "total_area_m2": 925284,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Jabara (Kfri)",
+    "Kokz ( Kullajo ) (Kfri)"
+   ]
+  },
+  "IQG10Q05N04": {
+   "pcode": "IQG10Q05N04",
+   "name": "Jalawla",
+   "cod_ab_name": "Jalawla",
+   "name_ar": "جلولاء",
+   "map_unit_id": "khanaqin",
+   "area_km2": 637,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q02N03": {
+   "pcode": "IQG06Q02N03",
+   "name": "Kadr Karam",
+   "cod_ab_name": "Kadr Karam",
+   "name_ar": "قادر كرم",
+   "map_unit_id": "chamchamal",
+   "area_km2": 1486.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q07N01": {
+   "pcode": "IQG06Q07N01",
+   "name": "Karmak",
+   "cod_ab_name": "Karmak",
+   "name_ar": "كرمك",
+   "map_unit_id": "panjwin",
+   "area_km2": 668.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 41,
+     "sha_count": 27,
+     "cha_area_m2": 1711042,
+     "sha_area_m2": 14417710,
+     "total_area_m2": 16128752,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 70,
+     "sha_count": 4,
+     "cha_area_m2": 14994442,
+     "sha_area_m2": 2685000,
+     "total_area_m2": 17679442,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 72,
+     "sha_count": 1,
+     "cha_area_m2": 16478742,
+     "sha_area_m2": 400000,
+     "total_area_m2": 16878742,
+     "unmeasured": 1
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Garmk (Penjwin)",
+    "Penjwin (Penjwin)"
+   ]
+  },
+  "IQG11Q05N04": {
+   "pcode": "IQG11Q05N04",
+   "name": "Khailfan",
+   "cod_ab_name": "Khailfan",
+   "name_ar": "خليفان",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 328.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 13,
+     "sha_count": 0,
+     "cha_area_m2": 1129866,
+     "sha_area_m2": 0,
+     "total_area_m2": 1129866,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 3458847,
+     "sha_area_m2": 0,
+     "total_area_m2": 3458847,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 2358434,
+     "sha_area_m2": 0,
+     "total_area_m2": 2358434,
+     "unmeasured": 3
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Haji Omaran (Choman)",
+    "Khalifan (Soran)",
+    "Mazne (Mergasur)",
+    "Rawanduz (Soran)",
+    "Smilan (Choman)"
+   ]
+  },
+  "IQG11Q06N01": {
+   "pcode": "IQG11Q06N01",
+   "name": "Khoshnaw",
+   "cod_ab_name": "Khoshnaw",
+   "name_ar": "خوشناو",
+   "map_unit_id": "shaqlawa",
+   "area_km2": 593.8,
+   "by_year": {
+    "2023": {
+     "cha_count": 17,
+     "sha_count": 0,
+     "cha_area_m2": 740991,
+     "sha_area_m2": 0,
+     "total_area_m2": 740991,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 17,
+     "sha_count": 0,
+     "cha_area_m2": 740991,
+     "sha_area_m2": 0,
+     "total_area_m2": 740991,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 17,
+     "sha_count": 0,
+     "cha_area_m2": 726238,
+     "sha_area_m2": 0,
+     "total_area_m2": 726238,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Harir (Shaqlawa)",
+    "Hiran (Shaqlawa)"
+   ]
+  },
+  "IQG06Q05N02": {
+   "pcode": "IQG06Q05N02",
+   "name": "Khourmal",
+   "cod_ab_name": "Khourmal",
+   "name_ar": "خورمال",
+   "map_unit_id": "halabcha",
+   "area_km2": 191.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 121,
+     "sha_count": 2,
+     "cha_area_m2": 5937829,
+     "sha_area_m2": 245000,
+     "total_area_m2": 6182829,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 123,
+     "sha_count": 2,
+     "cha_area_m2": 5882571,
+     "sha_area_m2": 245000,
+     "total_area_m2": 6127571,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 124,
+     "sha_count": 1,
+     "cha_area_m2": 6022571,
+     "sha_area_m2": 65000,
+     "total_area_m2": 6087571,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Khurmal (Halabja)"
+   ]
+  },
+  "IQG15Q01N03": {
+   "pcode": "IQG15Q01N03",
+   "name": "Kurdsein",
+   "cod_ab_name": "Kurdsein",
+   "name_ar": "كردسين",
+   "map_unit_id": "aqra",
+   "area_km2": 654.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 10505,
+     "sha_area_m2": 0,
+     "total_area_m2": 10505,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 10505,
+     "sha_area_m2": 0,
+     "total_area_m2": 10505,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 10505,
+     "sha_area_m2": 0,
+     "total_area_m2": 10505,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Dinarta (Akre)"
+   ]
+  },
+  "IQG13Q04N02": {
+   "pcode": "IQG13Q04N02",
+   "name": "Lilan",
+   "cod_ab_name": "Lilan",
+   "name_ar": "ليلان",
+   "map_unit_id": "kirkuk",
+   "area_km2": 672.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 3100,
+     "sha_area_m2": 0,
+     "total_area_m2": 3100,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 3100,
+     "sha_area_m2": 0,
+     "total_area_m2": 3100,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Laylan (Kirkuk)"
+   ]
+  },
+  "IQG09Q01N02": {
+   "pcode": "IQG09Q01N02",
+   "name": "Al-Amadiya (centre)",
+   "cod_ab_name": "Markaz Al-Amadiya",
+   "name_ar": "مركز العمادية",
+   "map_unit_id": "amedi",
+   "area_km2": 387.8,
+   "by_year": {
+    "2023": {
+     "cha_count": 41,
+     "sha_count": 0,
+     "cha_area_m2": 1540426,
+     "sha_area_m2": 0,
+     "total_area_m2": 1540426,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 41,
+     "sha_count": 0,
+     "cha_area_m2": 1540426,
+     "sha_area_m2": 0,
+     "total_area_m2": 1540426,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 41,
+     "sha_count": 0,
+     "cha_area_m2": 1540426,
+     "sha_area_m2": 0,
+     "total_area_m2": 1540426,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Amedi (Amedi)",
+    "Deraluk (Amedi)"
+   ]
+  },
+  "IQG15Q03N03": {
+   "pcode": "IQG15Q03N03",
+   "name": "Al-Hamdaniya (centre)",
+   "cod_ab_name": "Markaz Al-Hamdaniya",
+   "name_ar": "مركز الحمدانية",
+   "map_unit_id": "hamdaniya",
+   "area_km2": 541.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG15Q06N01": {
+   "pcode": "IQG15Q06N01",
+   "name": "Al-Shikhan (centre)",
+   "cod_ab_name": "Markaz Al-Shikhan",
+   "name_ar": "مركز الشيخان",
+   "map_unit_id": "shikhan",
+   "area_km2": 528.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 629713,
+     "sha_area_m2": 0,
+     "total_area_m2": 629713,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 501570,
+     "sha_area_m2": 0,
+     "total_area_m2": 501570,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 501570,
+     "sha_area_m2": 0,
+     "total_area_m2": 501570,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Ain Sifne (Shekhan)"
+   ]
+  },
+  "IQG15Q01N05": {
+   "pcode": "IQG15Q01N05",
+   "name": "Aqra (centre)",
+   "cod_ab_name": "Markaz Aqra",
+   "name_ar": "مركز عقرة",
+   "map_unit_id": "aqra",
+   "area_km2": 165,
+   "by_year": {
+    "2023": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 214179,
+     "sha_area_m2": 0,
+     "total_area_m2": 214179,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 214179,
+     "sha_area_m2": 0,
+     "total_area_m2": 214179,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 214179,
+     "sha_area_m2": 0,
+     "total_area_m2": 214179,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Akre (Akre)",
+    "Grdasin (Akre)"
+   ]
+  },
+  "IQG06Q02N02": {
+   "pcode": "IQG06Q02N02",
+   "name": "Chamchamal (centre)",
+   "cod_ab_name": "Markaz Chamchamal",
+   "name_ar": "مركز جمجمال",
+   "map_unit_id": "chamchamal",
+   "area_km2": 766.5,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q03N01": {
+   "pcode": "IQG06Q03N01",
+   "name": "Derbendikhan (centre)",
+   "cod_ab_name": "Markaz Derbendikhan",
+   "name_ar": "مركز دربندخان",
+   "map_unit_id": "derbendikhan",
+   "area_km2": 530.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 161,
+     "sha_count": 1,
+     "cha_area_m2": 8593070,
+     "sha_area_m2": 150000,
+     "total_area_m2": 8743070,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 164,
+     "sha_count": 0,
+     "cha_area_m2": 8595900,
+     "sha_area_m2": 0,
+     "total_area_m2": 8595900,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 164,
+     "sha_count": 0,
+     "cha_area_m2": 8595900,
+     "sha_area_m2": 0,
+     "total_area_m2": 8595900,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Darbandikhan (Darbandihkan)",
+    "Bawa Khoshen (Darbandihkan)"
+   ]
+  },
+  "IQG13Q03N02": {
+   "pcode": "IQG13Q03N02",
+   "name": "Dibis (centre)",
+   "cod_ab_name": "Markaz Dibis",
+   "name_ar": "مركز الدبس",
+   "map_unit_id": "dibis",
+   "area_km2": 467.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q02N02": {
+   "pcode": "IQG09Q02N02",
+   "name": "Duhok (centre)",
+   "cod_ab_name": "Markaz Duhok",
+   "name_ar": "مركز دهوك",
+   "map_unit_id": "duhok",
+   "area_km2": 103.5,
+   "by_year": {
+    "2023": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 41952,
+     "sha_area_m2": 0,
+     "total_area_m2": 41952,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 41952,
+     "sha_area_m2": 0,
+     "total_area_m2": 41952,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 41952,
+     "sha_area_m2": 0,
+     "total_area_m2": 41952,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Duhok (Duhok)"
+   ]
+  },
+  "IQG11Q02N02": {
+   "pcode": "IQG11Q02N02",
+   "name": "Erbil (centre)",
+   "cod_ab_name": "Markaz Erbil",
+   "name_ar": "مركز اربيل",
+   "map_unit_id": "erbil",
+   "area_km2": 1442.9,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q05N03": {
+   "pcode": "IQG06Q05N03",
+   "name": "Halabja (centre)",
+   "cod_ab_name": "Markaz Halabja",
+   "name_ar": "مركز حلبجة",
+   "map_unit_id": "halabcha",
+   "area_km2": 705.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 57,
+     "sha_count": 2,
+     "cha_area_m2": 2848776,
+     "sha_area_m2": 300000,
+     "total_area_m2": 3148776,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 54,
+     "sha_count": 2,
+     "cha_area_m2": 2763226,
+     "sha_area_m2": 300000,
+     "total_area_m2": 3063226,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 52,
+     "sha_count": 1,
+     "cha_area_m2": 2777726,
+     "sha_area_m2": 100000,
+     "total_area_m2": 2877726,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Sirwan (Halabja)"
+   ]
+  },
+  "IQG06Q06N01": {
+   "pcode": "IQG06Q06N01",
+   "name": "Kalar (centre)",
+   "cod_ab_name": "Markaz Kalar",
+   "name_ar": "مركز كلار",
+   "map_unit_id": "kalar",
+   "area_km2": 395.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 2,
+     "sha_count": 1,
+     "cha_area_m2": 82500,
+     "sha_area_m2": 60000,
+     "total_area_m2": 142500,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 2,
+     "sha_count": 1,
+     "cha_area_m2": 82500,
+     "sha_area_m2": 60000,
+     "total_area_m2": 142500,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 82500,
+     "sha_area_m2": 0,
+     "total_area_m2": 82500,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Kalar (Kalar)"
+   ]
+  },
+  "IQG10Q05N02": {
+   "pcode": "IQG10Q05N02",
+   "name": "Khanaqin (centre)",
+   "cod_ab_name": "Markaz Khanaqin",
+   "name_ar": "مركز خانقين",
+   "map_unit_id": "khanaqin",
+   "area_km2": 1302.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 11,
+     "sha_count": 1,
+     "cha_area_m2": 478431,
+     "sha_area_m2": 42800,
+     "total_area_m2": 521231,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 16,
+     "sha_count": 1,
+     "cha_area_m2": 938526,
+     "sha_area_m2": 42800,
+     "total_area_m2": 981326,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 16,
+     "sha_count": 1,
+     "cha_area_m2": 938526,
+     "sha_area_m2": 0,
+     "total_area_m2": 938526,
+     "unmeasured": 1
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Khanaqin (Khanaqin)"
+   ]
+  },
+  "IQG10Q06N02": {
+   "pcode": "IQG10Q06N02",
+   "name": "Kifri (centre)",
+   "cod_ab_name": "Markaz Kifri",
+   "name_ar": "مركز كفري",
+   "map_unit_id": "kifri",
+   "area_km2": 541.9,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG13Q04N06": {
+   "pcode": "IQG13Q04N06",
+   "name": "Kirkuk (centre)",
+   "cod_ab_name": "Markaz Kirkuk",
+   "name_ar": "مركز كركوك",
+   "map_unit_id": "kirkuk",
+   "area_km2": 426.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 86915,
+     "sha_area_m2": 0,
+     "total_area_m2": 86915,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 86915,
+     "sha_area_m2": 0,
+     "total_area_m2": 86915,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Kirkuk (Kirkuk)"
+   ]
+  },
+  "IQG11Q03N03": {
+   "pcode": "IQG11Q03N03",
+   "name": "Koysinjaq (centre)",
+   "cod_ab_name": "Markaz Koysinjaq",
+   "name_ar": "مركز كويسنجق",
+   "map_unit_id": "koysinjaq",
+   "area_km2": 532.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 22,
+     "sha_count": 0,
+     "cha_area_m2": 782820,
+     "sha_area_m2": 0,
+     "total_area_m2": 782820,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 613080,
+     "sha_area_m2": 0,
+     "total_area_m2": 613080,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 613080,
+     "sha_area_m2": 0,
+     "total_area_m2": 613080,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Koysinjaq (Koysinjaq)",
+    "Shorsh (Koysinjaq)"
+   ]
+  },
+  "IQG11Q04N02": {
+   "pcode": "IQG11Q04N02",
+   "name": "Makhmour (centre)",
+   "cod_ab_name": "Markaz Makhmour",
+   "name_ar": "مركز مخمور",
+   "map_unit_id": "makhmour",
+   "area_km2": 375.7,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q07N02": {
+   "pcode": "IQG06Q07N02",
+   "name": "Panjwin (centre)",
+   "cod_ab_name": "Markaz Panjwin",
+   "name_ar": "مركز بنجوين",
+   "map_unit_id": "panjwin",
+   "area_km2": 326.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 491,
+     "sha_count": 3,
+     "cha_area_m2": 23603101,
+     "sha_area_m2": 309000,
+     "total_area_m2": 23912101,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 494,
+     "sha_count": 0,
+     "cha_area_m2": 23757101,
+     "sha_area_m2": 0,
+     "total_area_m2": 23757101,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 491,
+     "sha_count": 0,
+     "cha_area_m2": 23641631,
+     "sha_area_m2": 0,
+     "total_area_m2": 23641631,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Nal Parez (Penjwin)",
+    "Penjwin (Penjwin)"
+   ]
+  },
+  "IQG06Q08N03": {
+   "pcode": "IQG06Q08N03",
+   "name": "Pshdar (centre)",
+   "cod_ab_name": "Markaz Pshdar",
+   "name_ar": "مركز بشدر",
+   "map_unit_id": "pshdar",
+   "area_km2": 353.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 81,
+     "sha_count": 0,
+     "cha_area_m2": 3957374,
+     "sha_area_m2": 0,
+     "total_area_m2": 3957374,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 81,
+     "sha_count": 0,
+     "cha_area_m2": 3957374,
+     "sha_area_m2": 0,
+     "total_area_m2": 3957374,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 81,
+     "sha_count": 0,
+     "cha_area_m2": 3957374,
+     "sha_area_m2": 0,
+     "total_area_m2": 3957374,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Hallsho (Pshdar)",
+    "Qaladze (Pshdar)"
+   ]
+  },
+  "IQG06Q09N02": {
+   "pcode": "IQG06Q09N02",
+   "name": "Rania (centre)",
+   "cod_ab_name": "Markaz Rania",
+   "name_ar": "مركز رانية",
+   "map_unit_id": "rania",
+   "area_km2": 510.1,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG11Q05N01": {
+   "pcode": "IQG11Q05N01",
+   "name": "Rawanduz (centre)",
+   "cod_ab_name": "Markaz Rawanduz",
+   "name_ar": "مركز راوندوز",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 596.8,
+   "by_year": {
+    "2023": {
+     "cha_count": 22,
+     "sha_count": 0,
+     "cha_area_m2": 1695530,
+     "sha_area_m2": 0,
+     "total_area_m2": 1695530,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 23,
+     "sha_count": 0,
+     "cha_area_m2": 1754539,
+     "sha_area_m2": 0,
+     "total_area_m2": 1754539,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 23,
+     "sha_count": 0,
+     "cha_area_m2": 1754539,
+     "sha_area_m2": 0,
+     "total_area_m2": 1754539,
+     "unmeasured": 2
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Diyana (Soran)",
+    "Rawanduz (Soran)"
+   ]
+  },
+  "IQG06Q10N02": {
+   "pcode": "IQG06Q10N02",
+   "name": "Sharbazher (centre)",
+   "cod_ab_name": "Markaz Sharbazher",
+   "name_ar": "مركز شهربازار",
+   "map_unit_id": "sharbazher",
+   "area_km2": 674.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 212,
+     "sha_count": 0,
+     "cha_area_m2": 10605882,
+     "sha_area_m2": 0,
+     "total_area_m2": 10605882,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 208,
+     "sha_count": 0,
+     "cha_area_m2": 10370687,
+     "sha_area_m2": 0,
+     "total_area_m2": 10370687,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 206,
+     "sha_count": 0,
+     "cha_area_m2": 10353028,
+     "sha_area_m2": 0,
+     "total_area_m2": 10353028,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Chwarta (Sharbazher)",
+    "Mawat (Sharbazher)",
+    "Sitak (Sharbazher)",
+    "Siwail (Basne) (Sharbazher)",
+    "Zalan (Sharbazher)"
+   ]
+  },
+  "IQG09Q03N03": {
+   "pcode": "IQG09Q03N03",
+   "name": "Sumail (centre)",
+   "cod_ab_name": "Markaz Sumail",
+   "name_ar": "مركز سميل",
+   "map_unit_id": "sumail",
+   "area_km2": 383.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 42438,
+     "sha_area_m2": 0,
+     "total_area_m2": 42438,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 42438,
+     "sha_area_m2": 0,
+     "total_area_m2": 42438,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 42438,
+     "sha_area_m2": 0,
+     "total_area_m2": 42438,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Semel (Semel)"
+   ]
+  },
+  "IQG15Q09N01": {
+   "pcode": "IQG15Q09N01",
+   "name": "Tilkaef (centre)",
+   "cod_ab_name": "Markaz Tilkaef",
+   "name_ar": "مركز تلكيف",
+   "map_unit_id": "tilkaef",
+   "area_km2": 462.1,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q04N01": {
+   "pcode": "IQG09Q04N01",
+   "name": "Zakho (centre)",
+   "cod_ab_name": "Markaz Zakho",
+   "name_ar": "مركز زاخو",
+   "map_unit_id": "zakho",
+   "area_km2": 288,
+   "by_year": {
+    "2023": {
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 445035,
+     "sha_area_m2": 0,
+     "total_area_m2": 445035,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 16,
+     "sha_count": 0,
+     "cha_area_m2": 463784,
+     "sha_area_m2": 0,
+     "total_area_m2": 463784,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 407068,
+     "sha_area_m2": 0,
+     "total_area_m2": 407068,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Rzgari (Zakho)"
+   ]
+  },
+  "IQG06Q10N04": {
+   "pcode": "IQG06Q10N04",
+   "name": "Mawat",
+   "cod_ab_name": "Mawat",
+   "name_ar": "ماوت",
+   "map_unit_id": "sharbazher",
+   "area_km2": 622,
+   "by_year": {
+    "2023": {
+     "cha_count": 355,
+     "sha_count": 0,
+     "cha_area_m2": 14305341,
+     "sha_area_m2": 0,
+     "total_area_m2": 14305341,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 353,
+     "sha_count": 0,
+     "cha_area_m2": 14301941,
+     "sha_area_m2": 0,
+     "total_area_m2": 14301941,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 353,
+     "sha_count": 0,
+     "cha_area_m2": 14295341,
+     "sha_area_m2": 0,
+     "total_area_m2": 14295341,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Gapilon (Sharbazher)",
+    "Mawat (Sharbazher)"
+   ]
+  },
+  "IQG11Q01N02": {
+   "pcode": "IQG11Q01N02",
+   "name": "Mazouri Bala",
+   "cod_ab_name": "Mazouri Bala",
+   "name_ar": "مزوري بالا",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 498.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 1419419,
+     "sha_area_m2": 0,
+     "total_area_m2": 1419419,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 1419419,
+     "sha_area_m2": 0,
+     "total_area_m2": 1419419,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 1419419,
+     "sha_area_m2": 0,
+     "total_area_m2": 1419419,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Sherwan Mazn (Mergasur)",
+    "Sidakan (Soran)"
+   ]
+  },
+  "IQG11Q05N05": {
+   "pcode": "IQG11Q05N05",
+   "name": "Mergasur",
+   "cod_ab_name": "Mergasur",
+   "name_ar": "ميركة سور",
+   "map_unit_id": "rawanduz-zibar",
+   "area_km2": 573,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 566814,
+     "sha_area_m2": 0,
+     "total_area_m2": 566814,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 510118,
+     "sha_area_m2": 0,
+     "total_area_m2": 510118,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 510118,
+     "sha_area_m2": 0,
+     "total_area_m2": 510118,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Mergasur center (Mergasur)"
+   ]
+  },
+  "IQG10Q05N03": {
+   "pcode": "IQG10Q05N03",
+   "name": "Midan",
+   "cod_ab_name": "Midan",
+   "name_ar": "ميدان",
+   "map_unit_id": "khanaqin",
+   "area_km2": 560.4,
+   "by_year": {
+    "2023": {
+     "cha_count": 36,
+     "sha_count": 10,
+     "cha_area_m2": 1969189,
+     "sha_area_m2": 2491500,
+     "total_area_m2": 4460689,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 39,
+     "sha_count": 10,
+     "cha_area_m2": 2014189,
+     "sha_area_m2": 2491500,
+     "total_area_m2": 4505689,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 41,
+     "sha_count": 5,
+     "cha_area_m2": 2278189,
+     "sha_area_m2": 1041500,
+     "total_area_m2": 3319689,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "maidan (Khanaqin)"
+   ]
+  },
+  "IQG06Q09N01": {
+   "pcode": "IQG06Q09N01",
+   "name": "Mirka",
+   "cod_ab_name": "Mirka",
+   "name_ar": "ميركه",
+   "map_unit_id": "rania",
+   "area_km2": 592.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG15Q03N01": {
+   "pcode": "IQG15Q03N01",
+   "name": "Namroud",
+   "cod_ab_name": "Namroud",
+   "name_ar": "نمرود",
+   "map_unit_id": "hamdaniya",
+   "area_km2": 556.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q08N02": {
+   "pcode": "IQG06Q08N02",
+   "name": "Nawdasht",
+   "cod_ab_name": "Nawdasht",
+   "name_ar": "ناودشت",
+   "map_unit_id": "pshdar",
+   "area_km2": 836.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 40,
+     "sha_count": 38,
+     "cha_area_m2": 1052015,
+     "sha_area_m2": 1062000,
+     "total_area_m2": 2114015,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 41,
+     "sha_count": 38,
+     "cha_area_m2": 1118515,
+     "sha_area_m2": 1062000,
+     "total_area_m2": 2180515,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 42,
+     "sha_count": 38,
+     "cha_area_m2": 1129315,
+     "sha_area_m2": 1062000,
+     "total_area_m2": 2191315,
+     "unmeasured": 21
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Nawdasht ( Sangasar ) (Pshdar)",
+    "Zharawa (Pshdar)"
+   ]
+  },
+  "IQG09Q01N03": {
+   "pcode": "IQG09Q01N03",
+   "name": "Nerwa Rekan",
+   "cod_ab_name": "Nerwa Rekan",
+   "name_ar": "نروة ريكان",
+   "map_unit_id": "amedi",
+   "area_km2": 791.6,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 149355,
+     "sha_area_m2": 0,
+     "total_area_m2": 149355,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 149355,
+     "sha_area_m2": 0,
+     "total_area_m2": 149355,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 149355,
+     "sha_area_m2": 0,
+     "total_area_m2": 149355,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Deraluk (Amedi)"
+   ]
+  },
+  "IQG10Q06N03": {
+   "pcode": "IQG10Q06N03",
+   "name": "Qara Tabe",
+   "cod_ab_name": "Qara Tabe",
+   "name_ar": "قرة تبة",
+   "map_unit_id": "kifri",
+   "area_km2": 830.4,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q01N02": {
+   "pcode": "IQG06Q01N02",
+   "name": "Qaradagh",
+   "cod_ab_name": "Qaradagh",
+   "name_ar": "قره داغ",
+   "map_unit_id": "sulaymaniyah",
+   "area_km2": 1276.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 211800,
+     "sha_area_m2": 0,
+     "total_area_m2": 211800,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 5,
+     "sha_count": 0,
+     "cha_area_m2": 263000,
+     "sha_area_m2": 0,
+     "total_area_m2": 263000,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 135000,
+     "sha_area_m2": 0,
+     "total_area_m2": 135000,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Qaradagh (Qaradagh)",
+    "Tanjaro ( Arbat ) (Slemani)"
+   ]
+  },
+  "IQG11Q04N01": {
+   "pcode": "IQG11Q04N01",
+   "name": "Qaraj",
+   "cod_ab_name": "Qaraj",
+   "name_ar": "القرج",
+   "map_unit_id": "makhmour",
+   "area_km2": 999.5,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG10Q05N05": {
+   "pcode": "IQG10Q05N05",
+   "name": "Qaratu",
+   "cod_ab_name": "Qaratu",
+   "name_ar": "قرة تو",
+   "map_unit_id": "khanaqin",
+   "area_km2": 871.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 34,
+     "sha_count": 4,
+     "cha_area_m2": 2460080,
+     "sha_area_m2": 5225000,
+     "total_area_m2": 7685080,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 35,
+     "sha_count": 4,
+     "cha_area_m2": 2572080,
+     "sha_area_m2": 5225000,
+     "total_area_m2": 7797080,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 37,
+     "sha_count": 3,
+     "cha_area_m2": 3342966,
+     "sha_area_m2": 4525000,
+     "total_area_m2": 7867966,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Qoratu (Khanaqin)"
+   ]
+  },
+  "IQG15Q06N02": {
+   "pcode": "IQG15Q06N02",
+   "name": "Qasruk",
+   "cod_ab_name": "Qasruk",
+   "name_ar": "قسروك",
+   "map_unit_id": "shikhan",
+   "area_km2": 431.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 83426,
+     "sha_area_m2": 0,
+     "total_area_m2": 83426,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 83426,
+     "sha_area_m2": 0,
+     "total_area_m2": 83426,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 83426,
+     "sha_area_m2": 0,
+     "total_area_m2": 83426,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Qasrok (Shekhan)"
+   ]
+  },
+  "IQG13Q04N07": {
+   "pcode": "IQG13Q04N07",
+   "name": "Qura Hanjeer",
+   "cod_ab_name": "Qura Hanjeer",
+   "name_ar": "قرة هنجير",
+   "map_unit_id": "kirkuk",
+   "area_km2": 463.1,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG11Q02N01": {
+   "pcode": "IQG11Q02N01",
+   "name": "Qushtappa",
+   "cod_ab_name": "Qushtappa",
+   "name_ar": "قوش تبه",
+   "map_unit_id": "erbil",
+   "area_km2": 1286.3,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG11Q06N02": {
+   "pcode": "IQG11Q06N02",
+   "name": "Salah Al-Din",
+   "cod_ab_name": "Salah Al-Din",
+   "name_ar": "صلاح الدين",
+   "map_unit_id": "shaqlawa",
+   "area_km2": 746.3,
+   "by_year": {
+    "2023": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 195268,
+     "sha_area_m2": 0,
+     "total_area_m2": 195268,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 3,
+     "sha_count": 0,
+     "cha_area_m2": 195268,
+     "sha_area_m2": 0,
+     "total_area_m2": 195268,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 3,
+     "sha_count": 0,
+     "cha_area_m2": 195268,
+     "sha_area_m2": 0,
+     "total_area_m2": 195268,
+     "unmeasured": 1
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Salahaddin (Shaqlawa)"
+   ]
+  },
+  "IQG06Q01N03": {
+   "pcode": "IQG06Q01N03",
+   "name": "Sarchnar",
+   "cod_ab_name": "Sarchnar",
+   "name_ar": "سرجنار",
+   "map_unit_id": "sulaymaniyah",
+   "area_km2": 659.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 159362,
+     "sha_area_m2": 0,
+     "total_area_m2": 159362,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 159362,
+     "sha_area_m2": 0,
+     "total_area_m2": 159362,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 152862,
+     "sha_area_m2": 0,
+     "total_area_m2": 152862,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Bakrajo (Slemani)"
+   ]
+  },
+  "IQG13Q03N01": {
+   "pcode": "IQG13Q03N01",
+   "name": "Sarkran",
+   "cod_ab_name": "Sarkran",
+   "name_ar": "سركران",
+   "map_unit_id": "dibis",
+   "area_km2": 629.1,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q01N04": {
+   "pcode": "IQG09Q01N04",
+   "name": "Sarsank",
+   "cod_ab_name": "Sarsank",
+   "name_ar": "سرسنك",
+   "map_unit_id": "amedi",
+   "area_km2": 969.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 1654694,
+     "sha_area_m2": 0,
+     "total_area_m2": 1654694,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 57,
+     "sha_count": 0,
+     "cha_area_m2": 1600940,
+     "sha_area_m2": 0,
+     "total_area_m2": 1600940,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 52,
+     "sha_count": 0,
+     "cha_area_m2": 1531125,
+     "sha_area_m2": 0,
+     "total_area_m2": 1531125,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Amedi (Amedi)",
+    "Bamarne (Amedi)",
+    "Chamanke (Amedi)",
+    "Sarsink (Amedi)"
+   ]
+  },
+  "IQG06Q10N01": {
+   "pcode": "IQG06Q10N01",
+   "name": "Saruchik",
+   "cod_ab_name": "Saruchik",
+   "name_ar": "سروجك",
+   "map_unit_id": "sharbazher",
+   "area_km2": 542.5,
+   "by_year": {
+    "2023": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 2558583,
+     "sha_area_m2": 0,
+     "total_area_m2": 2558583,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 2558583,
+     "sha_area_m2": 0,
+     "total_area_m2": 2558583,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 59,
+     "sha_count": 0,
+     "cha_area_m2": 2560683,
+     "sha_area_m2": 0,
+     "total_area_m2": 2560683,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Mawat (Sharbazher)",
+    "Sruchk ( Barznja ) (Said Sadiq)",
+    "Zalan (Sharbazher)"
+   ]
+  },
+  "IQG06Q05N04": {
+   "pcode": "IQG06Q05N04",
+   "name": "Shahrazur",
+   "cod_ab_name": "Shahrazur",
+   "name_ar": "شهرزور",
+   "map_unit_id": "halabcha",
+   "area_km2": 374.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 340646,
+     "sha_area_m2": 0,
+     "total_area_m2": 340646,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 240271,
+     "sha_area_m2": 0,
+     "total_area_m2": 240271,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 240271,
+     "sha_area_m2": 0,
+     "total_area_m2": 240271,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Said Sadiq (Said Sadiq)",
+    "Warmawa - Zarrayan (Sharazur)"
+   ]
+  },
+  "IQG11Q03N02": {
+   "pcode": "IQG11Q03N02",
+   "name": "Shorsh",
+   "cod_ab_name": "Shorsh",
+   "name_ar": "سورش",
+   "map_unit_id": "koysinjaq",
+   "area_km2": 477.3,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG13Q04N05": {
+   "pcode": "IQG13Q04N05",
+   "name": "Shwan",
+   "cod_ab_name": "Shwan",
+   "name_ar": "شوان",
+   "map_unit_id": "kirkuk",
+   "area_km2": 784.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 21,
+     "sha_count": 0,
+     "cha_area_m2": 914187,
+     "sha_area_m2": 0,
+     "total_area_m2": 914187,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 18,
+     "sha_count": 0,
+     "cha_area_m2": 654187,
+     "sha_area_m2": 0,
+     "total_area_m2": 654187,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 8,
+     "sha_count": 0,
+     "cha_area_m2": 340200,
+     "sha_area_m2": 0,
+     "total_area_m2": 340200,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Qara Hanjir (Kirkuk)",
+    "Shwan ( Redar ) (Kirkuk)"
+   ]
+  },
+  "IQG09Q03N04": {
+   "pcode": "IQG09Q03N04",
+   "name": "Sindi",
+   "cod_ab_name": "Sindi",
+   "name_ar": "سندي",
+   "map_unit_id": "sumail",
+   "area_km2": 293.1,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q10N03": {
+   "pcode": "IQG06Q10N03",
+   "name": "Siwail",
+   "cod_ab_name": "Siwail",
+   "name_ar": "سويل",
+   "map_unit_id": "sharbazher",
+   "area_km2": 330,
+   "by_year": {
+    "2023": {
+     "cha_count": 144,
+     "sha_count": 6,
+     "cha_area_m2": 9370417,
+     "sha_area_m2": 1608000,
+     "total_area_m2": 10978417,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 145,
+     "sha_count": 4,
+     "cha_area_m2": 9670417,
+     "sha_area_m2": 1133000,
+     "total_area_m2": 10803417,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 148,
+     "sha_count": 1,
+     "cha_area_m2": 9956991,
+     "sha_area_m2": 59000,
+     "total_area_m2": 10015991,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Siwail (Basne) (Sharbazher)"
+   ]
+  },
+  "IQG06Q04N02": {
+   "pcode": "IQG06Q04N02",
+   "name": "Sourdash",
+   "cod_ab_name": "Sourdash",
+   "name_ar": "سورداش",
+   "map_unit_id": "dokan",
+   "area_km2": 665.9,
+   "by_year": {
+    "2023": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 663312,
+     "sha_area_m2": 0,
+     "total_area_m2": 663312,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 663312,
+     "sha_area_m2": 0,
+     "total_area_m2": 663312,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 641250,
+     "sha_area_m2": 0,
+     "total_area_m2": 641250,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Dukan (Dukan)",
+    "Pira Magroon (Dukan)",
+    "Surdash (Dukan)"
+   ]
+  },
+  "IQG11Q03N01": {
+   "pcode": "IQG11Q03N01",
+   "name": "Taq Taq",
+   "cod_ab_name": "Taq Taq",
+   "name_ar": "طق طق",
+   "map_unit_id": "koysinjaq",
+   "area_km2": 1033.2,
+   "by_year": {
+    "2023": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 246603,
+     "sha_area_m2": 0,
+     "total_area_m2": 246603,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 246603,
+     "sha_area_m2": 0,
+     "total_area_m2": 246603,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 4,
+     "sha_count": 0,
+     "cha_area_m2": 246603,
+     "sha_area_m2": 0,
+     "total_area_m2": 246603,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Ashty (Koysinjaq)",
+    "Shorsh (Degala) (Koysinjaq)"
+   ]
+  },
+  "IQG13Q04N01": {
+   "pcode": "IQG13Q04N01",
+   "name": "Taza Khormato",
+   "cod_ab_name": "Taza Khormato",
+   "name_ar": "تازة خورماتو",
+   "map_unit_id": "kirkuk",
+   "area_km2": 329.8,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG06Q06N03": {
+   "pcode": "IQG06Q06N03",
+   "name": "Tilako",
+   "cod_ab_name": "Tilako",
+   "name_ar": "تيلاكو",
+   "map_unit_id": "kalar",
+   "area_km2": 800.1,
+   "by_year": {
+    "2023": {
+     "cha_count": 3,
+     "sha_count": 0,
+     "cha_area_m2": 87971,
+     "sha_area_m2": 0,
+     "total_area_m2": 87971,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 66971,
+     "sha_area_m2": 0,
+     "total_area_m2": 66971,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 66971,
+     "sha_area_m2": 0,
+     "total_area_m2": 66971,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Tilako (Smud) (Kalar)"
+   ]
+  },
+  "IQG15Q09N03": {
+   "pcode": "IQG15Q09N03",
+   "name": "Wana",
+   "cod_ab_name": "Wana",
+   "name_ar": "وانة",
+   "map_unit_id": "tilkaef",
+   "area_km2": 342.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG13Q04N04": {
+   "pcode": "IQG13Q04N04",
+   "name": "Yaijy",
+   "cod_ab_name": "Yaijy",
+   "name_ar": "يايجي",
+   "map_unit_id": "kirkuk",
+   "area_km2": 91.6,
+   "by_year": {},
+   "ikmaa_subdistricts": []
+  },
+  "IQG09Q02N03": {
+   "pcode": "IQG09Q02N03",
+   "name": "Zawita",
+   "cod_ab_name": "Zawita",
+   "name_ar": "زاويتة",
+   "map_unit_id": "duhok",
+   "area_km2": 474.7,
+   "by_year": {
+    "2023": {
+     "cha_count": 27,
+     "sha_count": 0,
+     "cha_area_m2": 1070849,
+     "sha_area_m2": 0,
+     "total_area_m2": 1070849,
+     "unmeasured": 0
+    },
+    "2024": {
+     "cha_count": 27,
+     "sha_count": 0,
+     "cha_area_m2": 951320,
+     "sha_area_m2": 0,
+     "total_area_m2": 951320,
+     "unmeasured": 0
+    },
+    "2025": {
+     "cha_count": 22,
+     "sha_count": 0,
+     "cha_area_m2": 753169,
+     "sha_area_m2": 0,
+     "total_area_m2": 753169,
+     "unmeasured": 0
+    }
+   },
+   "ikmaa_subdistricts": [
+    "Mangesh (Duhok)",
+    "Zawita (Duhok)"
+   ]
+  }
+ },
+ "unplaced": {
+  "khanaqin": {
+   "2023": {
+    "cha_count": 62,
+    "sha_count": 3,
+    "cha_area_m2": 4366619,
+    "sha_area_m2": 190313,
+    "total_area_m2": 4556932,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Bamo ( Glejal ) (Khanaqin)"
+    ]
+   },
+   "2024": {
+    "cha_count": 62,
+    "sha_count": 3,
+    "cha_area_m2": 4365844,
+    "sha_area_m2": 190313,
+    "total_area_m2": 4556157,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Bamo ( Glejal ) (Khanaqin)"
+    ]
+   },
+   "2025": {
+    "cha_count": 62,
+    "sha_count": 3,
+    "cha_area_m2": 4365844,
+    "sha_area_m2": 190313,
+    "total_area_m2": 4556157,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Bamo ( Glejal ) (Khanaqin)"
+    ]
+   }
+  },
+  "kifri": {
+   "2023": {
+    "cha_count": 10,
+    "sha_count": 11,
+    "cha_area_m2": 405560,
+    "sha_area_m2": 836313,
+    "total_area_m2": 1241873,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Nawjul(Zanana ) (Kfri)",
+     "Nawjul(Zanana) (Kfri)"
+    ]
+   },
+   "2024": {
+    "cha_count": 11,
+    "sha_count": 11,
+    "cha_area_m2": 411560,
+    "sha_area_m2": 836313,
+    "total_area_m2": 1247873,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Nawjul(Zanana) (Kfri)",
+     "SarQala (Kfri)"
+    ]
+   },
+   "2025": {
+    "cha_count": 12,
+    "sha_count": 11,
+    "cha_area_m2": 466560,
+    "sha_area_m2": 836313,
+    "total_area_m2": 1302873,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Nawjul(Zanana) (Kfri)",
+     "SarQala (Kfri)"
+    ]
+   }
+  },
+  "kalar": {
+   "2023": {
+    "cha_count": 1,
+    "sha_count": 0,
+    "cha_area_m2": 25040,
+    "sha_area_m2": 0,
+    "total_area_m2": 25040,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Rzgary (Kalar)"
+    ]
+   },
+   "2024": {
+    "cha_count": 4,
+    "sha_count": 0,
+    "cha_area_m2": 63240,
+    "sha_area_m2": 0,
+    "total_area_m2": 63240,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Rzgary (Kalar)"
+    ]
+   },
+   "2025": {
+    "cha_count": 1,
+    "sha_count": 0,
+    "cha_area_m2": 25040,
+    "sha_area_m2": 0,
+    "total_area_m2": 25040,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Rzgary (Kalar)"
+    ]
+   }
+  },
+  "rania": {
+   "2023": {
+    "cha_count": 13,
+    "sha_count": 0,
+    "cha_area_m2": 455800,
+    "sha_area_m2": 0,
+    "total_area_m2": 455800,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Chwarqurna (Ranya)",
+     "Sar Kapkan (Ranya)"
+    ]
+   },
+   "2024": {
+    "cha_count": 10,
+    "sha_count": 0,
+    "cha_area_m2": 344000,
+    "sha_area_m2": 0,
+    "total_area_m2": 344000,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Chwarqurna (Ranya)",
+     "Hajiawa (Ranya)",
+     "Sar Kapkan (Ranya)"
+    ]
+   },
+   "2025": {
+    "cha_count": 9,
+    "sha_count": 0,
+    "cha_area_m2": 299000,
+    "sha_area_m2": 0,
+    "total_area_m2": 299000,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Chwarqurna (Ranya)",
+     "Sar Kapkan (Ranya)"
+    ]
+   }
+  },
+  "chamchamal": {
+   "2023": {
+    "cha_count": 2,
+    "sha_count": 0,
+    "cha_area_m2": 35500,
+    "sha_area_m2": 0,
+    "total_area_m2": 35500,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Takya (Chamchamal)"
+    ]
+   },
+   "2024": {
+    "cha_count": 2,
+    "sha_count": 0,
+    "cha_area_m2": 35500,
+    "sha_area_m2": 0,
+    "total_area_m2": 35500,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Takya (Chamchamal)"
+    ]
+   },
+   "2025": {
+    "cha_count": 1,
+    "sha_count": 0,
+    "cha_area_m2": 29000,
+    "sha_area_m2": 0,
+    "total_area_m2": 29000,
+    "unmeasured": 0,
+    "ikmaa_subdistricts": [
+     "Takya (Chamchamal)"
+    ]
+   }
+  }
+ },
+ "placement_summary": {
+  "2023": {
+   "unplaced": {
+    "records": 102,
+    "area_m2": 6315145
+   },
+   "name": {
+    "records": 115,
+    "area_m2": 7576859
+   },
+   "majority": {
+    "records": 1415,
+    "area_m2": 95122249
+   },
+   "village": {
+    "records": 1296,
+    "area_m2": 78484308
+   },
+   "override": {
+    "records": 85,
+    "area_m2": 9754693
+   },
+   "only-subdistrict": {
+    "records": 162,
+    "area_m2": 8743070
+   }
+  },
+  "2024": {
+   "name": {
+    "records": 124,
+    "area_m2": 8107454
+   },
+   "majority": {
+    "records": 1464,
+    "area_m2": 96764635
+   },
+   "village": {
+    "records": 1311,
+    "area_m2": 81095497
+   },
+   "unplaced": {
+    "records": 103,
+    "area_m2": 6246770
+   },
+   "override": {
+    "records": 90,
+    "area_m2": 9823377
+   },
+   "only-subdistrict": {
+    "records": 164,
+    "area_m2": 8595900
+   }
+  },
+  "2025": {
+   "name": {
+    "records": 111,
+    "area_m2": 6601829
+   },
+   "majority": {
+    "records": 1437,
+    "area_m2": 95149758
+   },
+   "village": {
+    "records": 1297,
+    "area_m2": 78571795
+   },
+   "unplaced": {
+    "records": 99,
+    "area_m2": 6212070
+   },
+   "override": {
+    "records": 89,
+    "area_m2": 9845482
+   },
+   "only-subdistrict": {
+    "records": 164,
+    "area_m2": 8595900
+   }
+  }
+ }
+}

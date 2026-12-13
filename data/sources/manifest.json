@@ -1,0 +1,116 @@
+{
+  "files": {
+    "iraq-art7-2026.pdf": {
+      "source_id": "iraq-art7-2026",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2026-Iraq-Art7Report-for2025.pdf",
+      "sha256": "73a328661a79575c1c6c46824653f835512d262c176553c2807602dc2388c6c4",
+      "bytes": 8755693,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:37.369Z"
+    },
+    "iraq-art7-2025.pdf": {
+      "source_id": "iraq-art7-2025",
+      "url": "https://geneva-s3.unoda.org/artvii-database-dump/Iraq/Iraq%202024.pdf",
+      "sha256": "f682d36201aa3f8f9b25fbe7d5b55438e99db2a1c4c97269c375cec1da523080",
+      "bytes": 3967403,
+      "content_type": "application/octet-stream",
+      "retrieved_at": "2026-10-04T07:18:38.778Z"
+    },
+    "iraq-art7-2024.pdf": {
+      "source_id": "iraq-art7-2024",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Art7Reports/2024-Iraq-Art7Report-for2023.pdf",
+      "sha256": "4899158a00c21745257595ffc94f44232b1e78ebccbfc44aa7ffe1efc313234d",
+      "bytes": 11467469,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:39.365Z"
+    },
+    "iraq-ext-request-2017.pdf": {
+      "source_id": "iraq-ext-request-2017",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2017/16MSP-Iraq-Extension-Request-en.pdf",
+      "sha256": "ccd17e6ae2890f559fbf7a5b4a5ee473c31ae71634bb968ce5934f6df64eadc2",
+      "bytes": 1861595,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:39.481Z"
+    },
+    "apmbc-im25-observations-iraq.pdf": {
+      "source_id": "apmbc-im25-observations-iraq",
+      "url": "https://www.apminebanconvention.org/fileadmin/_APMBC-DOCUMENTS/Meetings/2025/IM25-Observations-Art5-Iraq.pdf",
+      "sha256": "45f38c96c430c9a3fb9743e7482a94cdd9cf8626efe4995730591ec873cf35a2",
+      "bytes": 321584,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:39.564Z"
+    },
+    "mar-ctm-2025-iraq.pdf": {
+      "source_id": "mar-ctm-2025-iraq",
+      "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Mines_2025.pdf",
+      "sha256": "2eabd1d4e5f047aaba026cfe2a2db86333256ba99c219eced9d07aafdd02d83e",
+      "bytes": 138549,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:40.142Z"
+    },
+    "mar-cmr-2025-iraq.pdf": {
+      "source_id": "mar-cmr-2025-iraq",
+      "url": "https://www.mineactionreview.org/assets/downloads/Iraq_Clearing_CMR_2025_report.pdf",
+      "sha256": "708940988f064341464cbb9061ef79e5102da30641da2c7c13616d2adb18035a",
+      "bytes": 143077,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:40.315Z"
+    },
+    "mar-cmr-2026-iraq.pdf": {
+      "source_id": "mar-cmr-2026-iraq",
+      "url": "https://www.mineactionreview.org/assets/downloads/Clearing_CMR_2026_Iraq.pdf",
+      "sha256": "eaae20673ee4e4e2d83537add03a89f61fe8a2acd6731d2921bcbdfee28d6b05",
+      "bytes": 176342,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:40.412Z"
+    },
+    "unmas-iraq-factsheet-2026q1.pdf": {
+      "source_id": "unmas-iraq-factsheet-2026q1",
+      "url": "https://unsco.unmissions.org/sites/default/files/2026-04/UNMAS%20Iraq%20Factsheet%201%20Jan-%2031%20March%202026_Final.pdf",
+      "sha256": "7de8c327c115d0f8f4685d9e5fbbffc6d3050a92e85877c784babfac0a075a74",
+      "bytes": 521612,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:41.502Z"
+    },
+    "ikmaa-presentation-2017.pdf": {
+      "source_id": "ikmaa-presentation-2017",
+      "url": "https://menub.unmissions.org/sites/default/files/documents/ikmaa_side_event_presentation.pdf",
+      "sha256": "15437a3fcce0b1c460a6479abfee95f68eb0b2a5ae3d2e1e923de1adbaa5aff5",
+      "bytes": 8390294,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:43.032Z"
+    },
+    "hrw-1992-hidden-death.html": {
+      "source_id": "hrw-1992-hidden-death",
+      "url": "https://www.hrw.org/reports/1992/IRAQ92.htm",
+      "sha256": "d57c68226d6ad7a07568a1b0d734eab6cf0b5409d1eb166e74c7b65e9d5b3858",
+      "bytes": 380219,
+      "content_type": "text/html",
+      "retrieved_at": "2026-10-04T07:18:43.999Z"
+    },
+    "iraq-oig-2004-landmine.pdf": {
+      "source_id": "iraq-oig-2004",
+      "url": "https://www.jmu.edu/cisr/research/iraq-oig/08-landmine.pdf",
+      "sha256": "95f33c90d2df160814eadad056eee60bac33faf0be9cb2bca837effa182d0836",
+      "bytes": 889539,
+      "content_type": "application/pdf",
+      "retrieved_at": "2026-10-04T07:18:45.323Z"
+    },
+    "irq_admin_boundaries.geojson.zip": {
+      "source_id": "ocha-cod-ab-irq",
+      "url": "https://data.humdata.org/dataset/488bb3cd-3ce9-49d3-862a-3ce7975c63e1/resource/a9ed4d00-1182-4fdc-a0e4-82bbd20786db/download/irq_admin_boundaries.geojson.zip",
+      "sha256": "1477e728e4bd2dc0afd9bb8fbffaa25847d92a480364bf7022baa7e2adbb02f0",
+      "bytes": 1423567,
+      "content_type": "application/zip",
+      "retrieved_at": "2026-10-04T07:18:47.880Z"
+    },
+    "iraq-populated-places-2021.xlsx": {
+      "source_id": "ocha-populated-places",
+      "url": "https://data.humdata.org/dataset/93170987-276d-4526-9e3d-c982759d8eba/resource/cf461e2e-4ae2-439d-a6c6-ec0c5e2f5bad/download/iraq-populated-places-2021-p-coded.xlsx",
+      "sha256": "b6a2beb805b3c0aa84a54bb77cadeb15bc56f7bc3d9838f06e804202f7d7c20f",
+      "bytes": 2525029,
+      "content_type": null,
+      "retrieved_at": "2026-10-04T09:54:47.255Z"
+    }
+  }
+}

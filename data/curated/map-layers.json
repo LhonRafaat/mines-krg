@@ -1,0 +1,260 @@
+{
+  "$comment": "Registry of every map layer the platform is designed to support — including those for which no publishable data exists yet. 'status' is shown in the layer panel so users can see what is missing and why.",
+  "groups": [
+    {
+      "id": "context",
+      "label": "Terrain"
+    },
+    {
+      "id": "boundaries",
+      "label": "Boundaries"
+    },
+    {
+      "id": "contamination",
+      "label": "Contamination"
+    },
+    {
+      "id": "clearance",
+      "label": "Clearance"
+    },
+    {
+      "id": "impact",
+      "label": "Human impact"
+    },
+    {
+      "id": "history",
+      "label": "History"
+    }
+  ],
+  "layers": [
+    {
+      "id": "terrain",
+      "group": "context",
+      "title": "Shaded relief and peak names",
+      "status": "available",
+      "geometry": "raster",
+      "precision": "terrain",
+      "source_ids": [
+        "aws-terrain-tiles"
+      ],
+      "description": "Hillshading from AWS/Mapzen Terrain Tiles and mountain-peak names from OpenStreetMap, so the mountains that contain most minefields are visible. The data names hills, peaks and villages for individual hazardous areas, not mountain ranges."
+    },
+    {
+      "id": "kri-outline",
+      "group": "boundaries",
+      "title": "Kurdistan Region (COD-AB governorates)",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "governorate",
+      "source_ids": [
+        "ocha-cod-ab-irq"
+      ],
+      "description": "Outline of Duhok, Erbil and Al-Sulaymaniyah governorates as represented in the OCHA/CSO dataset (Halabja shown within Al-Sulaymaniyah). Takes no position on disputed territories."
+    },
+    {
+      "id": "governorates",
+      "group": "boundaries",
+      "title": "Governorates",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "governorate",
+      "source_ids": [
+        "ocha-cod-ab-irq"
+      ],
+      "description": "All Iraqi governorates, for context."
+    },
+    {
+      "id": "districts",
+      "group": "boundaries",
+      "title": "Districts (map units)",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "district",
+      "source_ids": [
+        "ocha-cod-ab-irq"
+      ],
+      "description": "COD-AB districts, with two composite units where IKMAA reports KRG districts not represented in COD-AB."
+    },
+    {
+      "id": "ap-contamination",
+      "group": "contamination",
+      "title": "Recorded AP-mine hazard area (subdistrict or district)",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "subdistrict",
+      "source_ids": [
+        "iraq-art7-2024",
+        "iraq-art7-2025",
+        "iraq-art7-2026",
+        "ocha-populated-places"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "description": "Area recorded by IKMAA as known (CHA) or suspected (SHA) to contain anti-personnel mines. Subdistrict view: every hazardous area listed in the reports' annexes, placed in an official subdistrict via its village name (97% of the area). District view: the reports' district tables. Colour shows recorded area, not the number of mines."
+    },
+    {
+      "id": "sha-presence",
+      "group": "contamination",
+      "title": "Districts with suspected hazardous areas (SHA)",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "district",
+      "source_ids": [
+        "iraq-art7-2024",
+        "iraq-art7-2025",
+        "iraq-art7-2026"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "description": "Hatched where part of the recorded area is only suspected (not yet confirmed by survey)."
+    },
+    {
+      "id": "improvised-mines",
+      "group": "contamination",
+      "title": "Improvised-mine (IED) areas by district",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "district",
+      "source_ids": [
+        "iraq-art7-2026"
+      ],
+      "years": [
+        2025
+      ],
+      "description": "Districts where IKMAA recorded improvised-mine hazard areas at the end of 2025."
+    },
+    {
+      "id": "cmr",
+      "group": "contamination",
+      "title": "Cluster munition remnants",
+      "status": "aggregate-only",
+      "geometry": null,
+      "precision": "directorate",
+      "source_ids": [
+        "mar-cmr-2026-iraq"
+      ],
+      "description": "Only directorate-level totals are published (and two sources disagree). Shown in statistics, not on the map."
+    },
+    {
+      "id": "erw",
+      "group": "contamination",
+      "title": "Other explosive remnants of war (battle areas)",
+      "status": "aggregate-only",
+      "geometry": null,
+      "precision": "region",
+      "source_ids": [
+        "mar-ctm-2025-iraq"
+      ],
+      "description": "About 42 km² at the end of 2023, concentrated in Garmyan — no sub-regional breakdown published."
+    },
+    {
+      "id": "hazard-polygons",
+      "group": "contamination",
+      "title": "Individual hazardous-area polygons (CHA/SHA)",
+      "status": "not-public",
+      "geometry": "polygon",
+      "precision": "site",
+      "source_ids": [],
+      "requested": true,
+      "description": "IKMAA's database holds a polygon for each hazardous area, but they are not published. The official reports list each area by village name and size only; those lists are used for the subdistrict view and named in the subdistrict panel, without positions."
+    },
+    {
+      "id": "minefield-boundaries",
+      "group": "contamination",
+      "title": "Minefield boundaries",
+      "status": "not-public",
+      "geometry": "polygon",
+      "precision": "site",
+      "source_ids": [],
+      "requested": true,
+      "description": "Not published. Historical minefield coordinates in a 1992 report are deliberately not plotted because their current status is unknown."
+    },
+    {
+      "id": "mine-points",
+      "group": "contamination",
+      "title": "Individual mine locations",
+      "status": "not-applicable",
+      "geometry": "point",
+      "precision": "point",
+      "source_ids": [],
+      "description": "By design this platform does not show individual mine positions."
+    },
+    {
+      "id": "cleared-areas",
+      "group": "clearance",
+      "title": "Cleared / released areas",
+      "status": "not-public",
+      "geometry": "polygon",
+      "precision": "site",
+      "source_ids": [],
+      "requested": true,
+      "description": "IKMAA publishes clearance totals by directorate and occasional handovers, but not polygons of released land."
+    },
+    {
+      "id": "handovers",
+      "group": "clearance",
+      "title": "Announced land handovers",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "district",
+      "source_ids": [
+        "ikmaa-pr-2025-03-27",
+        "ikmaa-pr-2025-06-22",
+        "ikmaa-pr-2025-10-20",
+        "ikmaa-pr-2025-10-27"
+      ],
+      "description": "Land returned to owners as announced by IKMAA, located only to district."
+    },
+    {
+      "id": "casualties",
+      "group": "impact",
+      "title": "Casualties by district",
+      "status": "available",
+      "geometry": "point",
+      "precision": "district",
+      "source_ids": [
+        "iraq-art7-2024",
+        "iraq-art7-2025",
+        "iraq-art7-2026"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "description": "Number of people killed or injured per district, drawn at a point inside each district. Not incident locations."
+    },
+    {
+      "id": "historical-zones",
+      "group": "history",
+      "title": "Historical context zones",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "district",
+      "source_ids": [
+        "iraq-ext-request-2017",
+        "ikmaa-presentation-2017",
+        "hrw-1992-hidden-death"
+      ],
+      "description": "Generalised districts or subdistricts named in historical sources. Not contamination boundaries."
+    },
+    {
+      "id": "historical-governorate-estimates",
+      "group": "history",
+      "title": "Historical survey estimates by governorate",
+      "status": "available",
+      "geometry": "polygon",
+      "precision": "governorate",
+      "source_ids": [
+        "iraq-ext-request-2017"
+      ],
+      "description": "1992–2003 general survey and 2009–2016 technical survey results by governorate."
+    }
+  ]
+}

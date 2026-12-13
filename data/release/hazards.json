@@ -1,0 +1,2043 @@
+{
+ "categories": [
+  {
+   "id": "ap-mine",
+   "label": "Anti-personnel mines",
+   "description": "Mines designed to be exploded by the presence, proximity or contact of a person. The great majority of mines in the Kurdistan Region are anti-personnel mines."
+  },
+  {
+   "id": "at-mine",
+   "label": "Anti-tank mines",
+   "description": "Mines designed to destroy or disable vehicles. They remain dangerous to people, livestock and farm machinery."
+  },
+  {
+   "id": "illumination-mine",
+   "label": "Illumination (flare) mines",
+   "description": "Devices that produce intense light and heat when triggered, used to reveal movement at night. Recorded separately by IKMAA."
+  },
+  {
+   "id": "improvised-mine",
+   "label": "Improvised mines",
+   "description": "Improvised explosive devices that function as anti-personnel mines (activated by a person). Iraq includes them in its Mine Ban Treaty reporting."
+  },
+  {
+   "id": "cmr",
+   "label": "Cluster munition remnants",
+   "description": "Unexploded submunitions ('bomblets') dispersed by cluster bombs or rockets, and the remains of their containers."
+  },
+  {
+   "id": "uxo",
+   "label": "Unexploded ordnance (UXO)",
+   "description": "Mortar bombs, artillery shells, rockets, grenades, aircraft bombs and other munitions that were fired or dropped but did not explode, or were abandoned."
+  },
+  {
+   "id": "other",
+   "label": "Other explosive hazards",
+   "description": "Loose fuzes and detonators, ammunition and other explosive items."
+  },
+  {
+   "id": "unknown",
+   "label": "Unknown or unclassified",
+   "description": "Items recorded without a known type — common in casualty records, because victims and witnesses rarely know what caused an accident."
+  }
+ ],
+ "hazards": [
+  {
+   "id": "valmara-69",
+   "name": "Valmara 69",
+   "alt_names": [
+    "V-69",
+    "V69",
+    "Valsella 69"
+   ],
+   "category": "ap-mine",
+   "type_label": "Bounding fragmentation anti-personnel mine",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmines, APERS, Valmara 69",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section, p. 10"
+    }
+   },
+   "manufacturer": {
+    "text": "Valsella (named in HRW 1992). HRW also reports that Iraq produced copies of Valsella mines by 1989.",
+    "source": {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Section 5"
+    }
+   },
+   "period_documented": "Documented in minefields surveyed in 1991–92 and destroyed by IKMAA teams every year in 2024–2025.",
+   "summary": "A bounding mine: when triggered it springs up before exploding and scatters fragments, so it can kill or injure people well beyond the point where it was triggered. In 1991–92 HRW found many linked in series on single tripwires.",
+   "historical_context": "The mine HRW's 1992 field team found most often in Iraqi Kurdistan, alongside the VS-50. It remains the anti-personnel mine most frequently destroyed by IKMAA and most often named in IKMAA casualty records.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "minefield appraisals (e.g. Hajomran, Chapazra, Pirdi Kashan)",
+     "text": "The most common device in minefields surveyed in 1991–92, often surface-laid and interlinked on tripwires."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "849 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 849
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "1,583 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 1583
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 849,
+    "2025": 1583
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": true
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": true
+    },
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Khanaqin",
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "V-69",
+     "victims": 2,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Duhok",
+     "district": null,
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "V-69",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": [
+    {
+     "id": "valmara-69-in-ground",
+     "src": "/images/hazards/valmara-69-in-ground.jpg",
+     "width": 960,
+     "height": 720,
+     "caption": "A Valmara bounding mine partly exposed among dry grass, marked with a red flag. Note the thin prongs on top — touching them or a tripwire can set it off.",
+     "alt": "A metal cylindrical mine with several thin prongs on top, half hidden in dry grass and cracked earth, next to a red marker flag.",
+     "context": "in-ground",
+     "location_note": "Photographed in 2010; location not stated (uploader based in Iran).",
+     "credit": "Kapochi",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:%D9%85%DB%8C%D9%86_%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7.JPG",
+     "modifications": "Resized to 960 px wide"
+    },
+    {
+     "id": "valmara-69-display",
+     "src": "/images/hazards/valmara-69-display.jpg",
+     "width": 960,
+     "height": 901,
+     "caption": "Inert Valmara 69 (centre, tan cylinder with prongs) at a public defence exhibition in Paris, 2005. A VS-50-type mine is at bottom right.",
+     "alt": "A tan plastic cylinder with a cluster of thin prongs on top, displayed on a table next to a smaller round tan mine.",
+     "context": "display",
+     "location_note": "Exhibition display, Paris, 2005.",
+     "credit": "David Monniaux",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Mines_501556_fh000026.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "vs-50",
+   "name": "VS-50",
+   "alt_names": [
+    "VS 50"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmine, APERS, VS-50",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Scatterable section"
+    }
+   },
+   "manufacturer": {
+    "text": "Valsella design (HRW 1992 groups it with the 'Valsella' mines).",
+    "source": {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Section 5"
+    }
+   },
+   "period_documented": "Documented in 1991–92 and in IKMAA clearance and casualty records 2023–2025.",
+   "summary": "A small, round blast mine designed to injure the person who steps on it, typically causing traumatic amputation. Small and hard to see in vegetation or soil.",
+   "historical_context": "HRW reported VS-50s 'scattered at random — sometimes in groups of twenty or more' in border minefields in 1991–92.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Hajomran minefield appraisal",
+     "text": "Many VS-50 and other pressure devices scattered at random, sometimes in groups of twenty or more."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "792 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 792
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "365 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 365
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 792,
+    "2025": 365
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": true
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": true
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "VS-50",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": [
+    {
+     "id": "vs-50-weathered",
+     "src": "/images/hazards/vs-50-weathered.jpg",
+     "width": 960,
+     "height": 540,
+     "caption": "Weathered VS-50 anti-personnel mines after recovery. Years in the ground leave them dusty and discoloured — easy to mistake for a stone or a lid.",
+     "alt": "Four small round grey-brown mines, dirty and worn, in a wire tray on cracked dry ground.",
+     "context": "recovered",
+     "location_note": "Photographed in 2010; location not stated.",
+     "credit": "Kapochi",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:VS_50_mines.JPG",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "ts-50",
+   "name": "TS-50",
+   "alt_names": [
+    "TS 50"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmines, APERS, TS-50",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Scatterable section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "A small blast mine of the same general class as the VS-50, designed to injure the person who steps on it.",
+   "historical_context": "Among the four anti-personnel mine types most frequently destroyed by IKMAA in 2024–2025.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "262 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 262
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "350 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 350
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 262,
+    "2025": 350
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "ts-50-in-ground",
+     "src": "/images/hazards/ts-50-in-ground.jpg",
+     "width": 960,
+     "height": 640,
+     "caption": "A TS-50 anti-personnel mine partly buried in dry soil, next to a red marker. Only the top is visible.",
+     "alt": "A small round pale mine almost covered by dry clods of earth, with a small red marker beside it.",
+     "context": "in-ground",
+     "location_note": "Photographed in 2012; location not stated.",
+     "credit": "Kapochi",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:%D9%85%DB%8C%D9%86_%D8%B6%D8%AF_%D9%86%D9%81%D8%B1_TS_50.JPG",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "sb-33",
+   "name": "SB-33",
+   "alt_names": [
+    "SB 33"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmine, APERS, SB-33",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Scatterable section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Documented in 1991–92; destroyed by IKMAA teams in 2024.",
+   "summary": "A small blast mine with an irregular shape that HRW described as particularly difficult to see.",
+   "historical_context": "HRW's 1992 author recorded over sixty SB-33s in a single 10 m × 15 m sample area.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "minefield technical appraisal",
+     "text": "Over sixty SB-33s recorded in one area approximately 10 metres by 15 metres."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "14 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 14
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 14
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "pmn",
+   "name": "PMN",
+   "alt_names": [
+    "PMN-HGE (Iraqi derivative, per HRW)"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Soviet Union (design)",
+    "designation": "U.S.S.R. landmine, APERS, PMN",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": {
+    "text": "HRW describes the PMN-HGE found in Kurdistan as a derivative of the Soviet PMN.",
+    "source": {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Section 5"
+    }
+   },
+   "period_documented": "Documented in 1991–92; destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "A blast mine designed to injure the person who steps on it.",
+   "historical_context": "HRW listed the PMN-HGE among the four most common mines it found in 1991–92.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Section 5",
+     "text": "'The SB-33 and PMN-HGE were also extremely common.'"
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "19 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 19
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "2 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 2
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 19,
+    "2025": 2
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "pmn-reference",
+     "src": "/images/hazards/pmn-reference.jpg",
+     "width": 960,
+     "height": 720,
+     "caption": "A Soviet-design PMN anti-personnel blast mine (inert example). HRW found an Iraqi-made derivative, the PMN-HGE, widely in Kurdistan in 1991–92.",
+     "alt": "A round, dark green mine with a rubber-covered top, lying on a wooden surface.",
+     "context": "display",
+     "location_note": "Inert example, photographed 2007.",
+     "credit": "Esquilo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:PMN-1.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "pomz",
+   "name": "POMZ-2 / POMZ",
+   "alt_names": [
+    "POMZ-2M",
+    "POMZ"
+   ],
+   "category": "ap-mine",
+   "type_label": "Stake-mounted fragmentation anti-personnel mine",
+   "origin": {
+    "country": "Soviet Union (design)",
+    "designation": "U.S.S.R. landmine, APERS, POMZ-2 / POMZ-2M",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Documented in 1991–92; destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "A fragmentation mine mounted above ground on a stake and usually triggered by a tripwire; fragments can wound people at a distance.",
+   "historical_context": "HRW found POMZ-2 mines interlinked with Valmara 69s on common tripwires in 1991–92.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "minefield technical appraisal",
+     "text": "Valmara 69 and POMZ-2, both interlinked on common tripwires."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "9 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 9
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "194 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 194
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 9,
+    "2025": 194
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "pomz-2-reference",
+     "src": "/images/hazards/pomz-2-reference.jpg",
+     "width": 960,
+     "height": 318,
+     "caption": "POMZ-2 stake mine: a ridged fragmentation body on a wooden or metal stake, normally set upright and fired by a tripwire.",
+     "alt": "A dark cylindrical body with grid-like ridges mounted on a pointed stake, with a small fuze and ring at one end.",
+     "context": "reference",
+     "location_note": "US Department of Defense ORDATA reference photograph.",
+     "credit": "US Department of Defense — ORDATA ordnance database",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:POMZ-2_1_(ORDATA).jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "pmd-6",
+   "name": "PMD-6",
+   "alt_names": [
+    "PMD-6M"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine (wooden case)",
+   "origin": {
+    "country": "Soviet Union (design)",
+    "designation": "U.S.S.R. landmines, APERS, PMD-6 and PMD-6M",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2025.",
+   "summary": "A box-shaped blast mine. Wooden-cased mines contain little metal and can decay, which makes them unpredictable.",
+   "historical_context": "Recorded only rarely in IKMAA's 2025 clearance data.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "1 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 1
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2025": 1
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "pmd-6-reference",
+     "src": "/images/hazards/pmd-6-reference.jpg",
+     "width": 960,
+     "height": 799,
+     "caption": "PMD-6 wooden box mine. Decayed wood makes these mines unpredictable — and they contain almost no metal.",
+     "alt": "A small, weathered rectangular wooden box with a hinged lid.",
+     "context": "reference",
+     "location_note": "US Department of Defense ORDATA reference photograph.",
+     "credit": "US Department of Defense — ORDATA ordnance database",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:PMD-6_1_(ORDATA).jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "type-72",
+   "name": "Type 72",
+   "alt_names": [],
+   "category": "ap-mine",
+   "type_label": "Mine of Chinese designation (recorded by IKMAA as anti-personnel)",
+   "origin": {
+    "country": "China",
+    "designation": "Chinese landmine, Type 72 (the reference lists the anti-tank variant)",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "IKMAA's tables record the Type 72 devices it destroyed as anti-personnel mines. The reference guide we cite lists only an anti-tank Type 72, so the exact variant is not confirmed here.",
+   "historical_context": "HRW noted in 1992 that Chinese mines were also found in Kurdistan.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Section 5",
+     "text": "'French, American and Chinese land mines are also to be found in Kurdistan.'"
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "250 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 250
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "95 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 95
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 250,
+    "2025": 95
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "var-40",
+   "name": "VAR/40",
+   "alt_names": [
+    "VAR-40"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmine, APERS, model VAR/40",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "A small blast mine designed to injure the person who steps on it.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "46 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 46
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "31 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 31
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 46,
+    "2025": 31
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "m14",
+   "name": "M14",
+   "alt_names": [],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine (minimal metal)",
+   "origin": {
+    "country": "United States",
+    "designation": "U.S. landmines, APERS, HE, M14",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025; named in a 2024 casualty record (Penjwin).",
+   "summary": "A very small, mostly plastic blast mine, which makes it hard to detect.",
+   "historical_context": "HRW (1992) noted that some US-made mines in Kurdistan had been supplied to Iran before 1979; the route by which M14s reached these minefields is not documented in the sources reviewed.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "126 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 126
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "12 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 12
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 126,
+    "2025": 12
+   },
+   "victim_records": [
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "M14",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    }
+   ],
+   "images": [
+    {
+     "id": "m14-reference",
+     "src": "/images/hazards/m14-reference.jpg",
+     "width": 960,
+     "height": 720,
+     "caption": "An M14 anti-personnel mine (museum example) — smaller than a hand, mostly plastic, and very hard to see in soil.",
+     "alt": "A small dark cylindrical mine with a pressure plate on top, on a grey cloth.",
+     "context": "display",
+     "location_note": "Museum example, photographed 2010.",
+     "credit": "MoserB (German Wikipedia)",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:M14_(Mine).jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "m16",
+   "name": "M16 / M16A2",
+   "alt_names": [
+    "M16-A2"
+   ],
+   "category": "ap-mine",
+   "type_label": "Bounding fragmentation anti-personnel mine",
+   "origin": {
+    "country": "United States",
+    "designation": "U.S. landmine, APERS, HE, M16A2",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Documented by HRW in 1992 at a border minefield attributed to Iranian forces.",
+   "summary": "A bounding mine that springs up before exploding, like the Valmara 69.",
+   "historical_context": "HRW found an M16-A2 at Pirdi Kon near Halabja and reasoned the minefield was Iranian, because M16s had been supplied to the Shah's Iran and were not thought to be in Iraqi stocks.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Pirdi Kon minefield and note 44",
+     "text": "One device, an M16-A2, a US pattern bounding anti-personnel mine, was located."
+    }
+   ],
+   "confidence": "LOW",
+   "documented_in_kri": true,
+   "destroyed_by_year": {},
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "no-4",
+   "name": "No. 4",
+   "alt_names": [
+    "NO.4"
+   ],
+   "category": "ap-mine",
+   "type_label": "Blast anti-personnel mine",
+   "origin": {
+    "country": "Iran (as designated by the reference)",
+    "designation": "Iranian landmine, APERS, No. 4 (pedal)",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section, p. 6"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "A blast mine designed to injure the person who steps on it.",
+   "historical_context": "Consistent with the sources' account of minefields laid by both sides along the Iran–Iraq border.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "11 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 11
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "6 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 6
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 11,
+    "2025": 6
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "type-63",
+   "name": "'Type 63' (as recorded)",
+   "alt_names": [],
+   "category": "ap-mine",
+   "type_label": "Anti-personnel mine — designation as recorded by IKMAA",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024.",
+   "summary": "Recorded as 'TYPE 63' in IKMAA's 2024 clearance table. We have not found this designation in the reference guide reviewed, so its identity is not confirmed here.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "12 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 12
+    }
+   ],
+   "confidence": "UNKNOWN",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 12
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "mk2-recorded",
+   "name": "'MK2' (as recorded)",
+   "alt_names": [],
+   "category": "ap-mine",
+   "type_label": "Anti-personnel mine — designation as recorded by IKMAA",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "Recorded as 'MK2' under anti-personnel landmines in IKMAA's tables. 'Mk 2' is used for several unrelated items, so the identity is not confirmed here.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "21 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 21
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "1 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 1
+    }
+   ],
+   "confidence": "UNKNOWN",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 21,
+    "2025": 1
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "vs-2-2",
+   "name": "VS-2.2",
+   "alt_names": [
+    "VS 2.2"
+   ],
+   "category": "at-mine",
+   "type_label": "Anti-tank blast mine (plastic case)",
+   "origin": {
+    "country": "Italy",
+    "designation": "Italian landmine, AT, VS-2.2",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Scatterable section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Documented by HRW in 1991–92.",
+   "summary": "A plastic-cased anti-tank mine. HRW found VS-2.2s surface-laid and protected by surrounding anti-personnel mines.",
+   "historical_context": "HRW documented VS-3.6 and VS-2.2 anti-tank mines at Chapazra, protected by Valmara 69 and VS-50 anti-personnel mines.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Chapazra minefield",
+     "text": "Two models of anti-tank mine were used here: the VS-3.6 and the VS-2.2."
+    }
+   ],
+   "confidence": "LOW",
+   "documented_in_kri": true,
+   "destroyed_by_year": {},
+   "victim_records": [],
+   "images": [
+    {
+     "id": "vs-2-2-iraq",
+     "src": "/images/hazards/vs-2-2-iraq.jpg",
+     "width": 960,
+     "height": 802,
+     "caption": "An Italian VS-2.2 anti-tank mine seized in Iraq in September 2004 — the same model HRW documented in Kurdish minefields in 1991–92.",
+     "alt": "A large round tan plastic mine with a ribbed rim, lying on reddish ground.",
+     "context": "found-in-iraq",
+     "location_note": "Iraq, 2004 (US Marine Corps photograph).",
+     "credit": "CPL DICK S. KOTECKI, USMC",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:VS-2.2_mine_-_DM-SD-07-17327.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "vs-3-6",
+   "name": "VS-3.6",
+   "alt_names": [
+    "VS 3.6"
+   ],
+   "category": "at-mine",
+   "type_label": "Anti-tank blast mine (plastic case)",
+   "origin": {
+    "country": "Italy (Valsella pressure fuze, per HRW)",
+    "designation": "VS-3.6 (HRW 1992)",
+    "source": {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Chapazra minefield"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Documented by HRW in 1991–92.",
+   "summary": "A plastic-cased anti-tank mine documented together with the VS-2.2.",
+   "historical_context": "See VS-2.2.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Chapazra minefield",
+     "text": "Two models of anti-tank mine were used here: the VS-3.6 and the VS-2.2."
+    }
+   ],
+   "confidence": "LOW",
+   "documented_in_kri": true,
+   "destroyed_by_year": {},
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "tm-46",
+   "name": "TM-46",
+   "alt_names": [
+    "TMN-46"
+   ],
+   "category": "at-mine",
+   "type_label": "Anti-tank blast mine (metal case)",
+   "origin": {
+    "country": "Soviet Union (design)",
+    "designation": "U.S.S.R. landmines, AT, TM-46 and TMN-46",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Landmine section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Reported to HRW by residents in 1991–92; one destroyed by IKMAA in 2024.",
+   "summary": "A large metal-cased anti-tank mine.",
+   "historical_context": "HRW recorded residents' descriptions of 'Soviet TM-46 or derivatives' in border minefields.",
+   "evidence": [
+    {
+     "source_id": "hrw-1992-hidden-death",
+     "locator": "Hajomran / Sardekan Hill",
+     "text": "Descriptions of these devices that we heard suggest that they are Soviet TM-46 or derivatives."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "1 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 1
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 1
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "tm-46-in-ground",
+     "src": "/images/hazards/tm-46-in-ground.jpg",
+     "width": 960,
+     "height": 633,
+     "caption": "A TM-46 anti-tank mine set in a shallow hole (training area). Anti-tank mines are large, but once covered with soil or vegetation they disappear.",
+     "alt": "A large round olive-green metal mine with a central fuze, sitting in a shallow hole in reddish soil.",
+     "context": "in-ground",
+     "location_note": "Training photograph, Camp Lejeune, USA, 1986.",
+     "credit": "US Department of Defense (DoD Media, 1986)",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:TM-46_AP-mine.JPEG",
+     "modifications": "Resized to 960 px wide"
+    },
+    {
+     "id": "tm-46-display",
+     "src": "/images/hazards/tm-46-display.jpg",
+     "width": 960,
+     "height": 720,
+     "caption": "TM-46 anti-tank mine (inert example), showing the carrying handle and the central fuze.",
+     "alt": "A large round olive-green metal mine with a fuze in the centre and a folding wire handle.",
+     "context": "display",
+     "location_note": "Inert example, photographed 2007.",
+     "credit": "Esquilo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:TM-46.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "vst-illumination",
+   "name": "'VST' illumination mine (as recorded)",
+   "alt_names": [],
+   "category": "illumination-mine",
+   "type_label": "Illumination (flare) mine",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024 and 2025.",
+   "summary": "Recorded by IKMAA as 'VST' under landmines/illumination. Flare devices can cause severe burns.",
+   "historical_context": "HRW reported Iranian trip-flares in border minefields in 1991–92.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "15 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 15
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "16 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 16
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 15,
+    "2025": 16
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "improvised-mines",
+   "name": "Improvised mines (victim-activated IEDs)",
+   "alt_names": [
+    "IEDs functioning as anti-personnel mines"
+   ],
+   "category": "improvised-mine",
+   "type_label": "Improvised explosive devices that act as mines",
+   "origin": {
+    "country": null,
+    "designation": "Improvised mines (IEDs)",
+    "source": {
+     "id": "iraq-art7-2026",
+     "locator": "Section C2-2"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "2014–2017 ISIS conflict; IKMAA still recorded 3.13 km² of improvised-mine areas at the end of 2025.",
+   "summary": "Home-made devices built to explode when a person steps on, touches or disturbs them. They vary widely in appearance and may be hidden in buildings, roads and fields.",
+   "historical_context": "Left by ISIS along former front lines south and west of the Kurdistan Region, including Al-Hamdaniya, Tilkaif, Makhmur and Khanaqin districts.",
+   "evidence": [
+    {
+     "source_id": "iraq-ext-request-2017",
+     "locator": "pp. 16–17",
+     "text": "Booby-trapped houses and IEDs placed in overlapping fashion for long distances."
+    },
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "1 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 1
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 1
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Duhok",
+     "district": "Amedi",
+     "model": "Unknown IED",
+     "victims": 2,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Slemani",
+     "district": "Khanaqin",
+     "model": "Unknown IED",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "blu-63",
+   "name": "BLU-63 submunition",
+   "alt_names": [
+    "BLU 63",
+    "BLU-63/B"
+   ],
+   "category": "cmr",
+   "type_label": "Anti-personnel cluster submunition",
+   "origin": {
+    "country": "United States",
+    "designation": "U.S. bomb units, BLU-63/B",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Scatterable section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA teams in 2024; named in a 2023 casualty record (Penjwin).",
+   "summary": "A small, ball-shaped bomblet dispersed in large numbers by cluster bombs. Unexploded bomblets can detonate when moved.",
+   "historical_context": "The sources reviewed do not say when or by whom the BLU-63s found in the Kurdistan Region were used.",
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "5 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 5
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 5
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "model": "BLU 63",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "mk-118",
+   "name": "Mk 118 bomblet (Rockeye)",
+   "alt_names": [
+    "MK118"
+   ],
+   "category": "cmr",
+   "type_label": "Anti-armour cluster submunition",
+   "origin": {
+    "country": "United States",
+    "designation": "U.S. bomb, AT, MK 118, Rockeye",
+    "source": {
+     "id": "iraq-oig-2004",
+     "locator": "Dispenser section"
+    }
+   },
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA's Erbil directorate in 2025.",
+   "summary": "A dart-shaped bomblet from the Rockeye cluster bomb, designed to pierce armour.",
+   "historical_context": "IKMAA also reported destroying 'two highly dangerous cluster munitions' in Rawanduz District in September 2025. The sources reviewed do not say when these munitions were used.",
+   "evidence": [
+    {
+     "source_id": "ikmaa-pr-2025-09-26",
+     "locator": "Erbil Office Activities",
+     "text": "In Rawanduz District, two highly dangerous cluster munitions were also defused and destroyed."
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "5 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 5
+    }
+   ],
+   "confidence": "MEDIUM",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2025": 5
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "rockeye-kuwait-1991",
+     "src": "/images/hazards/rockeye-kuwait-1991.jpg",
+     "width": 960,
+     "height": 1478,
+     "caption": "Unexploded Rockeye bomblets stuck point-down in a road in north-eastern Kuwait, March 1991. Submunitions often look like small finned tubes or cans — never pick them up.",
+     "alt": "Two small finned metal bomblets sticking upright out of a gravel road surface in the desert.",
+     "context": "as-found",
+     "location_note": "Kuwait, March 1991.",
+     "credit": "Johnny Saunderson",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File:Rockeye_bomblets.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "mortar-bombs",
+   "name": "Mortar bombs",
+   "alt_names": [
+    "60 mm",
+    "82 mm",
+    "120 mm"
+   ],
+   "category": "uxo",
+   "type_label": "Unexploded or abandoned mortar ammunition",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed in large numbers by IKMAA every year; an 82 mm mortar bomb is named in a 2025 casualty record.",
+   "summary": "Finned projectiles fired from mortars. Unexploded mortar bombs may have armed fuzes and can explode if moved.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "422 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 422
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "515 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 515
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 422,
+    "2025": 515
+   },
+   "victim_records": [
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "82 mm HE",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "artillery-projectiles",
+   "name": "Artillery, tank and recoilless-rifle projectiles",
+   "alt_names": [
+    "105 mm",
+    "122 mm",
+    "130 mm",
+    "152 mm",
+    "106 mm"
+   ],
+   "category": "uxo",
+   "type_label": "Unexploded or abandoned projectiles",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA every year.",
+   "summary": "Shells fired by guns and howitzers. They can remain dangerous for decades.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "45 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 45
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "383 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 383
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 45,
+    "2025": 383
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "uxo-baghdad-2009",
+     "src": "/images/hazards/uxo-baghdad-2009.jpg",
+     "width": 960,
+     "height": 638,
+     "caption": "A cache of rusted artillery shells and mortar bombs found outside Baghdad, 2009. Old munitions stay dangerous for decades; corrosion can make them more unstable, not less.",
+     "alt": "A heap of rusty, dust-covered artillery shells and finned mortar bombs lying on the ground.",
+     "context": "found-in-iraq",
+     "location_note": "Near Baghdad, Iraq, 2009 (US Army photograph).",
+     "credit": "MC2 Edwin L. Wriston",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:U.S.,_Iraqi_Troops_Find_Unexploded_Ordnance_Outside_Baghdad_DVIDS202488.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "white-phosphorus",
+   "name": "White phosphorus munitions",
+   "alt_names": [
+    "WP"
+   ],
+   "category": "uxo",
+   "type_label": "Incendiary / smoke munitions",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA in 2025 (60 mm WP mortar bombs; a 150 mm phosphorus shell in Garmian).",
+   "summary": "Munitions containing white phosphorus, which ignites on contact with air and causes severe burns.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "ikmaa-pr-2025-09-26",
+     "locator": "Garmian Office Activities",
+     "text": "In Maidan a 150mm phosphorus shell was destroyed through controlled detonation."
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "4 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 4
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2025": 4
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "wp-mortars-iraq-2004",
+     "src": "/images/hazards/wp-mortars-iraq-2004.jpg",
+     "width": 960,
+     "height": 640,
+     "caption": "More than 500 white phosphorus mortar rounds recovered from a cache in Iraq, 2004, before destruction.",
+     "alt": "Long rows of brown mortar rounds laid out on sandy ground, with soldiers and a building in the background.",
+     "context": "found-in-iraq",
+     "location_note": "Iraq, December 2004 (US Marine Corps photograph).",
+     "credit": "US Marine Corps (photo 041229-M-0095Z-117)",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:USMC-041229-M-0095Z-117.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rockets and rocket-propelled grenades",
+   "alt_names": [
+    "RPG-7",
+    "107 mm",
+    "OG-9"
+   ],
+   "category": "uxo",
+   "type_label": "Unexploded or abandoned rockets",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA every year.",
+   "summary": "Including rocket-propelled grenades and artillery rockets. Propellant and warhead can both be dangerous.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "38 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 38
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "61 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 61
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 38,
+    "2025": 61
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "rpg-unexploded",
+     "src": "/images/hazards/rpg-unexploded.jpg",
+     "width": 960,
+     "height": 643,
+     "caption": "An unexploded rocket-propelled grenade lying on the ground where it landed. A fired round that did not explode can go off if moved.",
+     "alt": "A tapered metal rocket-propelled grenade warhead lying on bare sandy ground.",
+     "context": "as-found",
+     "location_note": "Afghanistan, 2008 (US Marine Corps photograph) — shown because the RPG-7 is among the rockets most often found in the Kurdistan Region.",
+     "credit": "Marine Staff Sgt. Luis P. Valdespino Jr",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:USMC-0802-M-9719V-120.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "grenades",
+   "name": "Hand and rifle grenades",
+   "alt_names": [],
+   "category": "uxo",
+   "type_label": "Unexploded or abandoned grenades",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA every year.",
+   "summary": "Small, easily picked up and especially dangerous to children.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "19 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 19
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "56 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 56
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 19,
+    "2025": 56
+   },
+   "victim_records": [],
+   "images": []
+  },
+  {
+   "id": "aircraft-bombs",
+   "name": "Aircraft bombs",
+   "alt_names": [],
+   "category": "uxo",
+   "type_label": "Unexploded air-dropped bombs",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Destroyed by IKMAA in 2024 and 2025.",
+   "summary": "Large air-dropped bombs that failed to explode.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "2 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 2
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "2 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 2
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 2,
+    "2025": 2
+   },
+   "victim_records": [],
+   "images": [
+    {
+     "id": "iraqi-bomb-tehran-1980",
+     "src": "/images/hazards/iraqi-bomb-tehran-1980.jpg",
+     "width": 960,
+     "height": 738,
+     "caption": "An unexploded Iraqi aircraft bomb near Tehran's Mehrabad airport in the first days of the Iran–Iraq War (published in Jomhouri Eslami newspaper, 1982).",
+     "alt": "Black-and-white photograph of a large bomb lying on the ground beside a truck, with apartment blocks behind.",
+     "context": "historical",
+     "location_note": "Tehran, Iran, 1980.",
+     "credit": "Jomhouri Eslami newspaper (1982)",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:Iraqi_unexploded_bomb_fallen_on_Ekbatan.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  },
+  {
+   "id": "fuzes-detonators",
+   "name": "Loose fuzes and detonators",
+   "alt_names": [],
+   "category": "other",
+   "type_label": "Explosive components",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Recorded in IKMAA clearance data and in casualty records for 2023, 2024 and 2025.",
+   "summary": "Small parts of mines and munitions that contain explosive. Though small, they injure people every year in the Kurdistan Region.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "80 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 80
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "411 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 411
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 80,
+    "2025": 411
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "model": "fuzes",
+     "victims": 2,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Erbil",
+     "district": "Koysinjaq",
+     "model": "fuzes",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "fuzes",
+     "victims": 2,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "small-arms-ammunition",
+   "name": "Heavy machine-gun ammunition",
+   "alt_names": [
+    "12.7 mm",
+    "14.5 mm"
+   ],
+   "category": "other",
+   "type_label": "Ammunition",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Recorded in IKMAA clearance data; named in a 2023 casualty record (Zakho).",
+   "summary": "Large-calibre cartridges, sometimes found in quantity at former positions.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "14 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 14
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "219 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 219
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 14,
+    "2025": 219
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "model": "14.5 mm Bullets",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "unknown-mine",
+   "name": "Unknown landmine",
+   "alt_names": [],
+   "category": "unknown",
+   "type_label": "Landmine of unrecorded type",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "The most common entry in IKMAA casualty records for Erbil in 2023–2025.",
+   "summary": "Accidents and items where the type of mine was not identified — usually recorded as an unknown anti-personnel mine, occasionally an unknown anti-tank mine.",
+   "historical_context": null,
+   "evidence": [],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {},
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "model": "Unknown Anti-Tank Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Erbil",
+     "district": "Choman",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 3,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Erbil",
+     "district": "Mergasur",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sulaymaniya",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 2,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 2,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "unknown-uxo",
+   "name": "Unknown UXO",
+   "alt_names": [],
+   "category": "unknown",
+   "type_label": "Unexploded ordnance of unrecorded type",
+   "origin": null,
+   "manufacturer": null,
+   "period_documented": "Recorded in casualty records every year 2023–2025, including one 2025 accident with eight victims.",
+   "summary": "Accidents and items where the type of ordnance was not identified.",
+   "historical_context": null,
+   "evidence": [
+    {
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "87 recorded during IKMAA clearance in 2024.",
+     "year": 2024,
+     "count": 87
+    },
+    {
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 12 — devices found during clearance, by model",
+     "text": "50 recorded during IKMAA clearance in 2025.",
+     "year": 2025,
+     "count": 50
+    }
+   ],
+   "confidence": "HIGH",
+   "documented_in_kri": true,
+   "destroyed_by_year": {
+    "2024": 87,
+    "2025": 50
+   },
+   "victim_records": [
+    {
+     "year": 2023,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Halabja",
+     "model": "Unknown UXO",
+     "victims": 2,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Darbandihkan",
+     "model": "Unknown UXO",
+     "victims": 2,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2023,
+     "directorate": "Slemani",
+     "district": "Sulaymaniya",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "source_id": "iraq-art7-2024",
+     "locator": "Table 41",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Erbil",
+     "district": "Choman",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Erbil",
+     "district": "Shaqlawa",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2024,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "source_id": "iraq-art7-2025",
+     "locator": "Table 44",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Erbil",
+     "district": null,
+     "model": "Unknown UXO",
+     "victims": 3,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    },
+    {
+     "year": 2025,
+     "directorate": "Slemani",
+     "district": null,
+     "model": "Unknown UXO",
+     "victims": 8,
+     "source_id": "iraq-art7-2026",
+     "locator": "Table 42",
+     "joint": false
+    }
+   ],
+   "images": [
+    {
+     "id": "uxo-scattered-iraq-2005",
+     "src": "/images/hazards/uxo-scattered-iraq-2005.jpg",
+     "width": 960,
+     "height": 640,
+     "caption": "Mixed unexploded items scattered on the ground in Iraq: fuzes, mortar bombs, cartridges and fragments. In real life UXO often looks like scrap metal.",
+     "alt": "Scattered blackened metal objects on dusty ground: finned mortar bombs, small cylindrical fuzes, a ring-shaped part and debris.",
+     "context": "found-in-iraq",
+     "location_note": "Al Anbar, Iraq, 2005 (US Marine Corps photograph).",
+     "credit": "Cpl. C.J. Yard",
+     "license": "Public domain",
+     "license_url": null,
+     "source_page": "https://commons.wikimedia.org/wiki/File:USMC-050526-M-1758Y-009.jpg",
+     "modifications": "Resized to 960 px wide"
+    }
+   ]
+  }
+ ]
+}

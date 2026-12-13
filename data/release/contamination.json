@@ -1,0 +1,1762 @@
+{
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "by_year": {
+  "2023": {
+   "as_of": "2023-12-31",
+   "source_id": "iraq-art7-2024",
+   "locator": "Table 4 — (IKMAA) Summary of areas known or suspected to contain anti-personnel mines",
+   "totals": {
+    "cha_area_m2": 178505140,
+    "sha_area_m2": 29994766,
+    "total_area_m2": 208499906,
+    "cha_count": 3154,
+    "sha_count": 126
+   },
+   "by_directorate": {
+    "Duhok": {
+     "cha_area_m2": 20057284,
+     "sha_area_m2": 0,
+     "total_area_m2": 20057284,
+     "cha_count": 430,
+     "sha_count": 0
+    },
+    "Erbil": {
+     "cha_area_m2": 47389072,
+     "sha_area_m2": 0,
+     "total_area_m2": 47389072,
+     "cha_count": 377,
+     "sha_count": 0
+    },
+    "Slemani": {
+     "cha_area_m2": 111058784,
+     "sha_area_m2": 29994766,
+     "total_area_m2": 141053550,
+     "cha_count": 2347,
+     "sha_count": 126
+    }
+   },
+   "by_map_unit": {
+    "aqra": {
+     "map_unit_id": "aqra",
+     "cha_count": 28,
+     "sha_count": 0,
+     "cha_area_m2": 1612042,
+     "sha_area_m2": 0,
+     "total_area_m2": 1612042,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Akre",
+       "cha_count": 28,
+       "sha_count": 0,
+       "cha_area_m2": 1612042,
+       "sha_area_m2": 0,
+       "total_area_m2": 1612042,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "amedi": {
+     "map_unit_id": "amedi",
+     "cha_count": 225,
+     "sha_count": 0,
+     "cha_area_m2": 9726084,
+     "sha_area_m2": 0,
+     "total_area_m2": 9726084,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Amedi",
+       "cha_count": 225,
+       "sha_count": 0,
+       "cha_area_m2": 9726084,
+       "sha_area_m2": 0,
+       "total_area_m2": 9726084,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "duhok": {
+     "map_unit_id": "duhok",
+     "cha_count": 45,
+     "sha_count": 0,
+     "cha_area_m2": 1669911,
+     "sha_area_m2": 0,
+     "total_area_m2": 1669911,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Duhok",
+       "cha_count": 45,
+       "sha_count": 0,
+       "cha_area_m2": 1669911,
+       "sha_area_m2": 0,
+       "total_area_m2": 1669911,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "sumail": {
+     "map_unit_id": "sumail",
+     "cha_count": 11,
+     "sha_count": 0,
+     "cha_area_m2": 365087,
+     "sha_area_m2": 0,
+     "total_area_m2": 365087,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Semel",
+       "cha_count": 11,
+       "sha_count": 0,
+       "cha_area_m2": 365087,
+       "sha_area_m2": 0,
+       "total_area_m2": 365087,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "shikhan": {
+     "map_unit_id": "shikhan",
+     "cha_count": 12,
+     "sha_count": 0,
+     "cha_area_m2": 1139000,
+     "sha_area_m2": 0,
+     "total_area_m2": 1139000,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Shekhan",
+       "cha_count": 12,
+       "sha_count": 0,
+       "cha_area_m2": 1139000,
+       "sha_area_m2": 0,
+       "total_area_m2": 1139000,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "zakho": {
+     "map_unit_id": "zakho",
+     "cha_count": 109,
+     "sha_count": 0,
+     "cha_area_m2": 5545160,
+     "sha_area_m2": 0,
+     "total_area_m2": 5545160,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Zakho",
+       "cha_count": 109,
+       "sha_count": 0,
+       "cha_area_m2": 5545160,
+       "sha_area_m2": 0,
+       "total_area_m2": 5545160,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "cha_count": 331,
+     "sha_count": 0,
+     "cha_area_m2": 45423390,
+     "sha_area_m2": 0,
+     "total_area_m2": 45423390,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Choman",
+       "cha_count": 192,
+       "sha_count": 0,
+       "cha_area_m2": 21249265,
+       "sha_area_m2": 0,
+       "total_area_m2": 21249265,
+       "pdf_page": 19
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Mergasur",
+       "cha_count": 23,
+       "sha_count": 0,
+       "cha_area_m2": 2078812,
+       "sha_area_m2": 0,
+       "total_area_m2": 2078812,
+       "pdf_page": 19
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Soran",
+       "cha_count": 116,
+       "sha_count": 0,
+       "cha_area_m2": 22095313,
+       "sha_area_m2": 0,
+       "total_area_m2": 22095313,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "koysinjaq": {
+     "map_unit_id": "koysinjaq",
+     "cha_count": 26,
+     "sha_count": 0,
+     "cha_area_m2": 1029423,
+     "sha_area_m2": 0,
+     "total_area_m2": 1029423,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Koysinjaq",
+       "cha_count": 26,
+       "sha_count": 0,
+       "cha_area_m2": 1029423,
+       "sha_area_m2": 0,
+       "total_area_m2": 1029423,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "shaqlawa": {
+     "map_unit_id": "shaqlawa",
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0,
+     "total_area_m2": 936259,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Shaqlawa",
+       "cha_count": 20,
+       "sha_count": 0,
+       "cha_area_m2": 936259,
+       "sha_area_m2": 0,
+       "total_area_m2": 936259,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "dibis": {
+     "map_unit_id": "dibis",
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dibs",
+       "cha_count": 2,
+       "sha_count": 4,
+       "cha_area_m2": 6100,
+       "sha_area_m2": 439514,
+       "total_area_m2": 445614,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "kalar": {
+     "map_unit_id": "kalar",
+     "cha_count": 12,
+     "sha_count": 1,
+     "cha_area_m2": 347011,
+     "sha_area_m2": 60000,
+     "total_area_m2": 407011,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kalar",
+       "cha_count": 12,
+       "sha_count": 1,
+       "cha_area_m2": 347011,
+       "sha_area_m2": 60000,
+       "total_area_m2": 407011,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "kifri": {
+     "map_unit_id": "kifri",
+     "cha_count": 14,
+     "sha_count": 17,
+     "cha_area_m2": 524038,
+     "sha_area_m2": 1723929,
+     "total_area_m2": 2247967,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kfri",
+       "cha_count": 14,
+       "sha_count": 17,
+       "cha_area_m2": 524038,
+       "sha_area_m2": 1723929,
+       "total_area_m2": 2247967,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "khanaqin": {
+     "map_unit_id": "khanaqin",
+     "cha_count": 148,
+     "sha_count": 19,
+     "cha_area_m2": 9734414,
+     "sha_area_m2": 7949613,
+     "total_area_m2": 17684027,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Khanaqin",
+       "cha_count": 148,
+       "sha_count": 19,
+       "cha_area_m2": 9734414,
+       "sha_area_m2": 7949613,
+       "total_area_m2": 17684027,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "kirkuk": {
+     "map_unit_id": "kirkuk",
+     "cha_count": 26,
+     "sha_count": 0,
+     "cha_area_m2": 1004202,
+     "sha_area_m2": 0,
+     "total_area_m2": 1004202,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kirkuk",
+       "cha_count": 26,
+       "sha_count": 0,
+       "cha_area_m2": 1004202,
+       "sha_area_m2": 0,
+       "total_area_m2": 1004202,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "halabcha": {
+     "map_unit_id": "halabcha",
+     "cha_count": 298,
+     "sha_count": 13,
+     "cha_area_m2": 13605434,
+     "sha_area_m2": 2993000,
+     "total_area_m2": 16598434,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Halabja",
+       "cha_count": 256,
+       "sha_count": 5,
+       "cha_area_m2": 12308199,
+       "sha_area_m2": 1265000,
+       "total_area_m2": 13573199,
+       "pdf_page": 19
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Said Sadiq",
+       "cha_count": 40,
+       "sha_count": 0,
+       "cha_area_m2": 1268735,
+       "sha_area_m2": 0,
+       "total_area_m2": 1268735,
+       "pdf_page": 20
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Sharazur",
+       "cha_count": 2,
+       "sha_count": 8,
+       "cha_area_m2": 28500,
+       "sha_area_m2": 1728000,
+       "total_area_m2": 1756500,
+       "pdf_page": 20
+      }
+     ]
+    },
+    "chamchamal": {
+     "map_unit_id": "chamchamal",
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 35500,
+     "sha_area_m2": 0,
+     "total_area_m2": 35500,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Chamchamal",
+       "cha_count": 2,
+       "sha_count": 0,
+       "cha_area_m2": 35500,
+       "sha_area_m2": 0,
+       "total_area_m2": 35500,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "derbendikhan": {
+     "map_unit_id": "derbendikhan",
+     "cha_count": 161,
+     "sha_count": 1,
+     "cha_area_m2": 8593070,
+     "sha_area_m2": 150000,
+     "total_area_m2": 8743070,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Darbandihkan",
+       "cha_count": 161,
+       "sha_count": 1,
+       "cha_area_m2": 8593070,
+       "sha_area_m2": 150000,
+       "total_area_m2": 8743070,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "dokan": {
+     "map_unit_id": "dokan",
+     "cha_count": 67,
+     "sha_count": 0,
+     "cha_area_m2": 2983043,
+     "sha_area_m2": 0,
+     "total_area_m2": 2983043,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dukan",
+       "cha_count": 67,
+       "sha_count": 0,
+       "cha_area_m2": 2983043,
+       "sha_area_m2": 0,
+       "total_area_m2": 2983043,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "cha_count": 542,
+     "sha_count": 31,
+     "cha_area_m2": 25594943,
+     "sha_area_m2": 14816710,
+     "total_area_m2": 40411653,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Penjwin",
+       "cha_count": 542,
+       "sha_count": 31,
+       "cha_area_m2": 25594943,
+       "sha_area_m2": 14816710,
+       "total_area_m2": 40411653,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "pshdar": {
+     "map_unit_id": "pshdar",
+     "cha_count": 294,
+     "sha_count": 40,
+     "cha_area_m2": 11471405,
+     "sha_area_m2": 1862000,
+     "total_area_m2": 13333405,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Pshdar",
+       "cha_count": 294,
+       "sha_count": 40,
+       "cha_area_m2": 11471405,
+       "sha_area_m2": 1862000,
+       "total_area_m2": 13333405,
+       "pdf_page": 19
+      }
+     ]
+    },
+    "sulaymaniyah": {
+     "map_unit_id": "sulaymaniyah",
+     "cha_count": 17,
+     "sha_count": 0,
+     "cha_area_m2": 470893,
+     "sha_area_m2": 0,
+     "total_area_m2": 470893,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Qaradagh",
+       "cha_count": 1,
+       "sha_count": 0,
+       "cha_area_m2": 13000,
+       "sha_area_m2": 0,
+       "total_area_m2": 13000,
+       "pdf_page": 19
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Slemani",
+       "cha_count": 16,
+       "sha_count": 0,
+       "cha_area_m2": 457893,
+       "sha_area_m2": 0,
+       "total_area_m2": 457893,
+       "pdf_page": 20
+      }
+     ]
+    },
+    "rania": {
+     "map_unit_id": "rania",
+     "cha_count": 24,
+     "sha_count": 0,
+     "cha_area_m2": 804472,
+     "sha_area_m2": 0,
+     "total_area_m2": 804472,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Ranya",
+       "cha_count": 24,
+       "sha_count": 0,
+       "cha_area_m2": 804472,
+       "sha_area_m2": 0,
+       "total_area_m2": 804472,
+       "pdf_page": 20
+      }
+     ]
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "cha_count": 740,
+     "sha_count": 0,
+     "cha_area_m2": 35884259,
+     "sha_area_m2": 0,
+     "total_area_m2": 35884259,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Sharbazher",
+       "cha_count": 740,
+       "sha_count": 0,
+       "cha_area_m2": 35884259,
+       "sha_area_m2": 0,
+       "total_area_m2": 35884259,
+       "pdf_page": 20
+      }
+     ]
+    }
+   }
+  },
+  "2024": {
+   "as_of": "2024-12-31",
+   "source_id": "iraq-art7-2025",
+   "locator": "Table 4 — (IKMAA) Summary of areas known or suspected to contain anti-personnel mines",
+   "totals": {
+    "cha_area_m2": 191672995,
+    "sha_area_m2": 16718056,
+    "total_area_m2": 208391051,
+    "cha_count": 3064,
+    "sha_count": 92
+   },
+   "by_directorate": {
+    "Duhok": {
+     "cha_area_m2": 19399933,
+     "sha_area_m2": 0,
+     "total_area_m2": 19399933,
+     "cha_count": 396,
+     "sha_count": 0
+    },
+    "Erbil": {
+     "cha_area_m2": 48443296,
+     "sha_area_m2": 0,
+     "total_area_m2": 48443296,
+     "cha_count": 326,
+     "sha_count": 0
+    },
+    "Slemani": {
+     "cha_area_m2": 123829766,
+     "sha_area_m2": 16718056,
+     "total_area_m2": 140547822,
+     "cha_count": 2342,
+     "sha_count": 92
+    }
+   },
+   "by_map_unit": {
+    "aqra": {
+     "map_unit_id": "aqra",
+     "cha_count": 28,
+     "sha_count": 0,
+     "cha_area_m2": 1612042,
+     "sha_area_m2": 0,
+     "total_area_m2": 1612042,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Akre",
+       "cha_count": 28,
+       "sha_count": 0,
+       "cha_area_m2": 1612042,
+       "sha_area_m2": 0,
+       "total_area_m2": 1612042,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "amedi": {
+     "map_unit_id": "amedi",
+     "cha_count": 206,
+     "sha_count": 0,
+     "cha_area_m2": 9594989,
+     "sha_area_m2": 0,
+     "total_area_m2": 9594989,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Amedi",
+       "cha_count": 206,
+       "sha_count": 0,
+       "cha_area_m2": 9594989,
+       "sha_area_m2": 0,
+       "total_area_m2": 9594989,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "duhok": {
+     "map_unit_id": "duhok",
+     "cha_count": 45,
+     "sha_count": 0,
+     "cha_area_m2": 1515374,
+     "sha_area_m2": 0,
+     "total_area_m2": 1515374,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Duhok",
+       "cha_count": 45,
+       "sha_count": 0,
+       "cha_area_m2": 1515374,
+       "sha_area_m2": 0,
+       "total_area_m2": 1515374,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "sumail": {
+     "map_unit_id": "sumail",
+     "cha_count": 10,
+     "sha_count": 0,
+     "cha_area_m2": 280260,
+     "sha_area_m2": 0,
+     "total_area_m2": 280260,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Semel",
+       "cha_count": 10,
+       "sha_count": 0,
+       "cha_area_m2": 280260,
+       "sha_area_m2": 0,
+       "total_area_m2": 280260,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "shikhan": {
+     "map_unit_id": "shikhan",
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 1010857,
+     "sha_area_m2": 0,
+     "total_area_m2": 1010857,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Shekhan",
+       "cha_count": 15,
+       "sha_count": 0,
+       "cha_area_m2": 1010857,
+       "sha_area_m2": 0,
+       "total_area_m2": 1010857,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "zakho": {
+     "map_unit_id": "zakho",
+     "cha_count": 92,
+     "sha_count": 0,
+     "cha_area_m2": 5386411,
+     "sha_area_m2": 0,
+     "total_area_m2": 5386411,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Zakho",
+       "cha_count": 92,
+       "sha_count": 0,
+       "cha_area_m2": 5386411,
+       "sha_area_m2": 0,
+       "total_area_m2": 5386411,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "cha_count": 283,
+     "sha_count": 0,
+     "cha_area_m2": 46647354,
+     "sha_area_m2": 0,
+     "total_area_m2": 46647354,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Choman",
+       "cha_count": 161,
+       "sha_count": 0,
+       "cha_area_m2": 20838369,
+       "sha_area_m2": 0,
+       "total_area_m2": 20838369,
+       "pdf_page": 16
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Mergasur",
+       "cha_count": 21,
+       "sha_count": 0,
+       "cha_area_m2": 4353644,
+       "sha_area_m2": 0,
+       "total_area_m2": 4353644,
+       "pdf_page": 16
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Soran",
+       "cha_count": 101,
+       "sha_count": 0,
+       "cha_area_m2": 21455341,
+       "sha_area_m2": 0,
+       "total_area_m2": 21455341,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "koysinjaq": {
+     "map_unit_id": "koysinjaq",
+     "cha_count": 24,
+     "sha_count": 0,
+     "cha_area_m2": 859683,
+     "sha_area_m2": 0,
+     "total_area_m2": 859683,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Koysinjaq",
+       "cha_count": 24,
+       "sha_count": 0,
+       "cha_area_m2": 859683,
+       "sha_area_m2": 0,
+       "total_area_m2": 859683,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "shaqlawa": {
+     "map_unit_id": "shaqlawa",
+     "cha_count": 19,
+     "sha_count": 0,
+     "cha_area_m2": 936259,
+     "sha_area_m2": 0,
+     "total_area_m2": 936259,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Shaqlawa",
+       "cha_count": 19,
+       "sha_count": 0,
+       "cha_area_m2": 936259,
+       "sha_area_m2": 0,
+       "total_area_m2": 936259,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "dibis": {
+     "map_unit_id": "dibis",
+     "cha_count": 1,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dibs",
+       "cha_count": 1,
+       "sha_count": 4,
+       "cha_area_m2": 6100,
+       "sha_area_m2": 439514,
+       "total_area_m2": 445614,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "kalar": {
+     "map_unit_id": "kalar",
+     "cha_count": 12,
+     "sha_count": 1,
+     "cha_area_m2": 322711,
+     "sha_area_m2": 60000,
+     "total_area_m2": 382711,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kalar",
+       "cha_count": 12,
+       "sha_count": 1,
+       "cha_area_m2": 322711,
+       "sha_area_m2": 60000,
+       "total_area_m2": 382711,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "kifri": {
+     "map_unit_id": "kifri",
+     "cha_count": 15,
+     "sha_count": 17,
+     "cha_area_m2": 530038,
+     "sha_area_m2": 1723929,
+     "total_area_m2": 2253967,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kfri",
+       "cha_count": 15,
+       "sha_count": 17,
+       "cha_area_m2": 530038,
+       "sha_area_m2": 1723929,
+       "total_area_m2": 2253967,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "khanaqin": {
+     "map_unit_id": "khanaqin",
+     "cha_count": 147,
+     "sha_count": 18,
+     "cha_area_m2": 9430544,
+     "sha_area_m2": 7949613,
+     "total_area_m2": 17380157,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Khanaqin",
+       "cha_count": 147,
+       "sha_count": 18,
+       "cha_area_m2": 9430544,
+       "sha_area_m2": 7949613,
+       "total_area_m2": 17380157,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "kirkuk": {
+     "map_unit_id": "kirkuk",
+     "cha_count": 23,
+     "sha_count": 0,
+     "cha_area_m2": 744202,
+     "sha_area_m2": 0,
+     "total_area_m2": 744202,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kirkuk",
+       "cha_count": 23,
+       "sha_count": 0,
+       "cha_area_m2": 744202,
+       "sha_area_m2": 0,
+       "total_area_m2": 744202,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "halabcha": {
+     "map_unit_id": "halabcha",
+     "cha_count": 292,
+     "sha_count": 5,
+     "cha_area_m2": 13827151,
+     "sha_area_m2": 1265000,
+     "total_area_m2": 15092151,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Halabja",
+       "cha_count": 252,
+       "sha_count": 5,
+       "cha_area_m2": 12631541,
+       "sha_area_m2": 1265000,
+       "total_area_m2": 13896541,
+       "pdf_page": 16
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Said Sadiq",
+       "cha_count": 38,
+       "sha_count": 0,
+       "cha_area_m2": 1167110,
+       "sha_area_m2": 0,
+       "total_area_m2": 1167110,
+       "pdf_page": 17
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Sharazur",
+       "cha_count": 2,
+       "sha_count": 0,
+       "cha_area_m2": 28500,
+       "sha_area_m2": 0,
+       "total_area_m2": 28500,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "chamchamal": {
+     "map_unit_id": "chamchamal",
+     "cha_count": 2,
+     "sha_count": 0,
+     "cha_area_m2": 35500,
+     "sha_area_m2": 0,
+     "total_area_m2": 35500,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Chamchamal",
+       "cha_count": 2,
+       "sha_count": 0,
+       "cha_area_m2": 35500,
+       "sha_area_m2": 0,
+       "total_area_m2": 35500,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "derbendikhan": {
+     "map_unit_id": "derbendikhan",
+     "cha_count": 164,
+     "sha_count": 0,
+     "cha_area_m2": 8595900,
+     "sha_area_m2": 0,
+     "total_area_m2": 8595900,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Darbandihkan",
+       "cha_count": 164,
+       "sha_count": 0,
+       "cha_area_m2": 8595900,
+       "sha_area_m2": 0,
+       "total_area_m2": 8595900,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "dokan": {
+     "map_unit_id": "dokan",
+     "cha_count": 66,
+     "sha_count": 0,
+     "cha_area_m2": 2950543,
+     "sha_area_m2": 0,
+     "total_area_m2": 2950543,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dukan",
+       "cha_count": 66,
+       "sha_count": 0,
+       "cha_area_m2": 2950543,
+       "sha_area_m2": 0,
+       "total_area_m2": 2950543,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "cha_count": 555,
+     "sha_count": 4,
+     "cha_area_m2": 38521743,
+     "sha_area_m2": 2685000,
+     "total_area_m2": 41206743,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Penjwin",
+       "cha_count": 555,
+       "sha_count": 4,
+       "cha_area_m2": 38521743,
+       "sha_area_m2": 2685000,
+       "total_area_m2": 41206743,
+       "pdf_page": 16
+      }
+     ]
+    },
+    "pshdar": {
+     "map_unit_id": "pshdar",
+     "cha_count": 294,
+     "sha_count": 39,
+     "cha_area_m2": 11704905,
+     "sha_area_m2": 1462000,
+     "total_area_m2": 13166905,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Pshdar",
+       "cha_count": 294,
+       "sha_count": 39,
+       "cha_area_m2": 11704905,
+       "sha_area_m2": 1462000,
+       "total_area_m2": 13166905,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "sulaymaniyah": {
+     "map_unit_id": "sulaymaniyah",
+     "cha_count": 15,
+     "sha_count": 0,
+     "cha_area_m2": 522093,
+     "sha_area_m2": 0,
+     "total_area_m2": 522093,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Qaradagh",
+       "cha_count": 1,
+       "sha_count": 0,
+       "cha_area_m2": 13000,
+       "sha_area_m2": 0,
+       "total_area_m2": 13000,
+       "pdf_page": 17
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Slemani",
+       "cha_count": 14,
+       "sha_count": 0,
+       "cha_area_m2": 509093,
+       "sha_area_m2": 0,
+       "total_area_m2": 509093,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "rania": {
+     "map_unit_id": "rania",
+     "cha_count": 21,
+     "sha_count": 0,
+     "cha_area_m2": 692672,
+     "sha_area_m2": 0,
+     "total_area_m2": 692672,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Ranya",
+       "cha_count": 21,
+       "sha_count": 0,
+       "cha_area_m2": 692672,
+       "sha_area_m2": 0,
+       "total_area_m2": 692672,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "cha_count": 735,
+     "sha_count": 4,
+     "cha_area_m2": 35945664,
+     "sha_area_m2": 1133000,
+     "total_area_m2": 37078664,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Sharbazher",
+       "cha_count": 735,
+       "sha_count": 4,
+       "cha_area_m2": 35945664,
+       "sha_area_m2": 1133000,
+       "total_area_m2": 37078664,
+       "pdf_page": 17
+      }
+     ]
+    }
+   }
+  },
+  "2025": {
+   "as_of": "2025-12-31",
+   "source_id": "iraq-art7-2026",
+   "locator": "Table 4 — (IKMAA) Summary of areas known or suspected to contain anti-personnel mines",
+   "totals": {
+    "cha_area_m2": 194331388,
+    "sha_area_m2": 10645446,
+    "total_area_m2": 204976834,
+    "cha_count": 3122,
+    "sha_count": 75
+   },
+   "by_directorate": {
+    "Duhok": {
+     "cha_area_m2": 19216666,
+     "sha_area_m2": 0,
+     "total_area_m2": 19216666,
+     "cha_count": 412,
+     "sha_count": 0
+    },
+    "Erbil": {
+     "cha_area_m2": 48321562,
+     "sha_area_m2": 0,
+     "total_area_m2": 48321562,
+     "cha_count": 368,
+     "sha_count": 0
+    },
+    "Slemani": {
+     "cha_area_m2": 126793160,
+     "sha_area_m2": 10645446,
+     "total_area_m2": 137438606,
+     "cha_count": 2342,
+     "sha_count": 75
+    }
+   },
+   "by_map_unit": {
+    "aqra": {
+     "map_unit_id": "aqra",
+     "cha_count": 28,
+     "sha_count": 0,
+     "cha_area_m2": 1612042,
+     "sha_area_m2": 0,
+     "total_area_m2": 1612042,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Akre",
+       "cha_count": 28,
+       "sha_count": 0,
+       "cha_area_m2": 1612042,
+       "sha_area_m2": 0,
+       "total_area_m2": 1612042,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "amedi": {
+     "map_unit_id": "amedi",
+     "cha_count": 218,
+     "sha_count": 0,
+     "cha_area_m2": 9602515,
+     "sha_area_m2": 0,
+     "total_area_m2": 9602515,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Amedi",
+       "cha_count": 218,
+       "sha_count": 0,
+       "cha_area_m2": 9602515,
+       "sha_area_m2": 0,
+       "total_area_m2": 9602515,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "duhok": {
+     "map_unit_id": "duhok",
+     "cha_count": 38,
+     "sha_count": 0,
+     "cha_area_m2": 1271616,
+     "sha_area_m2": 0,
+     "total_area_m2": 1271616,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Duhok",
+       "cha_count": 38,
+       "sha_count": 0,
+       "cha_area_m2": 1271616,
+       "sha_area_m2": 0,
+       "total_area_m2": 1271616,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "sumail": {
+     "map_unit_id": "sumail",
+     "cha_count": 9,
+     "sha_count": 0,
+     "cha_area_m2": 314206,
+     "sha_area_m2": 0,
+     "total_area_m2": 314206,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Semel",
+       "cha_count": 9,
+       "sha_count": 0,
+       "cha_area_m2": 314206,
+       "sha_area_m2": 0,
+       "total_area_m2": 314206,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "shikhan": {
+     "map_unit_id": "shikhan",
+     "cha_count": 13,
+     "sha_count": 0,
+     "cha_area_m2": 966142,
+     "sha_area_m2": 0,
+     "total_area_m2": 966142,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Shekhan",
+       "cha_count": 13,
+       "sha_count": 0,
+       "cha_area_m2": 966142,
+       "sha_area_m2": 0,
+       "total_area_m2": 966142,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "zakho": {
+     "map_unit_id": "zakho",
+     "cha_count": 106,
+     "sha_count": 0,
+     "cha_area_m2": 5450145,
+     "sha_area_m2": 0,
+     "total_area_m2": 5450145,
+     "ikmaa_districts": [
+      {
+       "directorate": "Duhok",
+       "district": "Zakho",
+       "cha_count": 106,
+       "sha_count": 0,
+       "cha_area_m2": 5450145,
+       "sha_area_m2": 0,
+       "total_area_m2": 5450145,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "cha_count": 324,
+     "sha_count": 0,
+     "cha_area_m2": 46540373,
+     "sha_area_m2": 0,
+     "total_area_m2": 46540373,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Choman",
+       "cha_count": 187,
+       "sha_count": 0,
+       "cha_area_m2": 21125634,
+       "sha_area_m2": 0,
+       "total_area_m2": 21125634,
+       "pdf_page": 17
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Mergasur",
+       "cha_count": 23,
+       "sha_count": 0,
+       "cha_area_m2": 3276231,
+       "sha_area_m2": 0,
+       "total_area_m2": 3276231,
+       "pdf_page": 18
+      },
+      {
+       "directorate": "Erbil",
+       "district": "Soran",
+       "cha_count": 114,
+       "sha_count": 0,
+       "cha_area_m2": 22138508,
+       "sha_area_m2": 0,
+       "total_area_m2": 22138508,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "koysinjaq": {
+     "map_unit_id": "koysinjaq",
+     "cha_count": 24,
+     "sha_count": 0,
+     "cha_area_m2": 859683,
+     "sha_area_m2": 0,
+     "total_area_m2": 859683,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Koysinjaq",
+       "cha_count": 24,
+       "sha_count": 0,
+       "cha_area_m2": 859683,
+       "sha_area_m2": 0,
+       "total_area_m2": 859683,
+       "pdf_page": 17
+      }
+     ]
+    },
+    "shaqlawa": {
+     "map_unit_id": "shaqlawa",
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 921506,
+     "sha_area_m2": 0,
+     "total_area_m2": 921506,
+     "ikmaa_districts": [
+      {
+       "directorate": "Erbil",
+       "district": "Shaqlawa",
+       "cha_count": 20,
+       "sha_count": 0,
+       "cha_area_m2": 921506,
+       "sha_area_m2": 0,
+       "total_area_m2": 921506,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "dibis": {
+     "map_unit_id": "dibis",
+     "cha_count": 2,
+     "sha_count": 4,
+     "cha_area_m2": 6100,
+     "sha_area_m2": 439514,
+     "total_area_m2": 445614,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dibs",
+       "cha_count": 2,
+       "sha_count": 4,
+       "cha_area_m2": 6100,
+       "sha_area_m2": 439514,
+       "total_area_m2": 445614,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "kalar": {
+     "map_unit_id": "kalar",
+     "cha_count": 7,
+     "sha_count": 0,
+     "cha_area_m2": 238511,
+     "sha_area_m2": 0,
+     "total_area_m2": 238511,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kalar",
+       "cha_count": 7,
+       "sha_count": 0,
+       "cha_area_m2": 238511,
+       "sha_area_m2": 0,
+       "total_area_m2": 238511,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "kifri": {
+     "map_unit_id": "kifri",
+     "cha_count": 16,
+     "sha_count": 15,
+     "cha_area_m2": 585038,
+     "sha_area_m2": 1643119,
+     "total_area_m2": 2228157,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kfri",
+       "cha_count": 16,
+       "sha_count": 15,
+       "cha_area_m2": 585038,
+       "sha_area_m2": 1643119,
+       "total_area_m2": 2228157,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "khanaqin": {
+     "map_unit_id": "khanaqin",
+     "cha_count": 156,
+     "sha_count": 12,
+     "cha_area_m2": 10925525,
+     "sha_area_m2": 5756813,
+     "total_area_m2": 16682338,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Khanaqin",
+       "cha_count": 156,
+       "sha_count": 12,
+       "cha_area_m2": 10925525,
+       "sha_area_m2": 5756813,
+       "total_area_m2": 16682338,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "kirkuk": {
+     "map_unit_id": "kirkuk",
+     "cha_count": 8,
+     "sha_count": 0,
+     "cha_area_m2": 340200,
+     "sha_area_m2": 0,
+     "total_area_m2": 340200,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Kirkuk",
+       "cha_count": 8,
+       "sha_count": 0,
+       "cha_area_m2": 340200,
+       "sha_area_m2": 0,
+       "total_area_m2": 340200,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "halabcha": {
+     "map_unit_id": "halabcha",
+     "cha_count": 296,
+     "sha_count": 3,
+     "cha_area_m2": 14066376,
+     "sha_area_m2": 885000,
+     "total_area_m2": 14951376,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Halabja",
+       "cha_count": 255,
+       "sha_count": 3,
+       "cha_area_m2": 12868041,
+       "sha_area_m2": 885000,
+       "total_area_m2": 13753041,
+       "pdf_page": 18
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Said Sadiq",
+       "cha_count": 39,
+       "sha_count": 0,
+       "cha_area_m2": 1169835,
+       "sha_area_m2": 0,
+       "total_area_m2": 1169835,
+       "pdf_page": 18
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Sharazur",
+       "cha_count": 2,
+       "sha_count": 0,
+       "cha_area_m2": 28500,
+       "sha_area_m2": 0,
+       "total_area_m2": 28500,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "chamchamal": {
+     "map_unit_id": "chamchamal",
+     "cha_count": 1,
+     "sha_count": 0,
+     "cha_area_m2": 29000,
+     "sha_area_m2": 0,
+     "total_area_m2": 29000,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Chamchamal",
+       "cha_count": 1,
+       "sha_count": 0,
+       "cha_area_m2": 29000,
+       "sha_area_m2": 0,
+       "total_area_m2": 29000,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "derbendikhan": {
+     "map_unit_id": "derbendikhan",
+     "cha_count": 164,
+     "sha_count": 0,
+     "cha_area_m2": 8595900,
+     "sha_area_m2": 0,
+     "total_area_m2": 8595900,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Darbandihkan",
+       "cha_count": 164,
+       "sha_count": 0,
+       "cha_area_m2": 8595900,
+       "sha_area_m2": 0,
+       "total_area_m2": 8595900,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "dokan": {
+     "map_unit_id": "dokan",
+     "cha_count": 65,
+     "sha_count": 0,
+     "cha_area_m2": 2928481,
+     "sha_area_m2": 0,
+     "total_area_m2": 2928481,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Dukan",
+       "cha_count": 65,
+       "sha_count": 0,
+       "cha_area_m2": 2928481,
+       "sha_area_m2": 0,
+       "total_area_m2": 2928481,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "cha_count": 563,
+     "sha_count": 1,
+     "cha_area_m2": 40120373,
+     "sha_area_m2": 400000,
+     "total_area_m2": 40520373,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Penjwin",
+       "cha_count": 563,
+       "sha_count": 1,
+       "cha_area_m2": 40120373,
+       "sha_area_m2": 400000,
+       "total_area_m2": 40520373,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "pshdar": {
+     "map_unit_id": "pshdar",
+     "cha_count": 295,
+     "sha_count": 39,
+     "cha_area_m2": 11728205,
+     "sha_area_m2": 1462000,
+     "total_area_m2": 13190205,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Pshdar",
+       "cha_count": 295,
+       "sha_count": 39,
+       "cha_area_m2": 11728205,
+       "sha_area_m2": 1462000,
+       "total_area_m2": 13190205,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "sulaymaniyah": {
+     "map_unit_id": "sulaymaniyah",
+     "cha_count": 13,
+     "sha_count": 0,
+     "cha_area_m2": 373800,
+     "sha_area_m2": 0,
+     "total_area_m2": 373800,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Qaradagh",
+       "cha_count": 1,
+       "sha_count": 0,
+       "cha_area_m2": 13000,
+       "sha_area_m2": 0,
+       "total_area_m2": 13000,
+       "pdf_page": 18
+      },
+      {
+       "directorate": "Slemani",
+       "district": "Slemani",
+       "cha_count": 12,
+       "sha_count": 0,
+       "cha_area_m2": 360800,
+       "sha_area_m2": 0,
+       "total_area_m2": 360800,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "rania": {
+     "map_unit_id": "rania",
+     "cha_count": 20,
+     "sha_count": 0,
+     "cha_area_m2": 647672,
+     "sha_area_m2": 0,
+     "total_area_m2": 647672,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Ranya",
+       "cha_count": 20,
+       "sha_count": 0,
+       "cha_area_m2": 647672,
+       "sha_area_m2": 0,
+       "total_area_m2": 647672,
+       "pdf_page": 18
+      }
+     ]
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "cha_count": 736,
+     "sha_count": 1,
+     "cha_area_m2": 36207979,
+     "sha_area_m2": 59000,
+     "total_area_m2": 36266979,
+     "ikmaa_districts": [
+      {
+       "directorate": "Slemani",
+       "district": "Sharbazher",
+       "cha_count": 736,
+       "sha_count": 1,
+       "cha_area_m2": 36207979,
+       "sha_area_m2": 59000,
+       "total_area_m2": 36266979,
+       "pdf_page": 18
+      }
+     ]
+    }
+   }
+  }
+ },
+ "improvised": {
+  "year": 2025,
+  "as_of": "2025-12-31",
+  "source_id": "iraq-art7-2026",
+  "locator": "Table 6 — (IKMAA) Summary of areas known to contain IED (aggregated to district)",
+  "by_map_unit": {
+   "hamdaniya": {
+    "map_unit_id": "hamdaniya",
+    "hazard_areas": 32,
+    "area_m2": 1266964,
+    "ikmaa_districts": [
+     {
+      "directorate": "Duhok",
+      "district": "Al-Hamdaniya",
+      "hazard_areas": 32,
+      "area_m2": 1266964
+     }
+    ]
+   },
+   "shikhan": {
+    "map_unit_id": "shikhan",
+    "hazard_areas": 1,
+    "area_m2": 0,
+    "ikmaa_districts": [
+     {
+      "directorate": "Duhok",
+      "district": "Shekhan",
+      "hazard_areas": 1,
+      "area_m2": 0
+     }
+    ]
+   },
+   "mosul": {
+    "map_unit_id": "mosul",
+    "hazard_areas": 1,
+    "area_m2": 2500,
+    "ikmaa_districts": [
+     {
+      "directorate": "Duhok",
+      "district": "Mosul",
+      "hazard_areas": 1,
+      "area_m2": 2500
+     }
+    ]
+   },
+   "tilkaef": {
+    "map_unit_id": "tilkaef",
+    "hazard_areas": 1,
+    "area_m2": 95970,
+    "ikmaa_districts": [
+     {
+      "directorate": "Duhok",
+      "district": "Tilkaif",
+      "hazard_areas": 1,
+      "area_m2": 95970
+     }
+    ]
+   },
+   "makhmour": {
+    "map_unit_id": "makhmour",
+    "hazard_areas": 2,
+    "area_m2": 1756747,
+    "ikmaa_districts": [
+     {
+      "directorate": "Erbil",
+      "district": "Makhmur",
+      "hazard_areas": 2,
+      "area_m2": 1756747
+     }
+    ]
+   },
+   "kalar": {
+    "map_unit_id": "kalar",
+    "hazard_areas": 1,
+    "area_m2": 25,
+    "ikmaa_districts": [
+     {
+      "directorate": "Slemani",
+      "district": "Kalar",
+      "hazard_areas": 1,
+      "area_m2": 25
+     }
+    ]
+   },
+   "kifri": {
+    "map_unit_id": "kifri",
+    "hazard_areas": 1,
+    "area_m2": 1500,
+    "ikmaa_districts": [
+     {
+      "directorate": "Slemani",
+      "district": "Kfri",
+      "hazard_areas": 1,
+      "area_m2": 1500
+     }
+    ]
+   },
+   "khanaqin": {
+    "map_unit_id": "khanaqin",
+    "hazard_areas": 4,
+    "area_m2": 6580,
+    "ikmaa_districts": [
+     {
+      "directorate": "Slemani",
+      "district": "Khanaqin",
+      "hazard_areas": 4,
+      "area_m2": 6580
+     }
+    ]
+   }
+  }
+ }
+}

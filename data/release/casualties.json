@@ -1,0 +1,712 @@
+{
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "by_year": {
+  "2023": {
+   "source_id": "iraq-art7-2024",
+   "locator": "IKMAA victims per district / by device tables",
+   "killed": 12,
+   "injured": 12,
+   "total": 24,
+   "by_map_unit": {
+    "amedi": {
+     "map_unit_id": "amedi",
+     "killed": 1,
+     "injured": 1,
+     "total": 2,
+     "ikmaa_districts": {
+      "Amedi": 2
+     }
+    },
+    "zakho": {
+     "map_unit_id": "zakho",
+     "killed": 0,
+     "injured": 4,
+     "total": 4,
+     "ikmaa_districts": {
+      "Zakho": 4
+     }
+    },
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "killed": 3,
+     "injured": 3,
+     "total": 6,
+     "ikmaa_districts": {
+      "Choman": 3,
+      "Mergasur": 1,
+      "Soran": 2
+     }
+    },
+    "halabcha": {
+     "map_unit_id": "halabcha",
+     "killed": 2,
+     "injured": 0,
+     "total": 2,
+     "ikmaa_districts": {
+      "Halabja": 2
+     }
+    },
+    "derbendikhan": {
+     "map_unit_id": "derbendikhan",
+     "killed": 0,
+     "injured": 2,
+     "total": 2,
+     "ikmaa_districts": {
+      "Darbandihkan": 2
+     }
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "killed": 3,
+     "injured": 0,
+     "total": 3,
+     "ikmaa_districts": {
+      "Penjwin": 3
+     }
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "killed": 1,
+     "injured": 2,
+     "total": 3,
+     "ikmaa_districts": {
+      "Sharbazher": 3
+     }
+    },
+    "sulaymaniyah": {
+     "map_unit_id": "sulaymaniyah",
+     "killed": 2,
+     "injured": 0,
+     "total": 2,
+     "ikmaa_districts": {
+      "Sulaymaniya": 2
+     }
+    }
+   },
+   "by_directorate": {
+    "Duhok": {
+     "killed": 1,
+     "injured": 5,
+     "total": 6
+    },
+    "Erbil": {
+     "killed": 3,
+     "injured": 3,
+     "total": 6
+    },
+    "Slemani": {
+     "killed": 8,
+     "injured": 4,
+     "total": 12
+    }
+   },
+   "by_device_category": {
+    "IED": 2,
+    "Landmines": 12,
+    "Misc Explosive Devices": 8,
+    "Small Arms": 1,
+    "Clusters and Dispensers": 1
+   },
+   "device_rows": [
+    {
+     "category": "IED",
+     "subcategory": "Multipurpose",
+     "model": "Unknown IED",
+     "victims": 2,
+     "directorate": "Duhok",
+     "district": "Amedi",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Tank",
+     "model": "Unknown Anti-Tank Mine",
+     "victims": 1,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Unknown",
+     "model": "fuzes",
+     "victims": 2,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "note": null
+    },
+    {
+     "category": "Small Arms",
+     "subcategory": "Small Arms",
+     "model": "14.5 mm Bullets",
+     "victims": 1,
+     "directorate": "Duhok",
+     "district": "Zakho",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 3,
+     "directorate": "Erbil",
+     "district": "Choman",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Mergasur",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 2,
+     "directorate": "Slemani",
+     "district": "Halabja",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 2,
+     "directorate": "Slemani",
+     "district": "Darbandihkan",
+     "note": null
+    },
+    {
+     "category": "Clusters and Dispensers",
+     "subcategory": "Anti-Personnel",
+     "model": "BLU 63",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69, VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sulaymaniya",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sulaymaniya",
+     "note": null
+    }
+   ]
+  },
+  "2024": {
+   "source_id": "iraq-art7-2025",
+   "locator": "IKMAA victims per district / by device tables",
+   "killed": 4,
+   "injured": 7,
+   "total": 11,
+   "by_map_unit": {
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "killed": 0,
+     "injured": 2,
+     "total": 2,
+     "ikmaa_districts": {
+      "Choman": 1,
+      "Soran": 1
+     }
+    },
+    "koysinjaq": {
+     "map_unit_id": "koysinjaq",
+     "killed": 0,
+     "injured": 1,
+     "total": 1,
+     "ikmaa_districts": {
+      "Koysinjaq": 1
+     }
+    },
+    "shaqlawa": {
+     "map_unit_id": "shaqlawa",
+     "killed": 0,
+     "injured": 1,
+     "total": 1,
+     "ikmaa_districts": {
+      "Shaqlawa": 1
+     }
+    },
+    "khanaqin": {
+     "map_unit_id": "khanaqin",
+     "killed": 1,
+     "injured": 1,
+     "total": 2,
+     "ikmaa_districts": {
+      "Khanaqin": 2
+     }
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "killed": 2,
+     "injured": 1,
+     "total": 3,
+     "ikmaa_districts": {
+      "Penjwin": 3
+     }
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "killed": 1,
+     "injured": 1,
+     "total": 2,
+     "ikmaa_districts": {
+      "Sharbazher": 2
+     }
+    }
+   },
+   "by_directorate": {
+    "Erbil": {
+     "killed": 0,
+     "injured": 4,
+     "total": 4
+    },
+    "Slemani": {
+     "killed": 4,
+     "injured": 3,
+     "total": 7
+    }
+   },
+   "by_device_category": {
+    "Misc Explosive Devices": 4,
+    "IED": 1,
+    "Landmines": 6
+   },
+   "device_rows": [
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Choman",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Unknown",
+     "model": "fuzes",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Koysinjaq",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Shaqlawa",
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": "Soran",
+     "note": null
+    },
+    {
+     "category": "IED",
+     "subcategory": "Multipurpose",
+     "model": "Unknown IED",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Khanaqin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Khanaqin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "M14",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 2,
+     "directorate": "Slemani",
+     "district": "Penjwin",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": "Sharbazher",
+     "note": null
+    }
+   ]
+  },
+  "2025": {
+   "source_id": "iraq-art7-2026",
+   "locator": "IKMAA victims per district / by device tables",
+   "killed": 12,
+   "injured": 17,
+   "total": 29,
+   "by_map_unit": {
+    "amedi": {
+     "map_unit_id": "amedi",
+     "killed": 1,
+     "injured": 0,
+     "total": 1,
+     "ikmaa_districts": {
+      "Amedi": 1
+     }
+    },
+    "rawanduz-zibar": {
+     "map_unit_id": "rawanduz-zibar",
+     "killed": 6,
+     "injured": 4,
+     "total": 10,
+     "ikmaa_districts": {
+      "Choman": 2,
+      "Soran": 8
+     }
+    },
+    "kifri": {
+     "map_unit_id": "kifri",
+     "killed": 1,
+     "injured": 0,
+     "total": 1,
+     "ikmaa_districts": {
+      "Kfri": 1
+     }
+    },
+    "dokan": {
+     "map_unit_id": "dokan",
+     "killed": 0,
+     "injured": 2,
+     "total": 2,
+     "ikmaa_districts": {
+      "Dukan": 2
+     }
+    },
+    "panjwin": {
+     "map_unit_id": "panjwin",
+     "killed": 2,
+     "injured": 9,
+     "total": 11,
+     "ikmaa_districts": {
+      "Penjwin": 11
+     }
+    },
+    "rania": {
+     "map_unit_id": "rania",
+     "killed": 0,
+     "injured": 1,
+     "total": 1,
+     "ikmaa_districts": {
+      "Ranya": 1
+     }
+    },
+    "sharbazher": {
+     "map_unit_id": "sharbazher",
+     "killed": 1,
+     "injured": 1,
+     "total": 2,
+     "ikmaa_districts": {
+      "Sharbazher": 2
+     }
+    },
+    "sulaymaniyah": {
+     "map_unit_id": "sulaymaniyah",
+     "killed": 1,
+     "injured": 0,
+     "total": 1,
+     "ikmaa_districts": {
+      "Sulaymaniya": 1
+     }
+    }
+   },
+   "by_directorate": {
+    "Duhok": {
+     "killed": 1,
+     "injured": 0,
+     "total": 1
+    },
+    "Erbil": {
+     "killed": 6,
+     "injured": 4,
+     "total": 10
+    },
+    "Slemani": {
+     "killed": 5,
+     "injured": 13,
+     "total": 18
+    }
+   },
+   "by_device_category": {
+    "Landmines": 14,
+    "Misc Explosive Devices": 14,
+    "Projectiles": 1
+   },
+   "device_rows": [
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Duhok",
+     "district": null,
+     "note": "District column contains accident references in the source."
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 2,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 2,
+     "directorate": "Erbil",
+     "district": null,
+     "note": "Row repeated in source (see discrepancy kri-victims-2025-device-table)."
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 3,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "Unknown Anti-Personnel Mine",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Erbil",
+     "district": null,
+     "note": "Categorised as 'Misc Explosive Devices' in the source although V-69 is a landmine."
+    },
+    {
+     "category": "Projectiles",
+     "subcategory": "Mortar",
+     "model": "82 mm HE",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Unknown",
+     "model": "fuzes",
+     "victims": 2,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "V-69",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Landmines",
+     "subcategory": "Anti-Personnel",
+     "model": "VS-50",
+     "victims": 1,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    },
+    {
+     "category": "Misc Explosive Devices",
+     "subcategory": "Not specified",
+     "model": "Unknown UXO",
+     "victims": 8,
+     "directorate": "Slemani",
+     "district": null,
+     "note": null
+    }
+   ]
+  }
+ }
+}

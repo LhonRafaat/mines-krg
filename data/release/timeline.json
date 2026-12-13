@@ -1,0 +1,758 @@
+{
+ "$comment": "Historical periods and events. Every event cites at least one source with a locator. 'confidence' describes how well the contamination-related claim is documented (see docs/research/05-confidence-and-provenance.md); 'uncertainty' says what is not known. 'map' tells the map which layer to show for the period — only layers that exist in data/release are referenced.",
+ "periods": [
+  {
+   "id": "pre-1980",
+   "label": "Before 1980",
+   "range": "1961–1979",
+   "start": 1961,
+   "end": 1979,
+   "summary": "Iraqi government forces used landmines against Kurdish movements from the 1960s, particularly along northern border areas, mountains and around military bases.",
+   "map": {
+    "kind": "zone",
+    "zone_ids": [
+     "turkiye-border-districts",
+     "iran-border-districts"
+    ],
+    "caption": "Generalised: districts on the international border. The sources describe border-area mining but give no locations."
+   }
+  },
+  {
+   "id": "iran-iraq-war",
+   "label": "Iran–Iraq War",
+   "range": "1980–1988",
+   "start": 1980,
+   "end": 1988,
+   "summary": "The largest source of legacy contamination in the Kurdistan Region. Both armies laid defensive minefields along the Iraq–Iran border, and in 1988 the Iraqi army's Anfal campaign devastated the rural Kurdish economy.",
+   "map": {
+    "kind": "zone",
+    "zone_ids": [
+     "iran-border-districts"
+    ],
+    "caption": "Generalised: districts on the Iran border, where sources place most Iran–Iraq War minefields. Not a minefield boundary."
+   }
+  },
+  {
+   "id": "1988-1991",
+   "label": "Anfal aftermath and Gulf War",
+   "range": "1988–1991",
+   "start": 1988,
+   "end": 1991,
+   "summary": "After the invasion of Kuwait, the Iraqi army expected an attack through Türkiye and laid new minefields in the north in late 1990, including along the Tigris near Zakho.",
+   "map": {
+    "kind": "zone",
+    "zone_ids": [
+     "zakho-1990"
+    ],
+    "caption": "Generalised: Zakho district, where HRW documented 1990 mine-laying. The minefield itself is not shown."
+   }
+  },
+  {
+   "id": "1991-uprising",
+   "label": "1991 uprising and aftermath",
+   "range": "1991–1992",
+   "start": 1991,
+   "end": 1992,
+   "summary": "After the March 1991 uprising and the Iraqi army's withdrawal in April 1991, returning civilians entered unmarked minefields and casualties rose sharply. A mined demarcation line — the 'Green Line' — separated Kurdish-administered areas from government-held territory until 2003.",
+   "map": {
+    "kind": "zone",
+    "zone_ids": [
+     "green-line-localities"
+    ],
+    "caption": "Generalised: subdistricts containing localities the 2017 extension request names on the Green Line. The line itself is not drawn."
+   }
+  },
+  {
+   "id": "1990s-mine-action",
+   "label": "Humanitarian mine action begins",
+   "range": "1992–2003",
+   "start": 1992,
+   "end": 2003,
+   "summary": "NGOs began survey, marking and clearance in 1992; a UN mine action programme funded by Oil-for-Food operated in the three northern governorates from 1997 to 2003.",
+   "map": {
+    "kind": "governorate-observations",
+    "metric": "contaminated_area_estimate",
+    "period_label": "General survey 1992–2003",
+    "caption": "Governorate-level estimates from the 1992–2003 general survey (official, historical). 78 km² recorded 'outside the three governorates' cannot be mapped."
+   }
+  },
+  {
+   "id": "2003-2013",
+   "label": "2003 war and national mine action",
+   "range": "2003–2013",
+   "start": 2003,
+   "end": 2013,
+   "summary": "The 2003 war added explosive remnants of war. The KRG took over mine action from the UN programme, set up an agency in 2005 and established IKMAA by law in 2007. Iraq joined the Mine Ban Treaty in 2008. The Landmine Impact Survey recorded 776 km² of contaminated land in the Kurdistan Region.",
+   "map": {
+    "kind": "governorate-observations",
+    "metric": "contaminated_area_remaining",
+    "period_label": "Preliminary Technical Survey results",
+    "caption": "Remaining area after IKMAA's Preliminary Technical Survey: Erbil and Duhok (2009–2011). Region-wide 2006 baseline: 776 km² (not mappable by governorate)."
+   }
+  },
+  {
+   "id": "isis-conflict",
+   "label": "ISIS conflict",
+   "range": "2014–2017",
+   "start": 2014,
+   "end": 2017,
+   "summary": "ISIS occupation and the fighting to retake territory left improvised mines and other explosive hazards along the former front lines, including areas bordering the Kurdistan Region. IKMAA, the DMA and iMMAP agreed in 2015 to coordinate in the shared 'Gray Area'.",
+   "map": {
+    "kind": "zone",
+    "zone_ids": [
+     "gray-area-2017"
+    ],
+    "caption": "Districts where IKMAA's 2017 presentation records hazards, surveys or clearance in the 'Gray Area' retaken from ISIL."
+   }
+  },
+  {
+   "id": "post-2017",
+   "label": "After 2017",
+   "range": "2018–2022",
+   "start": 2018,
+   "end": 2022,
+   "summary": "Iraq's Mine Ban Treaty clearance deadline was extended to 1 February 2028. Survey and clearance continued in legacy minefields, constrained by the KRG budget crisis and insecurity in some border areas.",
+   "map": {
+    "kind": "none",
+    "caption": "No district-level public data located for 2018–2022 yet (Article 7 reports for these years are listed for extraction in the implementation plan)."
+   }
+  },
+  {
+   "id": "current",
+   "label": "Current mine action",
+   "range": "2023–present",
+   "start": 2023,
+   "end": 2026,
+   "summary": "Official district-level data shows about 205 km² of land still recorded as containing anti-personnel mines at the end of 2025, concentrated in mountainous border districts. Iraq is not on track to meet its 2028 deadline.",
+   "map": {
+    "kind": "district-contamination",
+    "years": [
+     2023,
+     2024,
+     2025
+    ],
+    "caption": "Official IKMAA district totals (Article 7 reports)."
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "early-use-1961",
+   "period_id": "pre-1980",
+   "date": "1961/1972",
+   "title": "Landmines used in northern border areas",
+   "description": "According to Iraq's 2017 extension request, landmines were used against the Kurdish people in the north from 1961, and the 1972 conflict between the government and Peshmerga forces saw widespread use of landmines along border areas, in mountains and near military bases — areas it says are still affected.",
+   "affected_areas": "Border areas of the northern governorates; mountains; former military bases",
+   "conflict": "Iraqi–Kurdish conflict",
+   "contamination_types": [
+    "ap-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "No quantities or locations are given. The account is a retrospective summary written in 2017.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 16, 'A brief History'"
+    }
+   ]
+  },
+  {
+   "id": "iran-iraq-war-border-minefields",
+   "period_id": "iran-iraq-war",
+   "date": "1980–1988",
+   "title": "Border minefields of the Iran–Iraq War",
+   "description": "The Iraqi army established minefields along roughly 1,200 km of the Iraq–Iran border, in conjunction with minefields laid by Iranian forces inside Iraqi territory. IKMAA describes most minefields in Iraqi Kurdistan as dating from this war and lying along the borders with Iran and Türkiye.",
+   "affected_areas": "Iraq–Iran border districts, e.g. Penjwin, Sharbazher (Mawat), Halabja, Haji Omaran/Choman",
+   "conflict": "Iran–Iraq War",
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "Historical minefield boundaries are not public. Current extent is reflected in today's IKMAA district data, not in this event.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 16"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    }
+   ]
+  },
+  {
+   "id": "iranian-minefields-hrw",
+   "period_id": "iran-iraq-war",
+   "date": "1980–1988",
+   "title": "Minefields attributed to Iranian forces",
+   "description": "HRW's 1992 field survey attributed some border minefields to Iranian forces — for example a minefield at Pirdi Kon (Halabja/Sirwan area) containing US-made M16 bounding mines, which it notes were supplied to Iran before 1979 and were not thought to be in Iraqi stocks.",
+   "affected_areas": "Halabja/Sirwan area; other border sites",
+   "conflict": "Iran–Iraq War",
+   "contamination_types": [
+    "ap-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "Attribution was an inference by the 1992 survey team. Current status of these sites is unknown; their 1992 coordinates are deliberately not mapped.",
+   "sources": [
+    {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Pirdi Kon minefield, technical appraisal and note 44"
+    }
+   ]
+  },
+  {
+   "id": "anfal-1988",
+   "period_id": "iran-iraq-war",
+   "date": "1988",
+   "title": "Anfal campaign",
+   "description": "As the war with Iran wound down in 1988, the Iraqi army launched the 'Anfal' campaign in Kurdistan — a massive operation involving chemical weapons, mass disappearances and the destruction of the rural economy. HRW's 1992 report describes it as the context in which much of the countryside was depopulated before the 1991 return.",
+   "affected_areas": "Rural Iraqi Kurdistan",
+   "conflict": "Anfal campaign",
+   "contamination_types": [],
+   "confidence": "MEDIUM",
+   "uncertainty": "The sources reviewed do not quantify mines laid during Anfal itself.",
+   "sources": [
+    {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Section 2 (background)"
+    }
+   ]
+  },
+  {
+   "id": "1990-northern-minefields",
+   "period_id": "1988-1991",
+   "date": "1990-09/1991-01",
+   "title": "New minefields facing Türkiye",
+   "description": "Interviews recorded by HRW describe the Iraqi army moving divisions north from September 1990 in expectation of a coalition attack from Turkish territory, with sapper sections laying tens of thousands of mines around Zakho; one minefield followed the Tigris for 32 km from Zakho.",
+   "affected_areas": "Zakho district (Tigris valley)",
+   "conflict": "1990–1991 Gulf crisis",
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "Quantities come from individual interviews and were extrapolated by the authors.",
+   "sources": [
+    {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Interviews #1 and #2; Zakho–Sahela minefield (Ref 86-15-AGR)"
+    }
+   ]
+  },
+  {
+   "id": "estimate-mines-laid",
+   "period_id": "1988-1991",
+   "date": "1993 (estimate)",
+   "title": "How many mines? Estimates disagree",
+   "description": "A 1993 US State Department report, cited by MERIP, estimated that the Iraqi army laid 3–5 million mines in Kurdish Iraq during the Iran–Iraq War and before the 1991 Gulf War; MERIP noted other estimates as high as 10 million including Iranian mines. In 2017 IKMAA estimated 7,000,000 AP and AT mines in Iraqi Kurdistan.",
+   "affected_areas": "Iraqi Kurdistan",
+   "conflict": "Iran–Iraq War; 1990–1991",
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "These are unverifiable estimates with undocumented methods. We show the range and do not choose a figure.",
+   "discrepancy_id": "mines-laid-estimate",
+   "sources": [
+    {
+     "id": "merip-1995-hidden-death",
+     "locator": "opening paragraph"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    }
+   ]
+  },
+  {
+   "id": "1991-withdrawal-casualties",
+   "period_id": "1991-uprising",
+   "date": "1991-04/1992-08",
+   "title": "Mass casualties among returning civilians",
+   "description": "Casualties began after the Iraqi army withdrew from northern Iraq in April 1991. Sulaymaniyah City Hospital treated 1,652 landmine patients between March and 11 September 1991, 397 involving amputation; Handicap International counted 658 people disabled by mines in Sulaymaniyah governorate by June 1992; casualties continued at 12–20 a week in August 1992.",
+   "affected_areas": "Sulaymaniyah governorate; Rawanduz (Erbil) hospital catchment",
+   "conflict": "1991 uprising",
+   "contamination_types": [
+    "ap-mine"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "Hospital records cover only patients who reached those hospitals.",
+   "sources": [
+    {
+     "id": "hrw-1992-hidden-death",
+     "locator": "Section 1 and Section 7.A–B"
+    }
+   ]
+  },
+  {
+   "id": "green-line",
+   "period_id": "1991-uprising",
+   "date": "1991–2003",
+   "title": "The mined 'Green Line'",
+   "description": "A demarcation line separating the Kurdistan Region from government-held territory ran from east of Mosul to Mandali, through Khanaqin, Qara Tapa, Kifri, Tuz Khurmatu, Chamchamal, Altun Kupri, Makhmur and Gwer. Iraq's 2017 extension request states it 'was mined extensively' and left explosive remnants.",
+   "affected_areas": "Khanaqin, Kifri, Tuz Khurmatu, Chamchamal, Altun Kupri, Makhmur, Gwer, Mandali",
+   "conflict": "1991–2003 internal frontline",
+   "contamination_types": [
+    "ap-mine",
+    "at-mine",
+    "uxo"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "The line's exact course is not published in the sources reviewed; only named localities are mapped.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 16"
+    }
+   ]
+  },
+  {
+   "id": "mag-1992",
+   "period_id": "1990s-mine-action",
+   "date": "1992",
+   "title": "Humanitarian demining begins",
+   "description": "After UN Security Council Resolution 688 (April 1991), NGOs began survey and placed warning signs near minefields in the Kurdistan Region in 1992. The Mines Advisory Group (MAG) has worked in Iraqi Kurdistan since 1992; its director wrote HRW's 1992 field report.",
+   "affected_areas": "Kurdistan Region",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "MEDIUM",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 19, 'General Survey (1992–2003)'"
+    },
+    {
+     "id": "mag-history",
+     "locator": "Iraq programme page"
+    },
+    {
+     "id": "hrw-1992-hidden-death",
+     "locator": "front matter"
+    }
+   ]
+  },
+  {
+   "id": "general-survey-1992-2003",
+   "period_id": "1990s-mine-action",
+   "date": "1992–2003",
+   "title": "General survey: 442 km² reported",
+   "description": "General and emergency surveys between 1992 and 2003 reported 442 km² of contamination: 111 km² in Erbil, 36 km² in Duhok, 217 km² in Sulaimaniah and 78 km² outside the three governorates.",
+   "affected_areas": "Erbil, Duhok, Sulaimaniah governorates",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "The source table labels these as total area while the contaminated-area column reads 'Not known'; methods were less precise than later surveys.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "Table 3, p. 19"
+    }
+   ]
+  },
+  {
+   "id": "unops-programme",
+   "period_id": "1990s-mine-action",
+   "date": "1997–2003",
+   "title": "UN mine action under Oil-for-Food",
+   "description": "UNOPS survey teams identified 3,444 minefields and 1,096 mine-affected villages in 1997–2000. A Landmine Impact Survey of Duhok, Erbil and Sulaymaniyah (February 2001–April 2002) found 24 of 25 districts and some 740,000 people impacted. Between 1998 and 2002 the programme cleared about 76,500 mines from 9.1 million m².",
+   "affected_areas": "Duhok, Erbil and Sulaymaniyah governorates",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "Archived UN page; methods and site lists are not available.",
+   "sources": [
+    {
+     "id": "un-oip-landmines",
+     "locator": "Landmines sector page"
+    }
+   ]
+  },
+  {
+   "id": "kri-agency-2005-2007",
+   "period_id": "2003-2013",
+   "date": "2005–2007",
+   "title": "KRG takes over mine action; IKMAA established",
+   "description": "When the UN programme ended, the KRG established a General Agency of Mine Action (2005) overseeing directorates in Erbil (covering Erbil and Duhok) and Sulaymaniyah. In 2007 the Kurdistan Parliament passed Law No. 10, establishing the Iraqi Kurdistan Mine Action Agency (IKMAA).",
+   "affected_areas": "Kurdistan Region",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "pp. 42–43, 'Iraqi Kurdistan Mine Action Agency'"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'IKMAA Structure'"
+    }
+   ]
+  },
+  {
+   "id": "2003-war-erw",
+   "period_id": "2003-2013",
+   "date": "2003",
+   "title": "2003 war",
+   "description": "Military operations to overthrow the former government left explosive remnants of war across Iraq, especially cluster munitions. IKMAA states that some minefields in the region were laid during the 2003 invasion.",
+   "affected_areas": "Iraq, including the Kurdistan Region",
+   "conflict": "2003 Iraq War",
+   "contamination_types": [
+    "uxo",
+    "cmr",
+    "ap-mine"
+   ],
+   "confidence": "LOW",
+   "uncertainty": "The sources do not say where in the Kurdistan Region 2003-era contamination lies.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 16"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    }
+   ]
+  },
+  {
+   "id": "lis-2006",
+   "period_id": "2003-2013",
+   "date": "2004–2006",
+   "title": "Landmine Impact Survey: 776 km² in the Kurdistan Region",
+   "description": "The first stage of the Iraq Landmine Impact Survey (iMMAP/VVAF) recorded 1,126 affected communities, 748,651 affected people and 3,024 hazards covering 776 km² in the Kurdistan Region — the baseline IKMAA still uses for cumulative progress.",
+   "affected_areas": "Duhok, Erbil, Sulaymaniyah",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "at-mine",
+    "uxo"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "Community-based survey; it did not cover uninhabited areas and overstated some suspected areas, which later technical survey reduced.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "Table 4, p. 20"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    }
+   ]
+  },
+  {
+   "id": "apmbc-2008",
+   "period_id": "2003-2013",
+   "date": "2008-02-01",
+   "title": "Iraq joins the Mine Ban Treaty",
+   "description": "The Anti-Personnel Mine Ban Convention entered into force for Iraq on 1 February 2008, with an original clearance deadline of 1 February 2018.",
+   "affected_areas": "Iraq",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "p. 17"
+    },
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "Article 5 deadline box"
+    }
+   ]
+  },
+  {
+   "id": "pts-2009-2016",
+   "period_id": "2003-2013",
+   "date": "2009–2016",
+   "title": "Preliminary Technical Survey shrinks the estimate",
+   "description": "IKMAA's Preliminary Technical Survey reduced the recorded area: in Erbil from 354.5 km² to 71 km² remaining and in Duhok from 124.5 km² to 26 km² (2009–2011); in Sulaimaniah, 146.3 km² was surveyed in 2013–2016 with 86.7 km² remaining. About 25 km² on the Iranian border could not be surveyed for security and political reasons.",
+   "affected_areas": "Erbil, Duhok, Sulaimaniah governorates",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "MEDIUM",
+   "uncertainty": "The report notes that 2016 figures come from field reports, not the IMSMA database, which lacked some reports.",
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "Tables 6–7, pp. 21–22"
+    }
+   ]
+  },
+  {
+   "id": "isis-improvised-mines",
+   "period_id": "isis-conflict",
+   "date": "2014–2017",
+   "title": "Improvised mines along the ISIS front lines",
+   "description": "From 2014 the ISIS occupation spread explosive hazard contamination across a wide swathe of Iraq, including booby-trapped houses and long belts of improvised devices. IKMAA reports that new contamination in its area came from ISIL operations; in 2025 it still recorded improvised-mine areas in districts along the former front, including Al-Hamdaniya, Tilkaif, Makhmur and Khanaqin.",
+   "affected_areas": "Former front lines south and west of the Kurdistan Region",
+   "conflict": "ISIS conflict",
+   "contamination_types": [
+    "improvised-mine",
+    "uxo"
+   ],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "iraq-ext-request-2017",
+     "locator": "pp. 16–17"
+    },
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    },
+    {
+     "id": "iraq-art7-2026",
+     "locator": "Table 6, pp. 22–23"
+    }
+   ]
+  },
+  {
+   "id": "gray-area-mou-2015",
+   "period_id": "isis-conflict",
+   "date": "2015-09-14",
+   "title": "Gray Area coordination agreement",
+   "description": "IKMAA, the DMA and iMMAP signed an MoU on 14 September 2015 to coordinate humanitarian mine action in areas recently retaken from armed groups, under shared responsibility, with a Joint Operations Room in Erbil.",
+   "affected_areas": "Retaken areas of Kirkuk, Diyala, Ninewa and Erbil governorates",
+   "conflict": "ISIS conflict",
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Areas re-taken and liberated from ISIL – Gray Area'"
+    }
+   ]
+  },
+  {
+   "id": "kri-2017-status",
+   "period_id": "isis-conflict",
+   "date": "2017-02",
+   "title": "From 776 km² to under 320 km²",
+   "description": "IKMAA reported in February 2017 that the 776 km² recorded by the Landmine Impact Survey in 2006 had been reduced to less than 320 km², with around 470 km² cleared or released.",
+   "affected_areas": "Kurdistan Region",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "at-mine"
+   ],
+   "confidence": "HIGH",
+   "uncertainty": "Rounded figures in a presentation.",
+   "sources": [
+    {
+     "id": "ikmaa-presentation-2017",
+     "locator": "slide 'Historical landmine problem and achievements'"
+    }
+   ]
+  },
+  {
+   "id": "extension-2017",
+   "period_id": "post-2017",
+   "date": "2017",
+   "title": "Clearance deadline extended to 2028",
+   "description": "States Parties granted Iraq a ten-year extension of its Article 5 deadline, to 1 February 2028. Mine Action Review assesses Iraq as not on track to meet it.",
+   "affected_areas": "Iraq",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "Article 5 deadline and compliance"
+    }
+   ]
+  },
+  {
+   "id": "strategy-2023",
+   "period_id": "current",
+   "date": "2023",
+   "title": "First joint national mine action strategy",
+   "description": "The DMA and IKMAA drew up Iraq's National Mine Action Strategy 2023–2028 — the first produced jointly by the two authorities — and signed a cooperation MoU in May 2024.",
+   "affected_areas": "Iraq",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": null,
+   "sources": [
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "National ownership and programme management"
+    }
+   ]
+  },
+  {
+   "id": "osma-2024",
+   "period_id": "current",
+   "date": "2024-06",
+   "title": "IKMAA launches a new GIS-enabled database",
+   "description": "IKMAA replaced its IMSMA New Generation database with a tailor-made open-source system (PostgreSQL/PHP) in June 2024, migrating 25 years of records; Mine Action Review reports it can display and analyse spatial data on contaminated areas and clearance.",
+   "affected_areas": "Kurdistan Region",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "MEDIUM",
+   "uncertainty": "The system is not publicly accessible.",
+   "sources": [
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "Information management and reporting"
+    }
+   ]
+  },
+  {
+   "id": "halabja-2024-2025",
+   "period_id": "current",
+   "date": "2024–2025",
+   "title": "Mine action centre and governorate status for Halabja",
+   "description": "The KRG opened a mine action centre in Halabja with UNMAS support in 2024, citing heavy contamination; in early 2025 IKMAA launched a Directorate General of Mine Action there. Iraq's parliament recognised Halabja as the country's 19th governorate in April 2025.",
+   "affected_areas": "Halabja",
+   "conflict": null,
+   "contamination_types": [],
+   "confidence": "HIGH",
+   "uncertainty": "Official boundary datasets had not been updated for the new governorate at the time of writing.",
+   "sources": [
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "Kurdistan Region of Iraq"
+    },
+    {
+     "id": "iraq-art7-2026",
+     "locator": "IKMAA activities, p. 78"
+    },
+    {
+     "id": "pukmedia-halabja-2025",
+     "locator": "article"
+    }
+   ]
+  },
+  {
+   "id": "status-2025",
+   "period_id": "current",
+   "date": "2025-12-31",
+   "title": "About 205 km² still recorded as mined",
+   "description": "At the end of 2025 IKMAA recorded 3,197 areas known or suspected to contain anti-personnel mines, covering 204,976,834 m², plus 3,130,286 m² of improvised-mine contamination. Penjwin, Sharbazher, Soran and Choman districts account for more than half of the area. 29 people were killed or injured in 2025.",
+   "affected_areas": "Kurdistan Region and IKMAA-administered areas",
+   "conflict": null,
+   "contamination_types": [
+    "ap-mine",
+    "improvised-mine"
+   ],
+   "confidence": "HIGH",
+   "uncertainty": "Excludes border areas that cannot be surveyed for security reasons.",
+   "sources": [
+    {
+     "id": "iraq-art7-2026",
+     "locator": "Table 4, pp. 17–18; Table 6, pp. 22–23; Table 40, p. 75"
+    },
+    {
+     "id": "mar-ctm-2025-iraq",
+     "locator": "Understanding of AP mine contamination"
+    }
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "iran-border-districts",
+   "period_id": "iran-iraq-war",
+   "method": "border-districts",
+   "neighbour": "iran",
+   "label": "Districts on the Iran border (generalised)",
+   "confidence": "LOW",
+   "source_ids": [
+    "iraq-ext-request-2017",
+    "ikmaa-presentation-2017",
+    "hrw-1992-hidden-death"
+   ],
+   "rationale": "The 2017 extension request states that during the Iran–Iraq War minefields were laid along the Iraq–Iran border; IKMAA (2017) states most minefields in the region are along the borders with Iran and Türkiye; HRW (1992) documents border minefields near Penjwin, Haji Omaran, Halabja and Mawat. Shown as whole districts because no historical minefield boundaries are available."
+  },
+  {
+   "id": "turkiye-border-districts",
+   "period_id": "pre-1980",
+   "method": "border-districts",
+   "neighbour": "turkiye",
+   "label": "Districts on the Türkiye border (generalised)",
+   "confidence": "LOW",
+   "source_ids": [
+    "iraq-ext-request-2017",
+    "ikmaa-presentation-2017"
+   ],
+   "rationale": "The 2017 extension request describes widespread use of landmines along border areas of the northern governorates from 1961 and in 1972; IKMAA (2017) states most minefields are along the borders with Türkiye and Iran."
+  },
+  {
+   "id": "zakho-1990",
+   "period_id": "1988-1991",
+   "method": "admin2-districts",
+   "admin2_pcodes": [
+    "IQG09Q04"
+   ],
+   "label": "Zakho district — 1990 mine-laying documented by HRW (generalised)",
+   "confidence": "LOW",
+   "source_ids": [
+    "hrw-1992-hidden-death"
+   ],
+   "rationale": "HRW (1992) records interviews describing Iraqi army mine-laying in the Zakho area in late 1990 and a minefield following the Tigris for 32 km from Zakho. The district is shown, not the minefield."
+  },
+  {
+   "id": "green-line-localities",
+   "period_id": "1991-uprising",
+   "method": "admin3-localities",
+   "admin3_pcodes": [
+    "IQG10Q05N02",
+    "IQG10Q06N03",
+    "IQG10Q06N02",
+    "IQG16Q07N02",
+    "IQG06Q02N02",
+    "IQG13Q03N03",
+    "IQG11Q04N02",
+    "IQG11Q04N04",
+    "IQG10Q03N01"
+   ],
+   "label": "Subdistricts containing localities named on the 1991–2003 'Green Line' (generalised)",
+   "confidence": "LOW",
+   "source_ids": [
+    "iraq-ext-request-2017"
+   ],
+   "rationale": "The 2017 extension request states the demarcation line known as the Green Line ran from east of Mosul to Mandali through Khanaqin, Qara Tapa, Kifri, Tuz Khurmatu, Chamchamal, Altun Kupri, Makhmur and Gwer, and was 'mined extensively'. Only the COD-AB subdistricts containing those named localities are shown; the line itself is not drawn."
+  },
+  {
+   "id": "gray-area-2017",
+   "period_id": "isis-conflict",
+   "method": "admin2-districts",
+   "admin2_pcodes": [
+    "IQG13Q02",
+    "IQG13Q04",
+    "IQG13Q01",
+    "IQG10Q05",
+    "IQG15Q07",
+    "IQG15Q08",
+    "IQG15Q03",
+    "IQG15Q05",
+    "IQG15Q09",
+    "IQG11Q04"
+   ],
+   "label": "Districts in the 'Gray Area' retaken from ISIL with recorded hazards or clearance (Jan 2017, generalised)",
+   "confidence": "MEDIUM",
+   "source_ids": [
+    "ikmaa-presentation-2017"
+   ],
+   "rationale": "IKMAA's February 2017 presentation tabulates recorded hazards, surveys and clearance in these districts of the shared 'Gray Area' under the 14 September 2015 IKMAA–DMA–iMMAP MoU."
+  }
+ ]
+}

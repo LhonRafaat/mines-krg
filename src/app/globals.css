@@ -1,26 +1,162 @@
 @import "tailwindcss";
 
+/*
+ * Visual language: a printed research atlas, not a dashboard.
+ * Warm paper, near-black ink, hairline rules, serif headings for the editorial voice,
+ * sans for interface and every number. Colour is reserved for data (heat ramp on the
+ * map, two validated series colours in charts) and for the one safety accent.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --paper: #f4f1ea;
+  --surface: #fcfcfb;
+  --surface-2: #efebe2;
+  --ink: #1c1b19;
+  --ink-2: #52514e;
+  --ink-3: #6b6a65;
+  --rule: #d9d4c8;
+  --rule-strong: #b8b2a4;
+  --link: #7a1a14;
+  --focus: #256abf;
+  --safety-bg: #1c1b19;
+  --safety-ink: #ffffff;
+  --safety-accent: #f2c14e;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --good: #1f7a3a;
+  --heat-1: #e5a62f;
+  --heat-2: #dc6a26;
+  --heat-3: #b9281f;
+  --heat-4: #5e0a14;
+  --violet: #4a3aa7;
+  --history: #256abf;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-link: var(--link);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --color-good: var(--good);
+  --color-heat-1: var(--heat-1);
+  --color-heat-2: var(--heat-2);
+  --color-heat-3: var(--heat-3);
+  --color-heat-4: var(--heat-4);
+  --color-violet: var(--violet);
+  --color-history: var(--history);
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--paper);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "kern", "liga";
+  -webkit-text-size-adjust: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #f2c14e66;
+}
+
+/* editorial prose */
+.prose-atlas {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.prose-atlas p + p {
+  margin-top: 1em;
+}
+.prose-atlas a,
+a.link {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.prose-atlas a:hover,
+a.link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* hairline tables */
+.table-atlas {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+.table-atlas th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  vertical-align: bottom;
+}
+.table-atlas td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  vertical-align: top;
+}
+.table-atlas td.num,
+.table-atlas th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* MapLibre controls in the atlas style */
+.maplibregl-ctrl-group {
+  border-radius: 6px !important;
+  box-shadow: 0 0 0 1px rgba(28, 27, 25, 0.12) !important;
+}
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
 }

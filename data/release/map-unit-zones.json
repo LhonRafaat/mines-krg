@@ -1,0 +1,69 @@
+{
+ "amedi": [
+  "turkiye-border-districts"
+ ],
+ "duhok": [],
+ "sumail": [],
+ "zakho": [
+  "turkiye-border-districts",
+  "zakho-1990"
+ ],
+ "aqra": [],
+ "shikhan": [],
+ "rawanduz-zibar": [
+  "iran-border-districts",
+  "turkiye-border-districts"
+ ],
+ "erbil": [],
+ "koysinjaq": [],
+ "makhmour": [
+  "green-line-localities",
+  "gray-area-2017"
+ ],
+ "shaqlawa": [],
+ "sulaymaniyah": [],
+ "chamchamal": [
+  "green-line-localities"
+ ],
+ "derbendikhan": [],
+ "dokan": [],
+ "halabcha": [
+  "iran-border-districts"
+ ],
+ "kalar": [],
+ "panjwin": [
+  "iran-border-districts"
+ ],
+ "pshdar": [
+  "iran-border-districts"
+ ],
+ "rania": [
+  "iran-border-districts"
+ ],
+ "sharbazher": [
+  "iran-border-districts"
+ ],
+ "kifri": [
+  "green-line-localities"
+ ],
+ "khanaqin": [
+  "iran-border-districts",
+  "green-line-localities",
+  "gray-area-2017"
+ ],
+ "dibis": [
+  "green-line-localities"
+ ],
+ "kirkuk": [
+  "gray-area-2017"
+ ],
+ "hamdaniya": [
+  "gray-area-2017"
+ ],
+ "mosul": [
+  "gray-area-2017"
+ ],
+ "tilkaef": [
+  "gray-area-2017"
+ ]
+}

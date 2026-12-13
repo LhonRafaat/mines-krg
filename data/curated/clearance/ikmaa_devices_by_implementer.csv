@@ -1,0 +1,14 @@
+source_id,year,directorate,implementer,devices_total,ap,at,ill,ied,uxo,pdf_page
+iraq-art7-2025,2024,Duhok,DMAC,65,40,0,0,0,25,25
+iraq-art7-2025,2024,Duhok,MAG,56,55,0,0,0,1,25
+iraq-art7-2025,2024,Erbil,EMAC,792,664,0,1,0,127,25
+iraq-art7-2025,2024,Erbil,SMAC,107,17,0,0,0,90,25
+iraq-art7-2025,2024,Slemani,MAG,472,376,0,0,0,96,25
+iraq-art7-2025,2024,Slemani,SMAC,1675,1259,1,14,1,400,25
+iraq-art7-2026,2025,Duhok,DMAC,134,104,0,0,0,30,27
+iraq-art7-2026,2025,Duhok,MAG,36,28,0,3,0,5,27
+iraq-art7-2026,2025,Erbil,EMAC,2056,1614,0,8,0,434,27
+iraq-art7-2026,2025,Slemani,GMAC,222,37,0,0,0,185,27
+iraq-art7-2026,2025,Slemani,HMAC,55,29,0,0,0,26,27
+iraq-art7-2026,2025,Slemani,MAG,226,121,0,1,0,104,27
+iraq-art7-2026,2025,Slemani,SMAC,1634,707,0,4,0,923,27

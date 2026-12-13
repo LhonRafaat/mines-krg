@@ -1,0 +1,226 @@
+[
+ {
+  "map_unit_id": "amedi",
+  "name": "Al-Amadiya (Amedi)",
+  "cod_ab_admin2_pcodes": "IQG09Q01",
+  "cod_ab_governorate": "Duhok",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "duhok",
+  "name": "Duhok",
+  "cod_ab_admin2_pcodes": "IQG09Q02",
+  "cod_ab_governorate": "Duhok",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "sumail",
+  "name": "Sumail (Semel)",
+  "cod_ab_admin2_pcodes": "IQG09Q03",
+  "cod_ab_governorate": "Duhok",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "zakho",
+  "name": "Zakho",
+  "cod_ab_admin2_pcodes": "IQG09Q04",
+  "cod_ab_governorate": "Duhok",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "aqra",
+  "name": "Aqra (Akre)",
+  "cod_ab_admin2_pcodes": "IQG15Q01",
+  "cod_ab_governorate": "Ninewa",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Aqra in Ninewa governorate; IKMAA reports it under its Duhok directorate."
+ },
+ {
+  "map_unit_id": "shikhan",
+  "name": "Al-Shikhan (Shekhan)",
+  "cod_ab_admin2_pcodes": "IQG15Q06",
+  "cod_ab_governorate": "Ninewa",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Al-Shikhan in Ninewa governorate; IKMAA reports it under its Duhok directorate."
+ },
+ {
+  "map_unit_id": "rawanduz-zibar",
+  "name": "Rawanduz and Al-Zibar (Soran / Choman / Mergasur)",
+  "cod_ab_admin2_pcodes": "IQG11Q05|IQG11Q01",
+  "cod_ab_governorate": "Erbil",
+  "role": "kri",
+  "note": "Composite unit. The KRG districts Soran, Choman and Mergasur used by IKMAA are carved from the COD-AB districts Rawanduz and Al-Zibar and cannot be separated without official KRG boundaries, so their figures are mapped together and itemised in the panel."
+ },
+ {
+  "map_unit_id": "erbil",
+  "name": "Erbil",
+  "cod_ab_admin2_pcodes": "IQG11Q02",
+  "cod_ab_governorate": "Erbil",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "koysinjaq",
+  "name": "Koysinjaq",
+  "cod_ab_admin2_pcodes": "IQG11Q03",
+  "cod_ab_governorate": "Erbil",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "makhmour",
+  "name": "Makhmour",
+  "cod_ab_admin2_pcodes": "IQG11Q04",
+  "cod_ab_governorate": "Erbil",
+  "role": "kri",
+  "note": "Administration has changed since 2017; IKMAA lists improvised-mine areas here (Table 6)."
+ },
+ {
+  "map_unit_id": "shaqlawa",
+  "name": "Shaqlawa",
+  "cod_ab_admin2_pcodes": "IQG11Q06",
+  "cod_ab_governorate": "Erbil",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "sulaymaniyah",
+  "name": "Al-Sulaymaniyah (Slemani / Qaradagh)",
+  "cod_ab_admin2_pcodes": "IQG06Q01",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": "IKMAA reports Slemani and Qaradagh separately; both lie within this COD-AB district."
+ },
+ {
+  "map_unit_id": "chamchamal",
+  "name": "Chamchamal",
+  "cod_ab_admin2_pcodes": "IQG06Q02",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "derbendikhan",
+  "name": "Derbendikhan (Darbandikhan)",
+  "cod_ab_admin2_pcodes": "IQG06Q03",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "dokan",
+  "name": "Dokan (Dukan)",
+  "cod_ab_admin2_pcodes": "IQG06Q04",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "halabcha",
+  "name": "Halabja (incl. Sharazur and Said Sadiq)",
+  "cod_ab_admin2_pcodes": "IQG06Q05",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": "Composite unit. Halabja became Iraq's 19th governorate in 2025; COD-AB (last reviewed Dec 2024) still shows it as Halabcha district of Al-Sulaymaniyah. IKMAA reports Halabja, Sharazur and Said Sadiq separately; Said Sadiq is assigned here because COD-AB's Shahrazur subdistrict covers the Sharazur plain — this assignment is approximate."
+ },
+ {
+  "map_unit_id": "kalar",
+  "name": "Kalar",
+  "cod_ab_admin2_pcodes": "IQG06Q06",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": "Part of the KRG Garmiyan administration (IKMAA Garmian directorate)."
+ },
+ {
+  "map_unit_id": "panjwin",
+  "name": "Panjwin (Penjwin)",
+  "cod_ab_admin2_pcodes": "IQG06Q07",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "pshdar",
+  "name": "Pshdar",
+  "cod_ab_admin2_pcodes": "IQG06Q08",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "rania",
+  "name": "Rania (Ranya)",
+  "cod_ab_admin2_pcodes": "IQG06Q09",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "sharbazher",
+  "name": "Sharbazher (incl. Mawat)",
+  "cod_ab_admin2_pcodes": "IQG06Q10",
+  "cod_ab_governorate": "Al-Sulaymaniyah",
+  "role": "kri",
+  "note": ""
+ },
+ {
+  "map_unit_id": "kifri",
+  "name": "Kifri",
+  "cod_ab_admin2_pcodes": "IQG10Q06",
+  "cod_ab_governorate": "Diyala",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Kifri in Diyala governorate; IKMAA reports it under 'Slemani' (Garmian directorate)."
+ },
+ {
+  "map_unit_id": "khanaqin",
+  "name": "Khanaqin",
+  "cod_ab_admin2_pcodes": "IQG10Q05",
+  "cod_ab_governorate": "Diyala",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Khanaqin in Diyala governorate; IKMAA reports it under 'Slemani'. The DMA also records improvised-mine areas in Khanaqin, and IKMAA notes that some boundary-area records are to be transferred to the DMA — overlap between the two databases is possible."
+ },
+ {
+  "map_unit_id": "dibis",
+  "name": "Dibis (Dibs)",
+  "cod_ab_admin2_pcodes": "IQG13Q03",
+  "cod_ab_governorate": "Kirkuk",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Dibis in Kirkuk governorate; IKMAA reports it under 'Slemani' (hazards in Prde / Altun Kupri subdistrict)."
+ },
+ {
+  "map_unit_id": "kirkuk",
+  "name": "Kirkuk",
+  "cod_ab_admin2_pcodes": "IQG13Q04",
+  "cod_ab_governorate": "Kirkuk",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "COD-AB places Kirkuk district in Kirkuk governorate; IKMAA reports it under 'Slemani'."
+ },
+ {
+  "map_unit_id": "hamdaniya",
+  "name": "Al-Hamdaniya",
+  "cod_ab_admin2_pcodes": "IQG15Q03",
+  "cod_ab_governorate": "Ninewa",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "IKMAA lists improvised-mine areas here (Table 6) under its Duhok directorate."
+ },
+ {
+  "map_unit_id": "mosul",
+  "name": "Al-Mosul (Bashiqa)",
+  "cod_ab_admin2_pcodes": "IQG15Q05",
+  "cod_ab_governorate": "Ninewa",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "IKMAA lists one improvised-mine area in Bashiqa subdistrict (Table 6)."
+ },
+ {
+  "map_unit_id": "tilkaef",
+  "name": "Tilkaef",
+  "cod_ab_admin2_pcodes": "IQG15Q09",
+  "cod_ab_governorate": "Ninewa",
+  "role": "ikmaa-outside-kri-governorates",
+  "note": "IKMAA lists improvised-mine areas here (Table 6)."
+ }
+]
