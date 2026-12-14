@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Detail, Metric } from "@/lib/classes";
 import { fmtKm2, fmtInt } from "@/lib/format";
 import { GOVERNORATE_FILTERS, SHORT_LABEL, shortLabel } from "@/lib/labels";
@@ -60,6 +60,44 @@ export default function MapExplorer({ bundle, variant }: ExplorerProps) {
 
   const { view, period, year } = useMemo(() => viewFor(viewKey, bundle.periods), [viewKey, bundle.periods]);
 
+  // Timeline strip: years and historical periods scroll together as one full-width row. Fades and
+  // arrow buttons show on whichever side has more chips, and the selected chip is kept in view
+  // (it may come from the URL, e.g. "View on the map" on the history page).
+  const stripRef = useRef<HTMLDivElement>(null);
+  const [stripMore, setStripMore] = useState({ back: false, forward: false });
+  const updateStripMore = useCallback(() => {
+    const el = stripRef.current;
+    if (!el) return;
+    const back = el.scrollLeft > 4;
+    const forward = el.scrollLeft + el.clientWidth < el.scrollWidth - 4;
+    setStripMore((m) => (m.back === back && m.forward === forward ? m : { back, forward }));
+  }, []);
+  useEffect(() => {
+    const el = stripRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(updateStripMore);
+    ro.observe(el);
+    if (el.firstElementChild) ro.observe(el.firstElementChild);
+    return () => ro.disconnect();
+  }, [updateStripMore]);
+  const stripScrolled = useRef(false);
+  useEffect(() => {
+    const el = stripRef.current;
+    const active = el?.querySelector<HTMLElement>('[role="radio"][aria-checked="true"]');
+    if (!el || !active) return;
+    const edge = 72; // keep the chip clear of the 64px fade and its arrow
+    const left = active.offsetLeft - edge;
+    const right = active.offsetLeft + active.offsetWidth + edge;
+    const smooth = stripScrolled.current && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    stripScrolled.current = true;
+    if (left < el.scrollLeft) el.scrollTo({ left, behavior: smooth ? "smooth" : "auto" });
+    else if (right > el.scrollLeft + el.clientWidth) el.scrollTo({ left: right - el.clientWidth, behavior: smooth ? "smooth" : "auto" });
+  }, [viewKey]);
+  const scrollStrip = (dir: 1 | -1) => {
+    const el = stripRef.current;
+    if (el) el.scrollBy({ left: dir * Math.max(160, el.clientWidth * 0.7), behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  };
+
   // keep the URL shareable (full map only)
   useEffect(() => {
     if (!full) return;
@@ -110,7 +148,7 @@ export default function MapExplorer({ bundle, variant }: ExplorerProps) {
         ))}
       </div>
       <span aria-hidden className="w-px shrink-0 bg-rule" />
-      <div className="flex min-w-0 items-center gap-1 overflow-x-auto" role="radiogroup" aria-label="Historical period">
+      <div className="flex shrink-0 items-center gap-1" role="radiogroup" aria-label="Historical period">
         <span className="mr-1 hidden shrink-0 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-ink-3 xl:inline">History</span>
         {chronological.map((p) => (
           <button key={p.id} type="button" role="radio" aria-checked={viewKey === p.id} onClick={() => setViewKey(p.id)} className={chip(viewKey === p.id)}>
@@ -194,7 +232,8 @@ export default function MapExplorer({ bundle, variant }: ExplorerProps) {
         </div>
       )}
       {!full && (
-        <div className="absolute left-3 top-3 z-10 flex flex-wrap gap-1">
+        // right-12 keeps the chips clear of the zoom buttons when they wrap on narrow screens
+        <div className="absolute left-3 right-12 top-3 z-10 flex flex-wrap gap-1">
           {[...YEARS].reverse().map((y) => (
             <button
               key={y}
@@ -219,7 +258,7 @@ export default function MapExplorer({ bundle, variant }: ExplorerProps) {
         </div>
       )}
       {panel && (
-        <div className="absolute inset-x-0 bottom-0 z-20 max-h-[72%] overflow-hidden rounded-t-xl border-t border-rule bg-surface shadow-2xl sm:inset-y-0 sm:left-auto sm:right-0 sm:max-h-none sm:w-[400px] sm:rounded-none sm:border-l sm:border-t-0">
+        <div className="absolute inset-x-0 bottom-0 z-20 max-h-[72%] overflow-hidden rounded-t-xl border-t border-rule bg-surface shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[400px] md:rounded-none md:border-l md:border-t-0">
           {panel}
         </div>
       )}
@@ -318,7 +357,35 @@ export default function MapExplorer({ bundle, variant }: ExplorerProps) {
         </aside>
 
         <div className="order-1 flex min-h-0 min-w-0 flex-col lg:order-2">
-          <div className="overflow-x-auto border-b border-rule bg-paper px-3 py-2">{timeline}</div>
+          <div className="relative border-b border-rule bg-paper">
+            <div
+              ref={stripRef}
+              onScroll={updateStripMore}
+              className="relative overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            >
+              <div className="w-max px-3 py-2">{timeline}</div>
+            </div>
+            {(["back", "forward"] as const).map((side) =>
+              stripMore[side] ? (
+                <div
+                  key={side}
+                  aria-hidden
+                  className={`pointer-events-none absolute inset-y-0 flex w-16 items-center from-paper from-40% to-transparent ${side === "back" ? "left-0 justify-start bg-linear-to-r pl-1.5" : "right-0 justify-end bg-linear-to-l pr-1.5"}`}
+                >
+                  <button
+                    type="button"
+                    tabIndex={-1}
+                    onClick={() => scrollStrip(side === "back" ? -1 : 1)}
+                    className="pointer-events-auto grid h-8 w-8 place-items-center rounded-full border border-rule-strong bg-surface text-ink-2 shadow-sm hover:border-ink hover:text-ink"
+                  >
+                    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round">
+                      <path d={side === "back" ? "m15 18-6-6 6-6" : "m9 18 6-6-6-6"} />
+                    </svg>
+                  </button>
+                </div>
+              ) : null,
+            )}
+          </div>
           <div className="relative min-h-0 flex-1">{mapBlock}</div>
           <p className="border-t border-rule bg-paper px-4 py-2 text-xs text-ink-3">
             {caption}

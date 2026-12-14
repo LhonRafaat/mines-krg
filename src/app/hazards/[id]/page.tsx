@@ -142,7 +142,8 @@ export default async function HazardPage(props: PageProps<"/hazards/[id]">) {
               IKMAA casualty records for 2023–2025 name this type in accidents affecting {victims} {victims === 1 ? "person" : "people"}. Records
               are by district only; no personal details are published.
             </p>
-            <table className="table-atlas mt-4">
+            <div className="mt-4 overflow-x-auto">
+            <table className="table-atlas min-w-[40rem]">
               <thead>
                 <tr>
                   <th>Year</th>
@@ -171,6 +172,7 @@ export default async function HazardPage(props: PageProps<"/hazards/[id]">) {
                 ))}
               </tbody>
             </table>
+            </div>
           </>
         ) : (
           <p className="mt-3 text-sm text-ink-2">Not named in IKMAA casualty records for 2023–2025. Most casualty records do not identify the device.</p>

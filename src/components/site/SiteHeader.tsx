@@ -25,11 +25,11 @@ export function SiteHeader({ t }: { t: HeaderText }) {
   return (
     <header className="no-print border-b border-rule bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
       <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:gap-6 sm:px-6">
-        <Link href="/" className="group flex items-baseline gap-2" aria-label={t.site.homeAria}>
+        <Link href="/" className="group flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label={t.site.homeAria}>
           <span className="font-serif text-xl font-semibold tracking-tight text-ink">{t.site.name}</span>
-          <span className="hidden text-sm text-ink-3 sm:inline">{t.site.region}</span>
+          <span className="hidden text-sm text-ink-3 sm:inline lg:hidden xl:inline">{t.site.region}</span>
         </Link>
-        <nav aria-label={t.nav.mainAria} className="ms-auto hidden md:block">
+        <nav aria-label={t.nav.mainAria} className="ms-auto hidden lg:block">
           <ul className="flex items-center gap-1 text-sm">
             {nav.map((item) => (
               <li key={item.href}>
@@ -37,7 +37,7 @@ export function SiteHeader({ t }: { t: HeaderText }) {
                   href={item.href}
                   aria-current={active(item.href) ? "page" : undefined}
                   className={[
-                    "rounded px-2.5 py-1.5 font-medium uppercase tracking-[0.06em] text-[0.78rem] transition-colors",
+                    "whitespace-nowrap rounded px-2.5 py-1.5 font-medium uppercase tracking-[0.06em] text-[0.78rem] transition-colors",
                     item.href === "/safety" ? "text-link" : "text-ink-2",
                     active(item.href) ? "bg-surface-2 text-ink" : "hover:bg-surface-2 hover:text-ink",
                   ].join(" ")}
@@ -48,7 +48,7 @@ export function SiteHeader({ t }: { t: HeaderText }) {
             ))}
           </ul>
         </nav>
-        <form action={setLanguage} className="ms-auto md:ms-0">
+        <form action={setLanguage} className="ms-auto shrink-0 lg:ms-0">
           <button
             type="submit"
             name="lang"
@@ -62,7 +62,7 @@ export function SiteHeader({ t }: { t: HeaderText }) {
         </form>
         <button
           type="button"
-          className="rounded border border-rule px-3 py-1.5 text-sm font-medium md:hidden"
+          className="shrink-0 rounded border border-rule px-3 py-1.5 text-sm font-medium lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((v) => !v)}
@@ -71,8 +71,8 @@ export function SiteHeader({ t }: { t: HeaderText }) {
         </button>
       </div>
       {open && (
-        <nav id="mobile-nav" aria-label={t.nav.mainAria} className="border-t border-rule md:hidden">
-          <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-1 px-4 py-3">
+        <nav id="mobile-nav" aria-label={t.nav.mainAria} className="border-t border-rule lg:hidden">
+          <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-1 px-4 py-3 sm:grid-cols-4 sm:px-6">
             {nav.map((item) => (
               <li key={item.href}>
                 <Link

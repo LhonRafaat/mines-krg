@@ -53,7 +53,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     <html lang={t.lang} dir={t.dir} className={`${inter.variable} ${serif.variable} ${arabic.variable} h-full antialiased`}>
       <body className={`flex min-h-full flex-col ${askLanguage ? "overflow-hidden" : ""}`}>
         <div inert={askLanguage} className="flex flex-1 flex-col">
-          <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:inset-s-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-3 focus:py-2">
+          <a href="#main" className="absolute inset-s-4 top-0 z-50 -translate-y-[200%] rounded bg-surface px-3 py-2 shadow focus:translate-y-4">
             {t.site.skip}
           </a>
           <SafetyStrip t={t.safetyStrip} />

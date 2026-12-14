@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useWidth } from "./useWidth";
 
 export interface Snapshot {
   id: string;
@@ -17,9 +18,11 @@ export interface Snapshot {
  * Recorded contamination over time as UNCONNECTED dots: each figure comes from a different
  * survey method, so drawing a line between them would imply a comparability that does not exist.
  */
-export function SnapshotChart({ data, height = 260 }: { data: Snapshot[]; height?: number }) {
+export function SnapshotChart({ data, height: minHeight = 260 }: { data: Snapshot[]; height?: number }) {
   const [hover, setHover] = useState<string | null>(null);
-  const W = 680;
+  // drawn at the rendered width; wide containers keep the 680-wide design's proportions
+  const [box, W] = useWidth<HTMLDivElement>(680);
+  const height = Math.max(minHeight, Math.round((W * minHeight) / 680));
   const padL = 48;
   const padR = 16;
   const padT = 16;
@@ -34,8 +37,8 @@ export function SnapshotChart({ data, height = 260 }: { data: Snapshot[]; height
   const h = data.find((d) => d.id === hover);
 
   return (
-    <div className="relative">
-      <svg viewBox={`0 0 ${W} ${height}`} className="h-auto w-full" role="img" aria-label="Recorded contaminated area in the Kurdistan Region at different dates, from different survey methods">
+    <div ref={box} className="relative">
+      <svg viewBox={`0 0 ${W} ${height}`} width="100%" height={height} className="block" role="img" aria-label="Recorded contaminated area in the Kurdistan Region at different dates, from different survey methods">
         {yTicks.map((t) => (
           <g key={t}>
             <line x1={padL} x2={W - padR} y1={y(t)} y2={y(t)} stroke={t === 0 ? "#c3c2b7" : "#e1e0d9"} />
@@ -80,7 +83,7 @@ export function SnapshotChart({ data, height = 260 }: { data: Snapshot[]; height
           ))}
       </svg>
       {h && (
-        <div className="pointer-events-none absolute left-14 top-2 max-w-xs rounded-md border border-rule bg-surface px-3 py-2 text-xs shadow-md">
+        <div className="pointer-events-none absolute left-14 right-2 top-2 max-w-xs rounded-md border border-rule bg-surface px-3 py-2 text-xs shadow-md">
           <p className="font-semibold text-ink">
             {h.dateLabel}: {h.qualifier ?? ""}
             {h.km2.toLocaleString("en-GB")} km²

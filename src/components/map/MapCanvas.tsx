@@ -106,6 +106,9 @@ export function MapCanvas(props: MapCanvasProps) {
       }),
       "bottom-right",
     );
+    // MapLibre opens the compact attribution until the first drag; on a narrow map the open
+    // box covers a large part of it, so start it collapsed there (the ⓘ button opens it).
+    if (container.current.clientWidth < 768) map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
     map.on("error", (e) => {
       // basemap tile hiccups are non-fatal; only report failures of our own data
       const msg = String(e.error?.message ?? "");
@@ -258,7 +261,7 @@ export function MapCanvas(props: MapCanvasProps) {
   // keep the selected district clear of the side panel (desktop) or bottom sheet (mobile)
   const panelPadding = () => {
     const el = container.current;
-    const wide = (el?.clientWidth ?? 0) >= 640;
+    const wide = (el?.clientWidth ?? 0) >= 768; // matches the md: side-panel breakpoint in MapExplorer
     return props.panelOpen ? (wide ? { top: 40, bottom: 40, left: 40, right: 420 } : { top: 30, bottom: (el?.clientHeight ?? 0) * 0.7, left: 30, right: 30 }) : 40;
   };
   useEffect(() => {

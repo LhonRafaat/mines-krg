@@ -54,7 +54,7 @@ export default async function SourcesPage() {
               {list.map((s) => (
                 <li key={s.id} id={s.id} className="scroll-mt-24 rounded-lg border border-rule bg-surface p-5 target:border-ink target:ring-1 target:ring-ink">
                   <div className="flex flex-wrap items-start gap-3">
-                    <div className="min-w-0 flex-1">
+                    <div className="min-w-0 flex-1 basis-[18rem]">
                       <p className="font-mono text-xs text-ink-3">{s.id}</p>
                       <h3 className="mt-1 font-serif text-xl font-semibold leading-snug text-ink">{s.title}</h3>
                       <p className="mt-1 text-sm text-ink-2">
@@ -64,7 +64,7 @@ export default async function SourcesPage() {
                     </div>
                     <ConfidenceBadge level={s.confidence} />
                   </div>
-                  <dl className="mt-4 grid gap-x-8 gap-y-3 text-sm md:grid-cols-2">
+                  <dl className="mt-4 grid grid-cols-1 gap-x-8 gap-y-3 text-sm md:grid-cols-2">
                     <div>
                       <dt className="text-xs text-ink-3">Provides</dt>
                       <dd className="text-ink">
@@ -100,7 +100,7 @@ export default async function SourcesPage() {
                     ) : null}
                     <div className="md:col-span-2">
                       <dt className="text-xs text-ink-3">How to cite</dt>
-                      <dd className="text-ink-2">{s.citation}</dd>
+                      <dd className="text-ink-2 [overflow-wrap:anywhere]">{s.citation}</dd>
                     </div>
                   </dl>
                   <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-rule pt-3 text-xs text-ink-3">
@@ -135,7 +135,8 @@ export default async function SourcesPage() {
                 </div>
                 <p className="mt-2 text-sm text-ink">{d.summary}</p>
                 {obs.length ? (
-                  <table className="table-atlas mt-3">
+                  <div className="mt-3 overflow-x-auto">
+                  <table className="table-atlas">
                     <thead>
                       <tr>
                         <th>Value</th>
@@ -159,6 +160,7 @@ export default async function SourcesPage() {
                       ))}
                     </tbody>
                   </table>
+                  </div>
                 ) : null}
                 <p className="mt-3 text-sm text-ink-2">
                   <span className="font-semibold text-ink">Explanation: </span>

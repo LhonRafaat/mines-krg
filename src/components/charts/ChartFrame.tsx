@@ -20,7 +20,7 @@ export function ChartFrame({
 }) {
   const [showTable, setShowTable] = useState(false);
   return (
-    <figure className="rounded-lg border border-rule bg-surface p-5">
+    <figure className="min-w-0 rounded-lg border border-rule bg-surface p-5">
       <div className="flex flex-wrap items-start gap-3">
         <div className="min-w-0">
           <figcaption className="font-semibold text-ink">{title}</figcaption>

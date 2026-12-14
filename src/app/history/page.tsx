@@ -19,8 +19,8 @@ export default async function HistoryPage() {
         <p>{t.pages.history.intro}</p>
       </PageHeader>
 
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[230px_1fr]">
-        <nav aria-label="Periods" className="no-print lg:sticky lg:top-6 lg:self-start">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-[230px_minmax(0,1fr)]">
+        <nav aria-label="Periods" className="no-print min-w-0 lg:sticky lg:top-6 lg:self-start">
           <ol className="flex gap-2 overflow-x-auto pb-2 lg:block lg:space-y-0.5 lg:overflow-visible">
             {periods.map((p) => (
               <li key={p.id} className="shrink-0">
@@ -33,7 +33,7 @@ export default async function HistoryPage() {
           </ol>
         </nav>
 
-        <div>
+        <div className="min-w-0">
           <ol className="relative border-l border-rule-strong">
             {periods.map((p) => {
               const periodEvents = events.filter((e) => e.period_id === p.id);

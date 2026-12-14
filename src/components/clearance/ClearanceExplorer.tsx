@@ -143,8 +143,8 @@ export function ClearanceExplorer({ clearance, models, sources, hazardNames }: {
         />
       </ChartFrame>
 
-      <div className="grid gap-6 lg:grid-cols-2">
-        <section className="rounded-lg border border-rule bg-surface p-5">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <section className="min-w-0 rounded-lg border border-rule bg-surface p-5">
           <h3 className="font-semibold text-ink">Items found, by organisation</h3>
           <p className="mt-1 text-sm text-ink-2">{year} · clearance progress reports</p>
           <div className="mt-4 overflow-x-auto">
@@ -185,7 +185,7 @@ export function ClearanceExplorer({ clearance, models, sources, hazardNames }: {
           <div className="mt-3">{src(yr.source_id, "Table 11")}</div>
         </section>
 
-        <section className="rounded-lg border border-rule bg-surface p-5">
+        <section className="min-w-0 rounded-lg border border-rule bg-surface p-5">
           <h3 className="font-semibold text-ink">Items found, by type</h3>
           <p className="mt-1 text-sm text-ink-2">
             {year} · as recorded by IKMAA{year === "2025" && directorate !== "all" ? " · MAG rows are excluded when a directorate is selected (not attributed in the 2025 table)" : ""}
