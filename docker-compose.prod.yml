@@ -1,0 +1,20 @@
+# Production: runs next to the lhon.site portfolio stack on the Hetzner VPS.
+# The portfolio's nginx container (portfolio-nginx) terminates TLS and proxies to
+# this container over the shared Docker network; no host ports are published.
+#
+#   docker compose -f docker-compose.prod.yml up -d --build
+
+services:
+  web:
+    build: .
+    image: mines-krg:latest
+    container_name: mines-krg
+    restart: unless-stopped
+    mem_limit: 512m
+    networks:
+      - portfolio
+
+networks:
+  portfolio:
+    name: my-portfolio-new_default
+    external: true

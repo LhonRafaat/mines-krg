@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+data/raw
+data/extracted
+public/vendor
+docs
+*.tsbuildinfo
+.env*
+Dockerfile
+docker-compose*.yml
+deploy

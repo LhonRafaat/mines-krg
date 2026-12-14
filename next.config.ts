@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Self-contained server bundle for the Docker image (see Dockerfile).
+  output: "standalone",
   // The site reads the published data release from disk at build/request time.
   outputFileTracingIncludes: {
     "/**": ["./data/release/**/*"],
