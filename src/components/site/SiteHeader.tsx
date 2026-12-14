@@ -3,32 +3,35 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { setLanguage } from "@/lib/i18n/actions";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
-const NAV = [
-  { href: "/map", label: "Map" },
-  { href: "/hazards", label: "Hazards" },
-  { href: "/history", label: "History" },
-  { href: "/clearance", label: "Clearance" },
-  { href: "/casualties", label: "Casualties" },
-  { href: "/sources", label: "Sources" },
-  { href: "/safety", label: "Safety" },
-];
+export type HeaderText = Pick<Dictionary, "site" | "nav" | "switcher">;
 
-export function SiteHeader() {
+export function SiteHeader({ t }: { t: HeaderText }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const active = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const nav = [
+    { href: "/map", label: t.nav.map },
+    { href: "/hazards", label: t.nav.hazards },
+    { href: "/history", label: t.nav.history },
+    { href: "/clearance", label: t.nav.clearance },
+    { href: "/casualties", label: t.nav.casualties },
+    { href: "/sources", label: t.nav.sources },
+    { href: "/safety", label: t.nav.safety },
+  ];
 
   return (
     <header className="no-print border-b border-rule bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
-      <div className="mx-auto flex max-w-7xl items-center gap-6 px-4 py-3 sm:px-6">
-        <Link href="/" className="group flex items-baseline gap-2" aria-label="Landmine Atlas — Kurdistan Region of Iraq, home">
-          <span className="font-serif text-xl font-semibold tracking-tight text-ink">Landmine Atlas</span>
-          <span className="hidden text-sm text-ink-3 sm:inline">Kurdistan Region of Iraq</span>
+      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:gap-6 sm:px-6">
+        <Link href="/" className="group flex items-baseline gap-2" aria-label={t.site.homeAria}>
+          <span className="font-serif text-xl font-semibold tracking-tight text-ink">{t.site.name}</span>
+          <span className="hidden text-sm text-ink-3 sm:inline">{t.site.region}</span>
         </Link>
-        <nav aria-label="Main" className="ml-auto hidden md:block">
+        <nav aria-label={t.nav.mainAria} className="ms-auto hidden md:block">
           <ul className="flex items-center gap-1 text-sm">
-            {NAV.map((item) => (
+            {nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
@@ -45,20 +48,32 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
+        <form action={setLanguage} className="ms-auto md:ms-0">
+          <button
+            type="submit"
+            name="lang"
+            value={t.switcher.to}
+            lang={t.switcher.to}
+            aria-label={t.switcher.aria}
+            className="rounded border border-rule px-2.5 py-1 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink"
+          >
+            {t.switcher.label}
+          </button>
+        </form>
         <button
           type="button"
-          className="ml-auto rounded border border-rule px-3 py-1.5 text-sm font-medium md:hidden"
+          className="rounded border border-rule px-3 py-1.5 text-sm font-medium md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? "Close" : "Menu"}
+          {open ? t.nav.close : t.nav.menu}
         </button>
       </div>
       {open && (
-        <nav id="mobile-nav" aria-label="Main" className="border-t border-rule md:hidden">
+        <nav id="mobile-nav" aria-label={t.nav.mainAria} className="border-t border-rule md:hidden">
           <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-1 px-4 py-3">
-            {NAV.map((item) => (
+            {nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

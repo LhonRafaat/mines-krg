@@ -5,6 +5,7 @@ import { Cite } from "@/components/ui/Cite";
 import { ConfidenceBadge } from "@/components/ui/ConfidenceBadge";
 import { HazardFigure } from "@/components/ui/HazardFigure";
 import { getHazard, getHazardCatalogue } from "@/lib/data";
+import { getDictionary } from "@/lib/i18n/server";
 
 export function generateStaticParams() {
   return getHazardCatalogue().hazards.map((h) => ({ id: h.id }));
@@ -13,7 +14,8 @@ export function generateStaticParams() {
 export async function generateMetadata(props: PageProps<"/hazards/[id]">): Promise<Metadata> {
   const { id } = await props.params;
   const h = getHazard(id);
-  return { title: h ? `${h.name} — hazard catalogue` : "Hazard", description: h?.summary };
+  const t = await getDictionary();
+  return { title: h ? `${h.name} — ${t.pages.hazards.entrySuffix}` : t.pages.hazards.metaTitle, description: h?.summary };
 }
 
 const Row = ({ label, children }: { label: string; children: React.ReactNode }) => (

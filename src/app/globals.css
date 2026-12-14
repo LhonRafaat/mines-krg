@@ -51,8 +51,19 @@
   --color-heat-4: var(--heat-4);
   --color-violet: var(--violet);
   --color-history: var(--history);
-  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
+  /* --font-arabic (Noto Sans Arabic) only covers Arabic-script code points, so it renders the
+     Kurdish text and everything else falls through to Inter / Source Serif. */
+  --font-sans: var(--font-arabic), var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-arabic), var(--font-source-serif), Georgia, "Times New Roman", serif;
+}
+
+/* Central Kurdish is a joined (cursive) script: letter-spacing breaks the joins, and the
+   tight Latin heading leading clips its taller letterforms. */
+:lang(ckb) {
+  letter-spacing: normal !important;
+}
+:is(h1, h2, h3):lang(ckb) {
+  line-height: 1.45 !important;
 }
 
 html {

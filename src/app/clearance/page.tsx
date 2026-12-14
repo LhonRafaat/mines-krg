@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { ClearanceExplorer } from "@/components/clearance/ClearanceExplorer";
 import { Cite } from "@/components/ui/Cite";
 import { DiscrepancyNote } from "@/components/ui/Discrepancy";
@@ -6,13 +5,12 @@ import { PageHeader, Section } from "@/components/ui/PageHeader";
 import { StatTile } from "@/components/ui/StatTile";
 import { getClearance, getDeviceModels, getHazardCatalogue, getObservation, getSources } from "@/lib/data";
 import { fmtInt, fmtKm2, fmtObservation } from "@/lib/format";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Clearance",
-  description: "Mine clearance and land release in the Kurdistan Region of Iraq: area cleared, devices destroyed, organisations and land handed back — with reporting periods and sources.",
-};
+export const generateMetadata = pageMetadata("clearance", "Mine clearance and land release in the Kurdistan Region of Iraq: area cleared, devices destroyed, organisations and land handed back — with reporting periods and sources.");
 
-export default function ClearancePage() {
+export default async function ClearancePage() {
+  const t = await getDictionary();
   const clearance = getClearance();
   const sources = Object.fromEntries(getSources().map((s) => [s.id, s.short]));
   const hazardNames = Object.fromEntries(getHazardCatalogue().hazards.map((h) => [h.id, h.name]));
@@ -20,11 +18,8 @@ export default function ClearancePage() {
 
   return (
     <>
-      <PageHeader eyebrow="Clearance and recovery" title="From contamination to clearance">
-        <p>
-          How much land is being cleared, by whom, and what is found. Every figure carries its reporting period. Figures for different years
-          and from different organisations are shown side by side — not added together — unless the source does so.
-        </p>
+      <PageHeader eyebrow={t.pages.clearance.eyebrow} title={t.pages.clearance.title}>
+        <p>{t.pages.clearance.intro}</p>
       </PageHeader>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6">

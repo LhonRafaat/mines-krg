@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ChartFrame } from "@/components/charts/ChartFrame";
 import { ColumnChart } from "@/components/charts/ColumnChart";
@@ -10,16 +9,15 @@ import { StatTile } from "@/components/ui/StatTile";
 import { getCasualties, getMapUnits, getObservation } from "@/lib/data";
 import { fmtInt } from "@/lib/format";
 import { shortLabel } from "@/lib/labels";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Casualties",
-  description: "People killed and injured by landmines and explosive remnants of war in the Kurdistan Region of Iraq — by year, district and device, with sources and data gaps.",
-};
+export const generateMetadata = pageMetadata("casualties", "People killed and injured by landmines and explosive remnants of war in the Kurdistan Region of Iraq — by year, district and device, with sources and data gaps.");
 
 const KILLED = "#2a78d6";
 const INJURED = "#eb6834";
 
-export default function CasualtiesPage() {
+export default async function CasualtiesPage() {
+  const t = await getDictionary();
   const casualties = getCasualties();
   const years = casualties.years;
   const latest = years[years.length - 1];
@@ -47,11 +45,8 @@ export default function CasualtiesPage() {
 
   return (
     <>
-      <PageHeader eyebrow="Human impact" title="People killed and injured">
-        <p>
-          Behind every hazardous area are people who cannot safely graze animals, gather herbs or farm their land. These are the casualties
-          recorded by IKMAA. They are counted by district; no names, exact dates or incident locations are published here.
-        </p>
+      <PageHeader eyebrow={t.pages.casualties.eyebrow} title={t.pages.casualties.title}>
+        <p>{t.pages.casualties.intro}</p>
       </PageHeader>
 
       <Section title={`Recorded casualties, ${years[0]}–${latest}`} eyebrow="Recent years">

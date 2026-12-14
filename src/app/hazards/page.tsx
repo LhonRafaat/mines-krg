@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ConfidenceBadge } from "@/components/ui/ConfidenceBadge";
@@ -6,21 +5,17 @@ import { CONTEXT_LABEL, fitClass } from "@/components/ui/HazardFigure";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { getHazardCatalogue } from "@/lib/data";
 import { fmtInt } from "@/lib/format";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Hazards",
-  description: "Catalogue of landmines and explosive hazards documented in the Kurdistan Region of Iraq — history, origin and humanitarian impact, with sources.",
-};
+export const generateMetadata = pageMetadata("hazards", "Catalogue of landmines and explosive hazards documented in the Kurdistan Region of Iraq — history, origin and humanitarian impact, with sources.");
 
-export default function HazardsPage() {
+export default async function HazardsPage() {
+  const t = await getDictionary();
   const { categories, hazards } = getHazardCatalogue();
   return (
     <>
-      <PageHeader eyebrow="Hazard catalogue" title="Mines and explosive hazards documented in the Kurdistan Region">
-        <p>
-          Each entry is included only because a cited source documents it in the Kurdistan Region — in a 1991–92 field survey, in IKMAA&apos;s
-          clearance records, or in its casualty records. Counts are attached automatically from the official tables.
-        </p>
+      <PageHeader eyebrow={t.pages.hazards.eyebrow} title={t.pages.hazards.title}>
+        <p>{t.pages.hazards.intro}</p>
       </PageHeader>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6">

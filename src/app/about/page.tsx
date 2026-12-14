@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Cite } from "@/components/ui/Cite";
 import { ConfidenceBadge } from "@/components/ui/ConfidenceBadge";
@@ -8,11 +7,9 @@ import { getHazardCatalogue, getMapLayers, getRelease, getSubdistricts } from "@
 import { fmtInt, fmtKm2 } from "@/lib/format";
 import { shortLabel } from "@/lib/labels";
 import type { Confidence } from "@/lib/types";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Methodology",
-  description: "How the archive assigns confidence, traces provenance, generalises geography for safety, handles boundaries and conflicting sources, and what it deliberately does not publish.",
-};
+export const generateMetadata = pageMetadata("about", "How the archive assigns confidence, traces provenance, generalises geography for safety, handles boundaries and conflicting sources, and what it deliberately does not publish.");
 
 const PLACEMENT_METHODS: { id: string; label: string; text: string }[] = [
   { id: "village", label: "Village found", text: "The area's village name was found in the OCHA gazetteer, in the same district. The area is counted in the subdistrict that contains that village." },
@@ -33,7 +30,8 @@ const PIPELINE = [
   { step: "Publication", text: "The website and API read only the release. The same release loads into PostGIS for spatial work and future vector tiles." },
 ];
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const t = await getDictionary();
   const release = getRelease();
   const { layers } = getMapLayers();
   const withheld = layers.filter((l) => l.status !== "available");
@@ -53,13 +51,8 @@ export default function AboutPage() {
 
   return (
     <>
-      <PageHeader eyebrow="Methodology" title="How this archive works">
-        <p>
-          The Landmine Atlas is an independent research archive. It is not an official site of the Iraqi Kurdistan Mine Action Agency
-          (IKMAA), the Kurdistan Regional Government or the Government of Iraq, and it does not replace their information. Its rules are
-          simple: every figure has a source, conflicting sources are shown side by side, and nothing is published that could make anyone
-          less safe.
-        </p>
+      <PageHeader eyebrow={t.pages.about.eyebrow} title={t.pages.about.title}>
+        <p>{t.pages.about.intro}</p>
       </PageHeader>
 
       <Section id="confidence" eyebrow="1" title="Data confidence">

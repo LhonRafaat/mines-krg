@@ -10,8 +10,10 @@ import { Section } from "@/components/ui/PageHeader";
 import { StatTile } from "@/components/ui/StatTile";
 import { getContamination, getHazardCatalogue, getMapBundle, getObservation, getSafety, getTimeline } from "@/lib/data";
 import { fmtInt, fmtKm2 } from "@/lib/format";
+import { getDictionary } from "@/lib/i18n/server";
 
-export default function HomePage() {
+export default async function HomePage() {
+  const t = await getDictionary();
   const bundle = getMapBundle();
   const contamination = getContamination();
   const t25 = contamination.by_year[2025].totals;
@@ -43,24 +45,18 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="mx-auto max-w-7xl px-4 pb-10 pt-14 sm:px-6 sm:pt-20">
-        <p className="eyebrow">A public research archive</p>
-        <h1 className="mt-4 max-w-4xl font-serif text-[2.6rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl">
-          Explosive contamination in the Kurdistan Region of Iraq
-        </h1>
-        <p className="prose-atlas mt-6 max-w-2xl text-ink-2">
-          Four decades of war left the mountains and borderlands of the Kurdistan Region among the most heavily mined places on earth. This
-          archive maps what is recorded today, where it came from, how it is being cleared, and who it harms — with every figure traced to
-          its source.
-        </p>
+      <section lang={t.lang} dir={t.dir} className="mx-auto max-w-7xl px-4 pb-10 pt-14 sm:px-6 sm:pt-20">
+        <h1 className="max-w-4xl font-serif text-[2.6rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl">{t.home.title}</h1>
+        <p className="prose-atlas mt-6 max-w-2xl text-ink-2">{t.home.intro}</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/map" className="rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-white hover:bg-ink/90">
-            Explore the map
+            {t.home.exploreMap}
           </Link>
           <Link href="/safety" className="rounded-md border border-ink px-5 py-2.5 text-sm font-semibold text-ink hover:bg-surface-2">
-            What to do if you find a mine
+            {t.home.ifYouFind}
           </Link>
         </div>
+        {t.englishOnly ? <p className="mt-6 text-sm text-ink-3">{t.englishOnly}</p> : null}
       </section>
 
       {/* Map */}

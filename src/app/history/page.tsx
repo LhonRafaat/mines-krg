@@ -1,27 +1,22 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Cite } from "@/components/ui/Cite";
 import { ConfidenceBadge } from "@/components/ui/ConfidenceBadge";
 import { DiscrepancyNote } from "@/components/ui/Discrepancy";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { getHazardCatalogue, getTimeline } from "@/lib/data";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "History",
-  description: "How landmine and explosive contamination developed in the Kurdistan Region of Iraq, from the 1960s to today — with sources and stated uncertainty.",
-};
+export const generateMetadata = pageMetadata("history", "How landmine and explosive contamination developed in the Kurdistan Region of Iraq, from the 1960s to today — with sources and stated uncertainty.");
 
-export default function HistoryPage() {
+export default async function HistoryPage() {
+  const t = await getDictionary();
   const { periods, events, zones } = getTimeline();
   const categories = Object.fromEntries(getHazardCatalogue().categories.map((c) => [c.id, c.label]));
 
   return (
     <>
-      <PageHeader eyebrow="History" title="How the Kurdistan Region became one of the most mined places on earth">
-        <p>
-          Sixty years of conflict, told through the sources that document it. Each event states how well it is documented and what is not
-          known. Where no reliable geography exists, the map shows whole districts named in the sources — never invented boundaries.
-        </p>
+      <PageHeader eyebrow={t.pages.history.eyebrow} title={t.pages.history.title}>
+        <p>{t.pages.history.intro}</p>
       </PageHeader>
 
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[230px_1fr]">

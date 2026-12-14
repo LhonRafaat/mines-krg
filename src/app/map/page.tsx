@@ -1,17 +1,17 @@
-import type { Metadata } from "next";
 import { MapExplorerLoader } from "@/components/map/MapExplorerLoader";
 import { getMapBundle } from "@/lib/data";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Map",
-  description: "Interactive map of recorded landmine and explosive-hazard data by district in the Kurdistan Region of Iraq, 1980s to 2025, with sources.",
-};
+export const generateMetadata = pageMetadata("map", "Interactive map of recorded landmine and explosive-hazard data by district in the Kurdistan Region of Iraq, 1980s to 2025, with sources.");
 
-export default function MapPage() {
+export default async function MapPage() {
+  const t = await getDictionary();
   const bundle = getMapBundle();
   return (
     <>
-      <h1 className="sr-only">Map of recorded explosive contamination in the Kurdistan Region of Iraq</h1>
+      <h1 lang={t.lang} dir={t.dir} className="sr-only">
+        {t.pages.map.srTitle}
+      </h1>
       <MapExplorerLoader bundle={bundle} variant="full" />
     </>
   );

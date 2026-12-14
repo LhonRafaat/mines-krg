@@ -1,15 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Cite } from "@/components/ui/Cite";
 import { ConfidenceBadge } from "@/components/ui/ConfidenceBadge";
 import { PageHeader, Section } from "@/components/ui/PageHeader";
 import { getDiscrepancies, getObservations, getRelease, getSources } from "@/lib/data";
 import { fmtDate, fmtObservation } from "@/lib/format";
+import { getDictionary, pageMetadata } from "@/lib/i18n/server";
 
-export const metadata: Metadata = {
-  title: "Sources",
-  description: "Every source used by the archive — what it provides, how current and precise it is, its limitations — and every recorded disagreement between sources.",
-};
+export const generateMetadata = pageMetadata("sources", "Every source used by the archive — what it provides, how current and precise it is, its limitations — and every recorded disagreement between sources.");
 
 const TIERS: { id: string; label: string; description: string }[] = [
   { id: "official-kri", label: "Official — Kurdistan Region / Government of Iraq", description: "IKMAA and Government of Iraq reports, presentations and press releases." },
@@ -24,7 +21,8 @@ const TIERS: { id: string; label: string; description: string }[] = [
 
 const STATUS = { unresolved: "Unresolved", "partly-explained": "Partly explained", explained: "Explained" } as const;
 
-export default function SourcesPage() {
+export default async function SourcesPage() {
+  const t = await getDictionary();
   const sources = getSources();
   const discrepancies = getDiscrepancies();
   const observations = getObservations();
@@ -32,12 +30,8 @@ export default function SourcesPage() {
 
   return (
     <>
-      <PageHeader eyebrow="Sources and provenance" title="Where every figure comes from">
-        <p>
-          {sources.length} sources, grouped by type. Each entry says what the source provides, how precise and current it is, whether it is
-          suitable for public display, and its limitations. Downloadable documents are hashed (SHA-256) when retrieved so any extraction can
-          be checked against the same file. This page describes data release <span className="font-mono text-sm">{release.release_id}</span>.
-        </p>
+      <PageHeader eyebrow={t.pages.sources.eyebrow} title={t.pages.sources.title}>
+        <p>{t.pages.sources.intro(sources.length, <span className="font-mono text-sm">{release.release_id}</span>)}</p>
       </PageHeader>
 
       <nav aria-label="Source types" className="mx-auto flex max-w-7xl flex-wrap gap-2 px-4 text-sm sm:px-6">
