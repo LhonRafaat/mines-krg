@@ -1,0 +1,5 @@
+# Landmine Atlas — daily check of the registered source documents for changes and new editions.
+# Install: cp deploy/mines-krg-data.cron /etc/cron.d/mines-krg-data   (status: /var/lib/mines-krg/status.json)
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+17 4 * * * root /root/mines-krg/deploy/data-refresh.sh >> /var/log/mines-krg-data.log 2>&1

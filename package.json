@@ -16,7 +16,8 @@
     "data:all": "pnpm data:fetch && pnpm data:extract && pnpm data:geo && pnpm data:images && pnpm data:release",
     "db:up": "docker compose up -d db",
     "db:load": "node scripts/load-postgis.mjs --reset",
-    "data:images": "node scripts/fetch-images.mjs"
+    "data:images": "node scripts/fetch-images.mjs",
+    "data:check": "node scripts/check-sources.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.12.0",
